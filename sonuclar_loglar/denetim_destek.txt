@@ -1,0 +1,6 @@
+R1: AYNI (12, 14, 7, 2, 6, 5) | farkli ad: gel 8, dog 5, test 5 -> ['agent_tesla-deob.exe', 'lockbit.exe', 'msiexec.exe', 'reg.exe', 'taskhostw.exe']
+N1: AYNI (40, 51, 32, 8, 32, 11) | farkli ad: gel 28, dog 17, test 16 -> ['agent_tesla-deob.exe', 'discord.exe', 'doublezero-cleaned.exe', 'doublezero.exe', 'install cheat 1_7.exe', 'jre-8u491-windows-i586-iftw.exe', 'procexp64.exe', 'qswuwejx.exe', 'rclone.exe', 'rutserv.exe', 'setup-stub.exe', 'stage2.exe', 'svchost.exe', 'taskhostw.exe', 'winit.exe', 'wse1b72.exe']
+F1: AYNI (13, 18, 8, 4, 8, 4) | farkli ad: gel 11, dog 7, test 7 -> ['1.vbs', 'anydesk.lnk', 'read_it.txt', 'runwallpapersetup.cmd', 'runwallpapersetupinit.cmd', 'setwallpaper.lnk', 'svchost.url']
+F3: AYNI (11, 3, 6, 2, 6, 2) | farkli ad: gel 7, dog 4, test 4 -> ['svchost.exe', 'taskhost.exe', 'taskhostw.exe', 'winlogon.exe']
+S1: FARKLI (23, 5, 0, 0, 4, 3) (24, 5, 0, 0, 4, 3) | farkli ad: gel 6, dog 0, test 4 -> ['_yellow_po.exe', 'bluetoothservice.exe', 'ptune-up8.exe', 'werfault.exe']
+ayni 4 / 5

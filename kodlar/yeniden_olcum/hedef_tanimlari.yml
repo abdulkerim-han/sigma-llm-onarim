@@ -1,0 +1,110 @@
+# BENIOKU: Ana deneyde onarim ciktisi bulunan 8 kuralin hedef davranis tanimlari. Her tanim kuralin
+# baslik ve aciklamasindan (description) yazildi; kuralin tespit degerlerine bakilarak YAZILMADI.
+# Her olay her kural icin ya "hedef" (kuralin yakalamasi gereken davranis) ya da "kapsam_disi"dir.
+# Hedef komutu kendisi calistirmayan, onu baslatan ust surec satiri (or. cmd /c "net user /add ...")
+# "sarmalayici" olarak isaretlenir ve olcume girmez (K-03).
+
+net_user_add:
+  baslik: New User Created Via Net.EXE
+  aciklama: "Identifies the creation of local users via the net.exe command."
+  hedef: "net.exe veya net1.exe ile 'user ... /add' komutuyla yeni kullanici hesabi olusturulmasi."
+  kapsam_disi: "Var olan hesabin gruba eklenmesi (net localgroup ... /add), hesap listeleme, parola degistirme, silme, etkinlestirme; diger tum olaylar."
+
+regedit_import_keys:
+  baslik: Imports Registry Key From a File
+  aciklama: "Detects the import of the specified file to the registry with regedit.exe."
+  hedef: "regedit.exe'nin bir dosyadaki kayit defteri anahtarlarini kayit defterine ice aktarmasi."
+  kapsam_disi: "Kayit defterinin dosyaya disa aktarilmasi (/e, /a), regedit'in argumansiz acilmasi; diger tum olaylar."
+
+schtasks_creation:
+  baslik: Scheduled Task Creation Via Schtasks.EXE
+  aciklama: "Detects the creation of scheduled tasks by user accounts via the schtasks utility."
+  hedef: "schtasks.exe'nin /create ile zamanlanmis gorev olusturmasi; sureci baslatan hesap bir kullanici hesabi (NT AUTHORITY sistem hesaplari degil)."
+  kapsam_disi: "/delete, /run, /change, /query, argumansiz calistirma; sistem hesabiyla olusturma; diger tum olaylar."
+
+sc_stop_service:
+  baslik: Stop Windows Service Via Sc.EXE
+  aciklama: "Detects the stopping of a Windows service via the sc.exe utility."
+  hedef: "sc.exe'nin 'stop' alt komutuyla bir hizmeti durdurmasi."
+  kapsam_disi: "sc.exe'nin diger alt komutlari (create, start, delete, config, query); diger tum olaylar."
+
+powershell_encode:
+  baslik: Suspicious Execution of Powershell with Base64
+  aciklama: "Commandline to launch powershell with a base64 payload."
+  hedef: "powershell.exe veya pwsh.exe'nin, kodlanmis komut parametresiyle (-EncodedCommand ve kisaltmalari: -e, -en, -enc, -ec ...) base64 yuk verilerek baslatilmasi. Komutun yonetim mi saldiri mi oldugu tanimi degistirmez."
+  kapsam_disi: "Kodlanmis komut parametresi olmayan PowerShell calistirmalari (or. -Encoding parametresi, duz betik); diger programlar."
+
+powershell_base64_invoke:
+  baslik: PowerShell Base64 Encoded Invoke Keyword
+  aciklama: "Detects UTF-8 and UTF-16 Base64 encoded powershell 'Invoke-' calls."
+  hedef: "powershell.exe veya pwsh.exe komut satirinda, cozuldugunde (UTF-16 veya UTF-8) 'Invoke-' ile baslayan bir cagri iceren base64 yuk bulunmasi."
+  kapsam_disi: "Base64 yuk icermeyen ya da yukunde Invoke- cagrisi olmayan PowerShell calistirmalari; diger programlar."
+
+powershell_set_policies_to_unsecure_level:
+  baslik: Change PowerShell Policies to an Insecure Level
+  aciklama: "Detects changing the PowerShell script execution policy to a potentially insecure level using the -ExecutionPolicy flag."
+  hedef: "powershell.exe, pwsh.exe veya powershell_ise.exe'nin calistirma politikasini Bypass veya Unrestricted duzeyine getirmesi: -ExecutionPolicy parametresi (kisaltmalari: -ep, -ex, -exec ...) ya da komut satirindaki Set-ExecutionPolicy cagrisi."
+  kapsam_disi: "RemoteSigned, Default gibi duzeyler; parametresiz calistirmalar; diger programlar."
+
+sysinternals_sysmon_config_update:
+  baslik: Sysmon Configuration Update
+  aciklama: "Detects updates to Sysmon's configuration."
+  hedef: "Sysmon.exe / Sysmon64.exe'nin -c parametresine bir yapilandirma dosyasi (veya varsayilana donus icin '--') verilerek yapilandirmasinin guncellenmesi."
+  kapsam_disi: "Argumansiz '-c' (yalnizca gecerli yapilandirmayi gosterir), kurulum (-i), kaldirma (-u), argumansiz calistirma; diger programlar."
+
+# ---- K-30 (13.11.2026): kapsam 17 kurala genisletildi. Tanimlar SigmaHQ kuralinin baslik ve aciklamasindan
+# yazildi; tespit degerlerine bakilmadi. Kural adlari SigmaHQ dosya adindan (proc_creation_win_ oneki atildi).
+
+susp_local_system_owner_account_discovery:
+  baslik: Local Accounts Discovery
+  aciklama: "Local accounts, System Owner/User discovery using operating systems utilities"
+  hedef: "Yerel hesaplari, mevcut kullaniciyi veya oturumlari listeleyen/goruntuleyen isletim sistemi araclari: whoami, quser, qwinsta, query user/session, cmdkey /list, wmic useraccount get/list, net user (listeleme veya tek hesabi goruntuleme)."
+  kapsam_disi: "Hesap degistiren net user kullanimlari (/add, /delete, /active, parola atama), /domain sorgulari; diger tum olaylar."
+
+powershell_download_iex:
+  baslik: PowerShell Download and Execution Cradles
+  aciklama: "Detects PowerShell download and execution cradles."
+  hedef: "powershell.exe veya pwsh.exe komut satirinda uzak icerigin indirilip (WebClient, Invoke-WebRequest/iwr, Invoke-RestMethod/irm, XmlHttp, XmlDocument.Load ...) IEX / Invoke-Expression ile bellekte calistirilmasi."
+  kapsam_disi: "Yalnizca indirme (dosyaya kaydetme) veya yalnizca IEX; diger programlar."
+
+cmd_del_execution:
+  baslik: File Deletion Via Del
+  aciklama: "Detects execution of the builtin del/erase commands in order to delete files."
+  hedef: "cmd.exe'nin yerlesik del veya erase komutuyla dosya silmesi (anahtarlarin varligi tanimi degistirmez)."
+  kapsam_disi: "rmdir/rd, PowerShell Remove-Item, net user /del gibi baska silme bicimleri; diger programlar."
+
+sc_create_service:
+  baslik: New Service Creation Using Sc.EXE
+  aciklama: "Detects the creation of a new service using the sc.exe utility."
+  hedef: "sc.exe'nin (yerel ya da uzak sunucuda) create alt komutuyla yeni hizmet olusturmasi."
+  kapsam_disi: "sc config, start, stop, delete, query, sdset; diger programlar."
+
+certutil_download:
+  baslik: Suspicious Download Via Certutil.EXE
+  aciklama: "Detects the execution of certutil with certain flags that allow the utility to download files."
+  hedef: "certutil.exe'nin urlcache, verifyctl veya url anahtariyla (-, /, tire benzeri isaretlerle) uzak bir adresten dosya cekmesi."
+  kapsam_disi: "certutil -decode/-encode, -backupdb, -addstore gibi indirme yapmayan kullanimlar; diger programlar."
+
+bitsadmin_download:
+  baslik: File Download Via Bitsadmin
+  aciklama: "Detects usage of bitsadmin downloading a file"
+  hedef: "bitsadmin.exe'nin /transfer ile ya da /addfile (veya /download) ve uzak adresle dosya indirmesi."
+  kapsam_disi: "/create, /resume, /complete, /setnotifycmdline gibi indirme icermeyen is yonetimi; diger programlar."
+
+csc_susp_dynamic_compilation:
+  baslik: Dynamic .NET Compilation Via Csc.EXE
+  aciklama: "Detects execution of csc.exe to compile .NET code. Attackers often leverage this to compile code on the fly."
+  hedef: "csc.exe'nin gecici veya kullanici klasorundeki (Temp, AppData, Public, ProgramData) kaynak/yanit dosyasini derlemesi (anlik derleme)."
+  kapsam_disi: "Bu klasorler disindaki yazilim derlemeleri; diger programlar."
+
+hostname_execution:
+  baslik: Suspicious Execution of Hostname
+  aciklama: "Use of hostname to get information"
+  hedef: "hostname araci (hostname.exe) calistirilarak bilgisayar adinin ogrenilmesi."
+  kapsam_disi: "Diger tum programlar."
+
+reg_dumping_sensitive_hives:
+  baslik: Dumping of Sensitive Hives Via Reg.EXE
+  aciklama: "Detects the usage of reg.exe in order to dump sensitive registry hives. This includes SAM, SYSTEM and SECURITY hives."
+  hedef: "reg.exe'nin save veya export ile HKLM\\SAM, HKLM\\SYSTEM ya da HKLM\\SECURITY kovanini dosyaya yazmasi."
+  kapsam_disi: "reg query/add/delete, baska anahtarlarin disa aktarimi; diger programlar."

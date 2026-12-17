@@ -1,0 +1,9 @@
+﻿[i] SigmaHQ metni yok, duzeltme ve hazir kural olcumu atlaniyor: certutil_download, bitsadmin_download, hostname_execution, reg_dumping_sensitive_hives
+[+] 34 is (25 duzeltme, 9 uretim), 231 kosu -> sonuclar_loglar\yeni_deney_20261113_044152
+  [1/231] gercek__susp_local_system_owner_account_discov amac          t0 gecersiz tur=1 test F1=- | 1 dk
+  [2/231] gercek__susp_local_system_owner_account_discov amac          t1 gecersiz tur=1 test F1=- | 3 dk
+  [3/231] gercek__susp_local_system_owner_account_discov amac          t2 gecersiz tur=1 test F1=- | 4 dk
+  [4/231] gercek__susp_local_system_owner_account_discov geri_bildirim t0 gecersiz tur=1 test F1=- | 7 dk
+  [5/231] gercek__susp_local_system_owner_account_discov geri_bildirim t1 GECERLI  tur=3 test F1=0.67 | 9 dk
+  [6/231] gercek__susp_local_system_owner_account_discov geri_bildirim t2 gecersiz tur=1 test F1=- | 11 dk
+  [7/231] gercek__powershell_download_iex                amac          t0 GECERLI  tur=1 test F1=1.0 | 12 dk

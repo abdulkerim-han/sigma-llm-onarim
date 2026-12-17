@@ -1,0 +1,36 @@
+﻿[+] 2 is (1 duzeltme, 1 uretim), 5 kosu -> .\sonuclar_loglar\yeni_deney_20261113_194932
+  [1/5] gercek__regedit_import_keys                    amac          t0 gecersiz tur=1 test F1=- | 0 dk
+  [2/5] gercek__regedit_import_keys                    geri_bildirim t0 gecersiz tur=1 test F1=- | 1 dk
+  [3/5] uretim__net_user_add                           aciklama      t0 gecersiz tur=1 test F1=- | 1 dk
+  [4/5] uretim__net_user_add                           ornekli       t0 gecersiz tur=1 test F1=- | 1 dk
+  [5/5] uretim__net_user_add                           dongu         t0 gecersiz tur=3 test F1=- | 2 dk
+
+Hazir SigmaHQ kurallari (test bolumu):
+  net_user_add                                 P=0.50 R=1.00 F1=0.67 (FP=2 FN=0)
+  regedit_import_keys                          P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  schtasks_creation                            P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  sc_stop_service                              P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  powershell_encode                            P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  powershell_base64_invoke                     P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  powershell_set_policies_to_unsecure_level    P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  sysinternals_sysmon_config_update            P=0.00 R=- F1=0.00 (FP=1 FN=0)
+  susp_local_system_owner_account_discovery    P=0.60 R=1.00 F1=0.75 (FP=2 FN=0)
+  powershell_download_iex                      P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  cmd_del_execution                            P=1.00 R=0.75 F1=0.86 (FP=0 FN=1)
+  sc_create_service                            P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  certutil_download                            P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  bitsadmin_download                           P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  csc_susp_dynamic_compilation                 P=1.00 R=0.71 F1=0.83 (FP=0 FN=26)
+  hostname_execution                           P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  reg_dumping_sensitive_hives                  P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+
+KURAL DUZELTME (test bolumu; P/R/F1/kazanc gecerli ciktilar uzerinden)
+  gercek_hata/amac                   gecerli=  0/1   P=- R=- F1=- baslangic_F1=1.00 kazanc=- is=1 kopya=0 tur=1.00
+  gercek_hata/geri_bildirim          gecerli=  0/1   P=- R=- F1=- baslangic_F1=1.00 kazanc=- is=1 kopya=0 tur=1.00
+
+SIFIRDAN KURAL URETME (test bolumu; P/R/F1/kazanc gecerli ciktilar uzerinden)
+  uretim/aciklama                    gecerli=  0/1   P=- R=- F1=- kopya=0 tur=1.00
+  uretim/dongu                       gecerli=  0/1   P=- R=- F1=- kopya=0 tur=3.00
+  uretim/ornekli                     gecerli=  0/1   P=- R=- F1=- kopya=0 tur=1.00
+
+-> .\sonuclar_loglar\yeni_deney_20261113_194932\ozet.json

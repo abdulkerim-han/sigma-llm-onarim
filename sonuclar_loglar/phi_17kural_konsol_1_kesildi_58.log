@@ -1,0 +1,93 @@
+﻿[i] SigmaHQ metni yok, duzeltme ve hazir kural olcumu atlaniyor: certutil_download, bitsadmin_download, hostname_execution, reg_dumping_sensitive_hives
+[+] 68 is (51 duzeltme, 17 uretim), 459 kosu -> .\sonuclar_loglar\yeni_deney_20261113_094924
+  [1/459] gercek__regedit_import_keys                    amac          t0 gecersiz tur=1 test F1=- | 0 dk
+  [2/459] gercek__regedit_import_keys                    amac          t1 gecersiz tur=1 test F1=- | 1 dk
+  [3/459] gercek__regedit_import_keys                    amac          t2 gecersiz tur=1 test F1=- | 1 dk
+  [4/459] gercek__regedit_import_keys                    geri_bildirim t0 gecersiz tur=1 test F1=- | 2 dk
+  [5/459] gercek__regedit_import_keys                    geri_bildirim t1 gecersiz tur=1 test F1=- | 3 dk
+  [6/459] gercek__regedit_import_keys                    geri_bildirim t2 gecersiz tur=1 test F1=- | 3 dk
+  [7/459] gercek__powershell_encode                      amac          t0 GECERLI  tur=1 test F1=1.0 | 3 dk
+  [8/459] gercek__powershell_encode                      amac          t1 gecersiz tur=1 test F1=- | 3 dk
+  [9/459] gercek__powershell_encode                      amac          t2 gecersiz tur=1 test F1=- | 4 dk
+  [10/459] gercek__powershell_encode                      geri_bildirim t0 gecersiz tur=1 test F1=- | 4 dk
+  [11/459] gercek__powershell_encode                      geri_bildirim t1 gecersiz tur=1 test F1=- | 4 dk
+  [12/459] gercek__powershell_encode                      geri_bildirim t2 gecersiz tur=1 test F1=- | 5 dk
+  [13/459] gercek__susp_local_system_owner_account_discov amac          t0 gecersiz tur=1 test F1=- | 5 dk
+  [14/459] gercek__susp_local_system_owner_account_discov amac          t1 gecersiz tur=1 test F1=- | 5 dk
+  [15/459] gercek__susp_local_system_owner_account_discov amac          t2 GECERLI  tur=1 test F1=0.0 | 6 dk
+  [16/459] gercek__susp_local_system_owner_account_discov geri_bildirim t0 gecersiz tur=1 test F1=- | 6 dk
+  [17/459] gercek__susp_local_system_owner_account_discov geri_bildirim t1 gecersiz tur=1 test F1=- | 6 dk
+  [18/459] gercek__susp_local_system_owner_account_discov geri_bildirim t2 gecersiz tur=1 test F1=- | 7 dk
+  [19/459] gercek__powershell_download_iex                amac          t0 gecersiz tur=1 test F1=- | 8 dk
+  [20/459] gercek__powershell_download_iex                amac          t1 gecersiz tur=1 test F1=- | 8 dk
+  [21/459] gercek__powershell_download_iex                amac          t2 GECERLI  tur=1 test F1=0.0 | 8 dk
+  [22/459] gercek__powershell_download_iex                geri_bildirim t0 gecersiz tur=1 test F1=- | 9 dk
+  [23/459] gercek__powershell_download_iex                geri_bildirim t1 gecersiz tur=1 test F1=- | 9 dk
+  [24/459] gercek__powershell_download_iex                geri_bildirim t2 gecersiz tur=1 test F1=- | 10 dk
+  [25/459] gercek__cmd_del_execution                      amac          t0 gecersiz tur=1 test F1=- | 10 dk
+  [26/459] gercek__cmd_del_execution                      amac          t1 gecersiz tur=1 test F1=- | 10 dk
+  [27/459] gercek__cmd_del_execution                      amac          t2 gecersiz tur=1 test F1=- | 11 dk
+  [28/459] gercek__cmd_del_execution                      geri_bildirim t0 gecersiz tur=1 test F1=- | 11 dk
+  [29/459] gercek__cmd_del_execution                      geri_bildirim t1 gecersiz tur=1 test F1=- | 12 dk
+  [30/459] gercek__cmd_del_execution                      geri_bildirim t2 gecersiz tur=1 test F1=- | 12 dk
+  [31/459] gercek__csc_susp_dynamic_compilation           amac          t0 GECERLI  tur=1 test F1=0.0 | 13 dk
+  [32/459] gercek__csc_susp_dynamic_compilation           amac          t1 GECERLI  tur=1 test F1=0.83 | 13 dk
+  [33/459] gercek__csc_susp_dynamic_compilation           amac          t2 gecersiz tur=1 test F1=- | 14 dk
+  [34/459] gercek__csc_susp_dynamic_compilation           geri_bildirim t0 gecersiz tur=1 test F1=- | 14 dk
+  [35/459] gercek__csc_susp_dynamic_compilation           geri_bildirim t1 gecersiz tur=1 test F1=- | 15 dk
+  [36/459] gercek__csc_susp_dynamic_compilation           geri_bildirim t2 gecersiz tur=1 test F1=- | 16 dk
+  [37/459] cmd_del_execution__01                          amac          t0 gecersiz tur=1 test F1=- | 16 dk
+  [38/459] cmd_del_execution__01                          amac          t1 gecersiz tur=1 test F1=- | 16 dk
+  [39/459] cmd_del_execution__01                          amac          t2 GECERLI  tur=1 test F1=0.0 | 17 dk
+  [40/459] cmd_del_execution__01                          geri_bildirim t0 gecersiz tur=1 test F1=- | 17 dk
+  [41/459] cmd_del_execution__01                          geri_bildirim t1 gecersiz tur=1 test F1=- | 17 dk
+  [42/459] cmd_del_execution__01                          geri_bildirim t2 GECERLI  tur=3 test F1=0.32 | 18 dk
+  [43/459] cmd_del_execution__02                          amac          t0 gecersiz tur=1 test F1=- | 18 dk
+  [44/459] cmd_del_execution__02                          amac          t1 gecersiz tur=1 test F1=- | 19 dk
+  [45/459] cmd_del_execution__02                          amac          t2 gecersiz tur=1 test F1=- | 19 dk
+  [46/459] cmd_del_execution__02                          geri_bildirim t0 gecersiz tur=1 test F1=- | 19 dk
+  [47/459] cmd_del_execution__02                          geri_bildirim t1 gecersiz tur=1 test F1=- | 20 dk
+  [48/459] cmd_del_execution__02                          geri_bildirim t2 gecersiz tur=1 test F1=- | 20 dk
+  [49/459] csc_susp_dynamic_compilation__01               amac          t0 gecersiz tur=1 test F1=- | 21 dk
+  [50/459] csc_susp_dynamic_compilation__01               amac          t1 gecersiz tur=1 test F1=- | 21 dk
+  [51/459] csc_susp_dynamic_compilation__01               amac          t2 gecersiz tur=1 test F1=- | 21 dk
+  [52/459] csc_susp_dynamic_compilation__01               geri_bildirim t0 gecersiz tur=1 test F1=- | 22 dk
+  [53/459] csc_susp_dynamic_compilation__01               geri_bildirim t1 GECERLI  tur=3 test F1=0.0 | 24 dk
+  [54/459] csc_susp_dynamic_compilation__01               geri_bildirim t2 gecersiz tur=1 test F1=- | 24 dk
+  [55/459] csc_susp_dynamic_compilation__02               amac          t0 gecersiz tur=1 test F1=- | 25 dk
+  [56/459] csc_susp_dynamic_compilation__02               amac          t1 gecersiz tur=1 test F1=- | 25 dk
+  [57/459] csc_susp_dynamic_compilation__02               amac          t2 gecersiz tur=1 test F1=- | 26 dk
+  [58/459] csc_susp_dynamic_compilation__02               geri_bildirim t0 gecersiz tur=1 test F1=- | 26 dk
+py : Traceback (most recent call last):
+At line:1 char:401
++ ... isa_deneme; py -3 kodlar\yeni_deney\deney.py --model phi4-mini *> son ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\deney.py", line 439, in <module>
+    r = calis_duzeltme(isi, kosul, t, tohum)
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\deney.py", line 295, in calis_duzeltme
+    metin, es, edits = duzelt(mevcut, amac, kosul, fp, fn, tohum + 100 * tur, den)
+                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\deney.py", line 226, in duzelt
+    y = model.sor(duzenleme.SISTEM_DUZENLEME_JSON, istem, tohum + d, bicim=duzenleme.SEMA)
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\..\hat\model.py", line 22, in sor
+    with urllib.request.urlopen(req, timeout=600) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error

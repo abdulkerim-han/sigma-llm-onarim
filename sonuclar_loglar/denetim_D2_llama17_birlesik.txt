@@ -1,0 +1,15 @@
+﻿GRUP | gecerli | P R F1 | bas_F1 kazanc | TP FP FN TN (toplam) || ozet.json
+duzeltme/gercek_hata/amac {'gecerli': '6/18', 'P': 1.0, 'R': 0.774, 'F1': 0.799, 'bas': 0.906, 'kazanc': -0.124} {'TP': 86, 'FP': 0, 'FN': 31, 'TN': 3674} || {'gecerli': 2, 'precision': 1.0, 'recall': 0.969, 'F1': 0.984, 'baslangic_F1': 1.0, 'onarim_kazanci': -0.016}
+duzeltme/gercek_hata/geri_bildirim {'gecerli': '12/18', 'P': 0.678, 'R': 0.328, 'F1': 0.301, 'bas': 0.906, 'kazanc': -0.6} {'TP': 76, 'FP': 643, 'FN': 256, 'TN': 6603} || {'gecerli': 5, 'precision': 0.5, 'recall': 0.013, 'F1': 0.024, 'baslangic_F1': 1.0, 'onarim_kazanci': -0.976}
+duzeltme/kontrollu_bozma/amac {'gecerli': '73/135', 'P': 0.413, 'R': 0.571, 'F1': 0.292, 'bas': 0.305, 'kazanc': -0.041} {'TP': 358, 'FP': 1965, 'FN': 381, 'TN': 43353} || {'gecerli': 38, 'precision': 0.354, 'recall': 0.486, 'F1': 0.204, 'baslangic_F1': 0.253, 'onarim_kazanci': -0.08}
+duzeltme/kontrollu_bozma/geri_bildirim {'gecerli': '69/135', 'P': 0.34, 'R': 0.5, 'F1': 0.223, 'bas': 0.305, 'kazanc': -0.026} {'TP': 310, 'FP': 1808, 'FN': 255, 'TN': 41182} || {'gecerli': 41, 'precision': 0.208, 'recall': 0.462, 'F1': 0.16, 'baslangic_F1': 0.253, 'onarim_kazanci': -0.044}
+uretim/uretim/aciklama {'gecerli': '32/51', 'P': 0.389, 'R': 0.548, 'F1': 0.276, 'bas': None, 'kazanc': None} {'TP': 137, 'FP': 1200, 'FN': 52, 'TN': 18807} || {'gecerli': 10, 'precision': 0.291, 'recall': 0.333, 'F1': 0.163, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/dongu {'gecerli': '40/51', 'P': 0.615, 'R': 0.542, 'F1': 0.385, 'bas': None, 'kazanc': None} {'TP': 192, 'FP': 1293, 'FN': 95, 'TN': 23674} || {'gecerli': 20, 'precision': 0.526, 'recall': 0.456, 'F1': 0.278, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/ornekli {'gecerli': '21/51', 'P': 0.7, 'R': 0.527, 'F1': 0.449, 'bas': None, 'kazanc': None} {'TP': 51, 'FP': 88, 'FN': 39, 'TN': 13082} || {'gecerli': 12, 'precision': 0.741, 'recall': 0.534, 'F1': 0.437, 'baslangic_F1': None, 'onarim_kazanci': None}
+
+Kayit sayisi: 459 | model cagrisi bitis nedenleri: {'stop': 1536, 'length': 2}
+TP/FP/FN uyusmazligi: 0
+Sizinti (istemde dogrulama/test komut satiri): 3
+   ('dogrulama', 'powershell_encode__04', 'C:\\Windows\\system32\\cmd.exe /K "doskey git=^"C:\\Program Files\\Git\\cmd\\git.exe^" ') 8
+   ('dogrulama', 'uretim__regedit_import_keys', '"C:\\WINDOWS\\system32\\cmd.exe" ') 21
+   ('dogrulama', 'susp_local_system_owner_account_discovery__10', '"C:\\WINDOWS\\system32\\cmd.exe" ') 5

@@ -1,0 +1,255 @@
+Test destegi (hedef sayisi): {'bitsadmin_download': 3, 'certutil_download': 11, 'cmd_del_execution': 4, 'csc_susp_dynamic_compilation': 89, 'hostname_execution': 1, 'net_user_add': 2, 'powershell_base64_invoke': 13, 'powershell_download_iex': 3, 'powershell_encode': 16, 'powershell_set_policies_to_unsecure_level': 10, 'reg_dumping_sensitive_hives': 1, 'regedit_import_keys': 1, 'sc_create_service': 1, 'sc_stop_service': 1, 'schtasks_creation': 5, 'susp_local_system_owner_account_discovery': 3, 'sysinternals_sysmon_config_update': 0}
+
+=== OLCUTLER (test; destek 0 kural haric). A: gecersiz duzeltme=baslangic, B: gecersiz=0, G: yalniz gecerli ===
+model      grup                              gecerlilik  makroA  makroB  makroG (n kural)  mikroA  mikroB  mikroG
+Llama      kontrollu_bozma/amac                  73/135   0.234   0.145        0.251 (12)   0.205   0.209   0.245
+Llama      kontrollu_bozma/geri_bildirim         69/135   0.254   0.131        0.217 (12)   0.258   0.192   0.244
+Llama      gercek_hata/amac                        6/18   0.865   0.266         0.859 (5)   0.854   0.396   0.847
+Llama      gercek_hata/geri_bildirim              12/18   0.506   0.201         0.330 (5)   0.169   0.142   0.145
+Llama      uretim/aciklama                        32/51   0.184   0.184        0.274 (14)   0.153   0.153   0.184
+Llama      uretim/ornekli                         21/51   0.196   0.196        0.411 (12)   0.171   0.171   0.526
+Llama      uretim/dongu                           40/51   0.313   0.313        0.442 (15)   0.201   0.201   0.226
+Phi        kontrollu_bozma/amac                  35/135   0.210   0.044         0.183 (8)   0.243   0.094   0.194
+Phi        kontrollu_bozma/geri_bildirim         31/135   0.240   0.065         0.215 (9)   0.217   0.171   0.226
+Phi        gercek_hata/amac                        5/18   0.763   0.102         0.354 (4)   0.720   0.370   0.566
+Phi        gercek_hata/geri_bildirim               0/18   0.906   0.000             - (0)   0.860   0.000       -
+Phi        uretim/aciklama                         0/51   0.000   0.000             - (0)   0.000   0.000       -
+Phi        uretim/ornekli                          0/51   0.000   0.000             - (0)   0.000   0.000       -
+Phi        uretim/dongu                            0/51   0.000   0.000             - (0)   0.000   0.000       -
+Gemma      kontrollu_bozma/amac                  49/135   0.254   0.083        0.242 (11)   0.290   0.121   0.216
+Gemma      kontrollu_bozma/geri_bildirim          5/135   0.232   0.004         0.074 (3)   0.273   0.020   0.179
+Gemma      gercek_hata/amac                        6/18   0.906   0.319         0.938 (4)   0.860   0.214   0.977
+Gemma      gercek_hata/geri_bildirim               0/18   0.906   0.000             - (0)   0.860   0.000       -
+Gemma      uretim/aciklama                         0/51   0.000   0.000             - (0)   0.000   0.000       -
+Gemma      uretim/ornekli                          0/51   0.000   0.000             - (0)   0.000   0.000       -
+Gemma      uretim/dongu                            0/51   0.000   0.000             - (0)   0.000   0.000       -
+Phi-LoRA   kontrollu_bozma/amac                 134/135   0.366   0.365        0.366 (12)   0.378   0.377   0.377
+Phi-LoRA   kontrollu_bozma/geri_bildirim        132/135   0.414   0.411        0.414 (12)   0.334   0.357   0.358
+Phi-LoRA   gercek_hata/amac                       18/18   0.789   0.789         0.789 (6)   0.845   0.845   0.845
+Phi-LoRA   gercek_hata/geri_bildirim              17/18   0.644   0.589         0.644 (6)   0.449   0.427   0.433
+Phi-LoRA   uretim/aciklama                        11/51   0.031   0.031         0.097 (8)   0.021   0.021   0.039
+Phi-LoRA   uretim/ornekli                         46/51   0.399   0.399        0.460 (16)   0.470   0.470   0.509
+Phi-LoRA   uretim/dongu                           51/51   0.516   0.516        0.516 (16)   0.616   0.616   0.616
+Llama-LoRA kontrollu_bozma/amac                 135/135   0.670   0.670        0.670 (12)   0.480   0.480   0.480
+Llama-LoRA kontrollu_bozma/geri_bildirim        135/135   0.708   0.708        0.708 (12)   0.475   0.475   0.475
+Llama-LoRA gercek_hata/amac                       18/18   0.779   0.779         0.779 (6)   0.720   0.720   0.720
+Llama-LoRA gercek_hata/geri_bildirim              18/18   0.781   0.781         0.781 (6)   0.852   0.852   0.852
+Llama-LoRA uretim/aciklama                        51/51   0.340   0.340        0.340 (16)   0.145   0.145   0.145
+Llama-LoRA uretim/ornekli                         51/51   0.528   0.528        0.528 (16)   0.568   0.568   0.568
+Llama-LoRA uretim/dongu                           51/51   0.470   0.470        0.470 (16)   0.524   0.524   0.524
+
+=== BIRINCIL (A: gecersiz duzeltme = baslangic, gecersiz uretim = 0; destek 0 kural haric) ===
+-- a) Taban modeller: kosul (12 test)
+  Llama: kontrollu_bozma geri_bildirim - amac          n=12 (0 olmayan 11) 0.234->0.254 fark=+0.020 [-0.020; +0.066] r=+0.12 pW=0.7646 pIsaret=0.3984 Holm=1.0000 HolmTum=1.0000
+  Llama: gercek_hata geri_bildirim - amac              n= 6 (0 olmayan  5) 0.865->0.506 fark=-0.358 [-0.678; -0.080] r=-0.73 pW=0.1875 pIsaret=0.1875 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim ornekli - aciklama                     n=16 (0 olmayan 13) 0.184->0.196 fark=+0.012 [-0.114; +0.160] r=-0.16 pW=0.6355 pIsaret=0.8691 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim dongu - ornekli                        n=16 (0 olmayan 13) 0.196->0.313 fark=+0.117 [-0.018; +0.217] r=+0.71 pW=0.0212 pIsaret=0.0774 Holm=0.2336 HolmTum=0.7009
+  Phi: kontrollu_bozma geri_bildirim - amac            n=12 (0 olmayan  8) 0.210->0.240 fark=+0.030 [+0.012; +0.053] r=+1.00 pW=0.0078 pIsaret=0.0078 Holm=0.0938 HolmTum=0.2969
+  Phi: gercek_hata geri_bildirim - amac                n= 6 (0 olmayan  3) 0.763->0.906 fark=+0.143 [+0.042; +0.254] r=+1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi: uretim ornekli - aciklama                       n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Phi: uretim dongu - ornekli                          n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: kontrollu_bozma geri_bildirim - amac          n=12 (0 olmayan  4) 0.254->0.232 fark=-0.022 [-0.066; +0.000] r=-0.60 pW=0.3750 pIsaret=0.3750 Holm=1.0000 HolmTum=1.0000
+  Gemma: gercek_hata geri_bildirim - amac              n= 6 (0 olmayan  0) 0.906->0.906 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: uretim ornekli - aciklama                     n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: uretim dongu - ornekli                        n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+-- b) Taban modeller arasi (14 test)
+  Phi - Llama: kontrollu_bozma/amac                    n=12 (0 olmayan 10) 0.234->0.210 fark=-0.024 [-0.086; +0.036] r=-0.22 pW=0.5762 pIsaret=0.4648 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: kontrollu_bozma/geri_bildirim           n=12 (0 olmayan  8) 0.254->0.240 fark=-0.014 [-0.075; +0.042] r=-0.11 pW=0.8438 pIsaret=0.6797 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: gercek_hata/amac                        n= 6 (0 olmayan  5) 0.865->0.763 fark=-0.102 [-0.253; +0.067] r=-0.60 pW=0.3125 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: gercek_hata/geri_bildirim               n= 6 (0 olmayan  5) 0.506->0.906 fark=+0.400 [+0.130; +0.688] r=+1.00 pW=0.0625 pIsaret=0.0625 Holm=0.5000 HolmTum=1.0000
+  Phi - Llama: uretim/aciklama                         n=16 (0 olmayan 11) 0.184->0.000 fark=-0.184 [-0.290; -0.090] r=-1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0117 HolmTum=0.0400
+  Phi - Llama: uretim/ornekli                          n=16 (0 olmayan  7) 0.196->0.000 fark=-0.196 [-0.354; -0.069] r=-1.00 pW=0.0156 pIsaret=0.0156 Holm=0.1562 HolmTum=0.5469
+  Phi - Llama: uretim/dongu                            n=16 (0 olmayan 13) 0.313->0.000 fark=-0.313 [-0.469; -0.176] r=-1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0034 HolmTum=0.0115
+  Gemma - Llama: kontrollu_bozma/amac                  n=12 (0 olmayan 10) 0.234->0.254 fark=+0.021 [-0.033; +0.075] r=+0.27 pW=0.4922 pIsaret=0.4883 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: kontrollu_bozma/geri_bildirim         n=12 (0 olmayan 10) 0.254->0.232 fark=-0.022 [-0.091; +0.038] r=-0.09 pW=0.8457 pIsaret=0.5840 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: gercek_hata/amac                      n= 6 (0 olmayan  2) 0.865->0.906 fark=+0.041 [+0.000; +0.121] r=+1.00 pW=0.5000 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: gercek_hata/geri_bildirim             n= 6 (0 olmayan  5) 0.506->0.906 fark=+0.400 [+0.130; +0.688] r=+1.00 pW=0.0625 pIsaret=0.0625 Holm=0.5000 HolmTum=1.0000
+  Gemma - Llama: uretim/aciklama                       n=16 (0 olmayan 11) 0.184->0.000 fark=-0.184 [-0.290; -0.090] r=-1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0117 HolmTum=0.0400
+  Gemma - Llama: uretim/ornekli                        n=16 (0 olmayan  7) 0.196->0.000 fark=-0.196 [-0.354; -0.069] r=-1.00 pW=0.0156 pIsaret=0.0156 Holm=0.1562 HolmTum=0.5469
+  Gemma - Llama: uretim/dongu                          n=16 (0 olmayan 13) 0.313->0.000 fark=-0.313 [-0.469; -0.176] r=-1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0034 HolmTum=0.0115
+-- c) LoRA - taban (14 test)
+  Phi-LoRA - Phi: kontrollu_bozma/amac                 n=12 (0 olmayan  8) 0.210->0.366 fark=+0.156 [+0.068; +0.256] r=+1.00 pW=0.0078 pIsaret=0.0078 Holm=0.0703 HolmTum=0.2969
+  Phi-LoRA - Phi: kontrollu_bozma/geri_bildirim        n=12 (0 olmayan  9) 0.240->0.414 fark=+0.173 [+0.063; +0.312] r=+0.91 pW=0.0117 pIsaret=0.0117 Holm=0.0938 HolmTum=0.4219
+  Phi-LoRA - Phi: gercek_hata/amac                     n= 6 (0 olmayan  3) 0.763->0.789 fark=+0.026 [-0.144; +0.180] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA - Phi: gercek_hata/geri_bildirim            n= 6 (0 olmayan  4) 0.906->0.644 fark=-0.262 [-0.441; -0.097] r=-1.00 pW=0.1250 pIsaret=0.1250 Holm=0.8750 HolmTum=1.0000
+  Phi-LoRA - Phi: uretim/aciklama                      n=16 (0 olmayan  4) 0.000->0.031 fark=+0.031 [+0.000; +0.082] r=+1.00 pW=0.1250 pIsaret=0.1250 Holm=0.8750 HolmTum=1.0000
+  Phi-LoRA - Phi: uretim/ornekli                       n=16 (0 olmayan 13) 0.000->0.399 fark=+0.399 [+0.278; +0.514] r=+1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0032 HolmTum=0.0115
+  Phi-LoRA - Phi: uretim/dongu                         n=16 (0 olmayan 15) 0.000->0.516 fark=+0.516 [+0.393; +0.646] r=+1.00 pW=0.0001 pIsaret=0.0001 Holm=0.0009 HolmTum=0.0029
+  Llama-LoRA - Llama: kontrollu_bozma/amac             n=12 (0 olmayan 12) 0.234->0.670 fark=+0.437 [+0.307; +0.579] r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0059 HolmTum=0.0215
+  Llama-LoRA - Llama: kontrollu_bozma/geri_bildirim    n=12 (0 olmayan 11) 0.254->0.708 fark=+0.454 [+0.308; +0.602] r=+1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0098 HolmTum=0.0400
+  Llama-LoRA - Llama: gercek_hata/amac                 n= 6 (0 olmayan  4) 0.865->0.779 fark=-0.086 [-0.213; +0.032] r=-0.40 pW=0.6250 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA - Llama: gercek_hata/geri_bildirim        n= 6 (0 olmayan  6) 0.506->0.781 fark=+0.275 [-0.047; +0.617] r=+0.57 pW=0.2500 pIsaret=0.2500 Holm=0.8750 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/aciklama                  n=16 (0 olmayan 12) 0.184->0.340 fark=+0.156 [-0.004; +0.337] r=+0.49 pW=0.1514 pIsaret=0.1069 Holm=0.8750 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/ornekli                   n=16 (0 olmayan 14) 0.196->0.528 fark=+0.331 [+0.200; +0.456] r=+0.94 pW=0.0006 pIsaret=0.0006 Holm=0.0067 HolmTum=0.0262
+  Llama-LoRA - Llama: uretim/dongu                     n=16 (0 olmayan 13) 0.313->0.470 fark=+0.157 [+0.016; +0.312] r=+0.49 pW=0.1272 pIsaret=0.0640 Holm=0.8750 HolmTum=1.0000
+-- d) LoRA modelleri: kosul (8 test)
+  Phi-LoRA: kontrollu_bozma geri_bildirim - amac       n=12 (0 olmayan  7) 0.366->0.414 fark=+0.048 [-0.010; +0.125] r=+0.50 pW=0.2969 pIsaret=0.2188 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA: gercek_hata geri_bildirim - amac           n= 6 (0 olmayan  3) 0.789->0.644 fark=-0.144 [-0.255; -0.041] r=-1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA: uretim ornekli - aciklama                  n=16 (0 olmayan 14) 0.031->0.399 fark=+0.368 [+0.219; +0.503] r=+0.92 pW=0.0009 pIsaret=0.0007 Holm=0.0068 HolmTum=0.0359
+  Phi-LoRA: uretim dongu - ornekli                     n=16 (0 olmayan 11) 0.399->0.516 fark=+0.117 [-0.004; +0.237] r=+0.59 pW=0.0879 pIsaret=0.0879 Holm=0.6152 HolmTum=1.0000
+  Llama-LoRA: kontrollu_bozma geri_bildirim - amac     n=12 (0 olmayan  7) 0.670->0.708 fark=+0.038 [-0.011; +0.100] r=+0.36 pW=0.4688 pIsaret=0.3125 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: gercek_hata geri_bildirim - amac         n= 6 (0 olmayan  4) 0.779->0.781 fark=+0.002 [-0.155; +0.143] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: uretim ornekli - aciklama                n=16 (0 olmayan 14) 0.340->0.528 fark=+0.188 [+0.021; +0.353] r=+0.52 pW=0.0887 pIsaret=0.0527 Holm=0.6152 HolmTum=1.0000
+  Llama-LoRA: uretim dongu - ornekli                   n=16 (0 olmayan  7) 0.528->0.470 fark=-0.057 [-0.142; +0.026] r=-0.29 pW=0.5781 pIsaret=0.3750 Holm=1.0000 HolmTum=1.0000
+
+=== UCTAN UCA (B: gecersiz = 0; destek 0 kural haric) ===
+-- a) Taban modeller: kosul (12 test)
+  Llama: kontrollu_bozma geri_bildirim - amac          n=12 (0 olmayan 11) 0.145->0.131 fark=-0.013 [-0.070; +0.048] r=-0.18 pW=0.6377 pIsaret=0.6768 Holm=1.0000 HolmTum=1.0000
+  Llama: gercek_hata geri_bildirim - amac              n= 6 (0 olmayan  5) 0.266->0.201 fark=-0.066 [-0.269; +0.156] r=-0.47 pW=0.3750 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim ornekli - aciklama                     n=16 (0 olmayan 13) 0.184->0.196 fark=+0.012 [-0.114; +0.160] r=-0.16 pW=0.6355 pIsaret=0.8691 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim dongu - ornekli                        n=16 (0 olmayan 13) 0.196->0.313 fark=+0.117 [-0.018; +0.217] r=+0.71 pW=0.0212 pIsaret=0.0774 Holm=0.2336 HolmTum=0.6584
+  Phi: kontrollu_bozma geri_bildirim - amac            n=12 (0 olmayan 11) 0.044->0.065 fark=+0.021 [-0.039; +0.092] r=+0.15 pW=0.7002 pIsaret=0.6387 Holm=1.0000 HolmTum=1.0000
+  Phi: gercek_hata geri_bildirim - amac                n= 6 (0 olmayan  2) 0.102->0.000 fark=-0.102 [-0.213; +0.000] r=-1.00 pW=0.5000 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Phi: uretim ornekli - aciklama                       n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Phi: uretim dongu - ornekli                          n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: kontrollu_bozma geri_bildirim - amac          n=12 (0 olmayan  9) 0.083->0.004 fark=-0.079 [-0.139; -0.028] r=-1.00 pW=0.0039 pIsaret=0.0039 Holm=0.0469 HolmTum=0.1328
+  Gemma: gercek_hata geri_bildirim - amac              n= 6 (0 olmayan  4) 0.319->0.000 fark=-0.319 [-0.542; -0.111] r=-1.00 pW=0.1250 pIsaret=0.1250 Holm=1.0000 HolmTum=1.0000
+  Gemma: uretim ornekli - aciklama                     n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: uretim dongu - ornekli                        n=16 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+-- b) Taban modeller arasi (14 test)
+  Phi - Llama: kontrollu_bozma/amac                    n=12 (0 olmayan 10) 0.145->0.044 fark=-0.100 [-0.166; -0.044] r=-1.00 pW=0.0020 pIsaret=0.0020 Holm=0.0176 HolmTum=0.0684
+  Phi - Llama: kontrollu_bozma/geri_bildirim           n=12 (0 olmayan 10) 0.131->0.065 fark=-0.066 [-0.124; -0.012] r=-0.78 pW=0.0273 pIsaret=0.0410 Holm=0.1641 HolmTum=0.8203
+  Phi - Llama: gercek_hata/amac                        n= 6 (0 olmayan  4) 0.266->0.102 fark=-0.165 [-0.278; -0.050] r=-0.80 pW=0.2500 pIsaret=0.2500 Holm=0.6250 HolmTum=1.0000
+  Phi - Llama: gercek_hata/geri_bildirim               n= 6 (0 olmayan  4) 0.201->0.000 fark=-0.201 [-0.413; -0.044] r=-1.00 pW=0.1250 pIsaret=0.1250 Holm=0.6250 HolmTum=1.0000
+  Phi - Llama: uretim/aciklama                         n=16 (0 olmayan 11) 0.184->0.000 fark=-0.184 [-0.290; -0.090] r=-1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0117 HolmTum=0.0371
+  Phi - Llama: uretim/ornekli                          n=16 (0 olmayan  7) 0.196->0.000 fark=-0.196 [-0.354; -0.069] r=-1.00 pW=0.0156 pIsaret=0.0156 Holm=0.1250 HolmTum=0.5156
+  Phi - Llama: uretim/dongu                            n=16 (0 olmayan 13) 0.313->0.000 fark=-0.313 [-0.469; -0.176] r=-1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0034 HolmTum=0.0115
+  Gemma - Llama: kontrollu_bozma/amac                  n=12 (0 olmayan 11) 0.145->0.083 fark=-0.061 [-0.134; +0.007] r=-0.48 pW=0.1748 pIsaret=0.1357 Holm=0.6250 HolmTum=1.0000
+  Gemma - Llama: kontrollu_bozma/geri_bildirim         n=12 (0 olmayan 12) 0.131->0.004 fark=-0.127 [-0.193; -0.065] r=-0.97 pW=0.0010 pIsaret=0.0010 Holm=0.0117 HolmTum=0.0371
+  Gemma - Llama: gercek_hata/amac                      n= 6 (0 olmayan  5) 0.266->0.319 fark=+0.053 [-0.167; +0.267] r=+0.27 pW=0.6875 pIsaret=0.7500 Holm=0.6875 HolmTum=1.0000
+  Gemma - Llama: gercek_hata/geri_bildirim             n= 6 (0 olmayan  4) 0.201->0.000 fark=-0.201 [-0.413; -0.044] r=-1.00 pW=0.1250 pIsaret=0.1250 Holm=0.6250 HolmTum=1.0000
+  Gemma - Llama: uretim/aciklama                       n=16 (0 olmayan 11) 0.184->0.000 fark=-0.184 [-0.290; -0.090] r=-1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0117 HolmTum=0.0371
+  Gemma - Llama: uretim/ornekli                        n=16 (0 olmayan  7) 0.196->0.000 fark=-0.196 [-0.354; -0.069] r=-1.00 pW=0.0156 pIsaret=0.0156 Holm=0.1250 HolmTum=0.5156
+  Gemma - Llama: uretim/dongu                          n=16 (0 olmayan 13) 0.313->0.000 fark=-0.313 [-0.469; -0.176] r=-1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0034 HolmTum=0.0115
+-- c) LoRA - taban (14 test)
+  Phi-LoRA - Phi: kontrollu_bozma/amac                 n=12 (0 olmayan 12) 0.044->0.365 fark=+0.321 [+0.230; +0.405] r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0059 HolmTum=0.0215
+  Phi-LoRA - Phi: kontrollu_bozma/geri_bildirim        n=12 (0 olmayan 12) 0.065->0.411 fark=+0.347 [+0.237; +0.459] r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0059 HolmTum=0.0215
+  Phi-LoRA - Phi: gercek_hata/amac                     n= 6 (0 olmayan  6) 0.102->0.789 fark=+0.687 [+0.568; +0.828] r=+1.00 pW=0.0312 pIsaret=0.0312 Holm=0.2188 HolmTum=0.9062
+  Phi-LoRA - Phi: gercek_hata/geri_bildirim            n= 6 (0 olmayan  6) 0.000->0.589 fark=+0.589 [+0.406; +0.721] r=+1.00 pW=0.0312 pIsaret=0.0312 Holm=0.2188 HolmTum=0.9062
+  Phi-LoRA - Phi: uretim/aciklama                      n=16 (0 olmayan  4) 0.000->0.031 fark=+0.031 [+0.000; +0.082] r=+1.00 pW=0.1250 pIsaret=0.1250 Holm=0.3750 HolmTum=1.0000
+  Phi-LoRA - Phi: uretim/ornekli                       n=16 (0 olmayan 13) 0.000->0.399 fark=+0.399 [+0.278; +0.514] r=+1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0032 HolmTum=0.0115
+  Phi-LoRA - Phi: uretim/dongu                         n=16 (0 olmayan 15) 0.000->0.516 fark=+0.516 [+0.393; +0.646] r=+1.00 pW=0.0001 pIsaret=0.0001 Holm=0.0009 HolmTum=0.0029
+  Llama-LoRA - Llama: kontrollu_bozma/amac             n=12 (0 olmayan 12) 0.145->0.670 fark=+0.526 [+0.412; +0.648] r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0059 HolmTum=0.0215
+  Llama-LoRA - Llama: kontrollu_bozma/geri_bildirim    n=12 (0 olmayan 12) 0.131->0.708 fark=+0.577 [+0.456; +0.702] r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0059 HolmTum=0.0215
+  Llama-LoRA - Llama: gercek_hata/amac                 n= 6 (0 olmayan  6) 0.266->0.779 fark=+0.513 [+0.369; +0.659] r=+1.00 pW=0.0312 pIsaret=0.0312 Holm=0.2188 HolmTum=0.9062
+  Llama-LoRA - Llama: gercek_hata/geri_bildirim        n= 6 (0 olmayan  6) 0.201->0.781 fark=+0.580 [+0.392; +0.765] r=+1.00 pW=0.0312 pIsaret=0.0312 Holm=0.2188 HolmTum=0.9062
+  Llama-LoRA - Llama: uretim/aciklama                  n=16 (0 olmayan 12) 0.184->0.340 fark=+0.156 [-0.004; +0.337] r=+0.49 pW=0.1514 pIsaret=0.1069 Holm=0.3750 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/ornekli                   n=16 (0 olmayan 14) 0.196->0.528 fark=+0.331 [+0.200; +0.456] r=+0.94 pW=0.0006 pIsaret=0.0006 Holm=0.0059 HolmTum=0.0244
+  Llama-LoRA - Llama: uretim/dongu                     n=16 (0 olmayan 13) 0.313->0.470 fark=+0.157 [+0.016; +0.312] r=+0.49 pW=0.1272 pIsaret=0.0640 Holm=0.3750 HolmTum=1.0000
+-- d) LoRA modelleri: kosul (8 test)
+  Phi-LoRA: kontrollu_bozma geri_bildirim - amac       n=12 (0 olmayan  7) 0.365->0.411 fark=+0.047 [-0.009; +0.123] r=+0.57 pW=0.2188 pIsaret=0.1875 Holm=0.8750 HolmTum=1.0000
+  Phi-LoRA: gercek_hata geri_bildirim - amac           n= 6 (0 olmayan  4) 0.789->0.589 fark=-0.200 [-0.310; -0.089] r=-1.00 pW=0.1250 pIsaret=0.1250 Holm=0.6250 HolmTum=1.0000
+  Phi-LoRA: uretim ornekli - aciklama                  n=16 (0 olmayan 14) 0.031->0.399 fark=+0.368 [+0.219; +0.503] r=+0.92 pW=0.0009 pIsaret=0.0007 Holm=0.0068 HolmTum=0.0333
+  Phi-LoRA: uretim dongu - ornekli                     n=16 (0 olmayan 11) 0.399->0.516 fark=+0.117 [-0.004; +0.237] r=+0.59 pW=0.0879 pIsaret=0.0879 Holm=0.6152 HolmTum=1.0000
+  Llama-LoRA: kontrollu_bozma geri_bildirim - amac     n=12 (0 olmayan  7) 0.670->0.708 fark=+0.038 [-0.011; +0.100] r=+0.36 pW=0.4688 pIsaret=0.3125 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: gercek_hata geri_bildirim - amac         n= 6 (0 olmayan  4) 0.779->0.781 fark=+0.002 [-0.155; +0.143] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: uretim ornekli - aciklama                n=16 (0 olmayan 14) 0.340->0.528 fark=+0.188 [+0.021; +0.353] r=+0.52 pW=0.0887 pIsaret=0.0527 Holm=0.6152 HolmTum=1.0000
+  Llama-LoRA: uretim dongu - ornekli                   n=16 (0 olmayan  7) 0.528->0.470 fark=-0.057 [-0.142; +0.026] r=-0.29 pW=0.5781 pIsaret=0.3750 Holm=1.0000 HolmTum=1.0000
+
+=== IKINCIL (G: yalniz gecerli ciktilar; destek 0 kural haric) ===
+-- a) Taban modeller: kosul (6 test)
+  Llama: kontrollu_bozma geri_bildirim - amac          n=12 (0 olmayan 11) 0.251->0.217 fark=-0.033 [-0.115; +0.062] r=-0.39 pW=0.2783 pIsaret=0.4932 Holm=1.0000 HolmTum=1.0000
+  Llama: gercek_hata geri_bildirim - amac              n= 4 (0 olmayan  4) 0.824->0.245 fark=-0.579 [-0.964; -0.108] r=-0.80 pW=0.2500 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim ornekli - aciklama                     n=10 (0 olmayan  9) 0.231->0.397 fark=+0.166 [-0.046; +0.392] r=+0.42 pW=0.3008 pIsaret=0.1953 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim dongu - ornekli                        n=12 (0 olmayan  9) 0.411->0.403 fark=-0.008 [-0.152; +0.102] r=+0.20 pW=0.6523 pIsaret=0.9336 Holm=1.0000 HolmTum=1.0000
+  Phi: kontrollu_bozma geri_bildirim - amac            n= 6 (0 olmayan  6) 0.118->0.199 fark=+0.082 [-0.052; +0.216] r=+0.43 pW=0.4375 pIsaret=0.3438 Holm=1.0000 HolmTum=1.0000
+  Phi: gercek_hata geri_bildirim - amac                ortak kural yok
+  Phi: uretim ornekli - aciklama                       ortak kural yok
+  Phi: uretim dongu - ornekli                          ortak kural yok
+  Gemma: kontrollu_bozma geri_bildirim - amac          n= 3 (0 olmayan  3) 0.059->0.074 fark=+0.015 [-0.035; +0.068] r=+0.33 pW=0.7500 pIsaret=0.7500 Holm=1.0000 HolmTum=1.0000
+  Gemma: gercek_hata geri_bildirim - amac              ortak kural yok
+  Gemma: uretim ornekli - aciklama                     ortak kural yok
+  Gemma: uretim dongu - ornekli                        ortak kural yok
+-- b) Taban modeller arasi (6 test)
+  Phi - Llama: kontrollu_bozma/amac                    n= 8 (0 olmayan  7) 0.330->0.183 fark=-0.146 [-0.299; +0.005] r=-0.64 pW=0.1562 pIsaret=0.1250 Holm=0.9375 HolmTum=1.0000
+  Phi - Llama: kontrollu_bozma/geri_bildirim           n= 9 (0 olmayan  8) 0.233->0.215 fark=-0.018 [-0.082; +0.051] r=-0.28 pW=0.5469 pIsaret=0.6328 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: gercek_hata/amac                        n= 3 (0 olmayan  3) 0.932->0.471 fark=-0.461 [-1.000; +0.032] r=-0.67 pW=0.5000 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: gercek_hata/geri_bildirim               ortak kural yok
+  Phi - Llama: uretim/aciklama                         ortak kural yok
+  Phi - Llama: uretim/ornekli                          ortak kural yok
+  Phi - Llama: uretim/dongu                            ortak kural yok
+  Gemma - Llama: kontrollu_bozma/amac                  n=11 (0 olmayan 10) 0.243->0.242 fark=-0.001 [-0.122; +0.118] r=+0.02 pW=1.0000 pIsaret=0.9746 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: kontrollu_bozma/geri_bildirim         n= 3 (0 olmayan  3) 0.072->0.074 fark=+0.001 [-0.018; +0.011] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: gercek_hata/amac                      n= 3 (0 olmayan  1) 0.989->1.000 fark=+0.011 [+0.000; +0.032] r=+1.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: gercek_hata/geri_bildirim             ortak kural yok
+  Gemma - Llama: uretim/aciklama                       ortak kural yok
+  Gemma - Llama: uretim/ornekli                        ortak kural yok
+  Gemma - Llama: uretim/dongu                          ortak kural yok
+-- c) LoRA - taban (10 test)
+  Phi-LoRA - Phi: kontrollu_bozma/amac                 n= 8 (0 olmayan  7) 0.183->0.410 fark=+0.227 [+0.103; +0.351] r=+0.93 pW=0.0312 pIsaret=0.0312 Holm=0.2500 HolmTum=0.8750
+  Phi-LoRA - Phi: kontrollu_bozma/geri_bildirim        n= 9 (0 olmayan  7) 0.215->0.411 fark=+0.196 [+0.067; +0.338] r=+0.93 pW=0.0312 pIsaret=0.0312 Holm=0.2500 HolmTum=0.8750
+  Phi-LoRA - Phi: gercek_hata/amac                     n= 4 (0 olmayan  3) 0.354->0.811 fark=+0.458 [+0.167; +0.708] r=+1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA - Phi: gercek_hata/geri_bildirim            ortak kural yok
+  Phi-LoRA - Phi: uretim/aciklama                      ortak kural yok
+  Phi-LoRA - Phi: uretim/ornekli                       ortak kural yok
+  Phi-LoRA - Phi: uretim/dongu                         ortak kural yok
+  Llama-LoRA - Llama: kontrollu_bozma/amac             n=12 (0 olmayan 12) 0.251->0.670 fark=+0.420 [+0.302; +0.558] r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0049 HolmTum=0.0146
+  Llama-LoRA - Llama: kontrollu_bozma/geri_bildirim    n=12 (0 olmayan 11) 0.217->0.708 fark=+0.491 [+0.350; +0.635] r=+1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0088 HolmTum=0.0283
+  Llama-LoRA - Llama: gercek_hata/amac                 n= 5 (0 olmayan  4) 0.859->0.785 fark=-0.075 [-0.249; +0.095] r=-0.40 pW=0.6250 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA - Llama: gercek_hata/geri_bildirim        n= 5 (0 olmayan  4) 0.330->0.804 fark=+0.474 [+0.187; +0.762] r=+1.00 pW=0.1250 pIsaret=0.1250 Holm=0.7500 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/aciklama                  n=14 (0 olmayan 12) 0.274->0.389 fark=+0.114 [-0.141; +0.354] r=+0.35 pW=0.3096 pIsaret=0.3979 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/ornekli                   n=12 (0 olmayan 10) 0.411->0.537 fark=+0.126 [-0.081; +0.337] r=+0.38 pW=0.3223 pIsaret=0.2773 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/dongu                     n=15 (0 olmayan 13) 0.442->0.465 fark=+0.023 [-0.179; +0.220] r=-0.01 pW=1.0000 pIsaret=0.8289 Holm=1.0000 HolmTum=1.0000
+-- d) LoRA modelleri: kosul (8 test)
+  Phi-LoRA: kontrollu_bozma geri_bildirim - amac       n=12 (0 olmayan  7) 0.366->0.414 fark=+0.048 [-0.010; +0.125] r=+0.50 pW=0.2969 pIsaret=0.2188 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA: gercek_hata geri_bildirim - amac           n= 6 (0 olmayan  3) 0.789->0.644 fark=-0.144 [-0.255; -0.041] r=-1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA: uretim ornekli - aciklama                  n= 8 (0 olmayan  8) 0.097->0.463 fark=+0.367 [+0.053; +0.643] r=+0.72 pW=0.0781 pIsaret=0.0625 Holm=0.6250 HolmTum=1.0000
+  Phi-LoRA: uretim dongu - ornekli                     n=16 (0 olmayan 10) 0.460->0.516 fark=+0.057 [-0.079; +0.181] r=+0.38 pW=0.3223 pIsaret=0.4355 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: kontrollu_bozma geri_bildirim - amac     n=12 (0 olmayan  7) 0.670->0.708 fark=+0.038 [-0.011; +0.100] r=+0.36 pW=0.4688 pIsaret=0.3125 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: gercek_hata geri_bildirim - amac         n= 6 (0 olmayan  4) 0.779->0.781 fark=+0.002 [-0.155; +0.143] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: uretim ornekli - aciklama                n=16 (0 olmayan 14) 0.340->0.528 fark=+0.188 [+0.021; +0.353] r=+0.52 pW=0.0887 pIsaret=0.0527 Holm=0.6250 HolmTum=1.0000
+  Llama-LoRA: uretim dongu - ornekli                   n=16 (0 olmayan  7) 0.528->0.470 fark=-0.057 [-0.142; +0.026] r=-0.29 pW=0.5781 pIsaret=0.3750 Holm=1.0000 HolmTum=1.0000
+
+=== ESKI TANIM (A, destek 0 kuralda F1 = 0; K-36/K-39/K-41 ile karsilastirma) ===
+-- a) Taban modeller: kosul (12 test)
+  Llama: kontrollu_bozma geri_bildirim - amac          n=13 (0 olmayan 11) 0.216->0.234 fark=+0.019 [-0.019; +0.060] r=+0.12 pW=0.7646 pIsaret=0.3984 Holm=1.0000 HolmTum=1.0000
+  Llama: gercek_hata geri_bildirim - amac              n= 6 (0 olmayan  5) 0.865->0.506 fark=-0.358 [-0.678; -0.080] r=-0.73 pW=0.1875 pIsaret=0.1875 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim ornekli - aciklama                     n=17 (0 olmayan 13) 0.173->0.185 fark=+0.012 [-0.113; +0.154] r=-0.16 pW=0.6355 pIsaret=0.8691 Holm=1.0000 HolmTum=1.0000
+  Llama: uretim dongu - ornekli                        n=17 (0 olmayan 13) 0.185->0.295 fark=+0.110 [-0.012; +0.207] r=+0.71 pW=0.0212 pIsaret=0.0774 Holm=0.2336 HolmTum=0.7009
+  Phi: kontrollu_bozma geri_bildirim - amac            n=13 (0 olmayan  8) 0.194->0.222 fark=+0.028 [+0.010; +0.049] r=+1.00 pW=0.0078 pIsaret=0.0078 Holm=0.0938 HolmTum=0.2969
+  Phi: gercek_hata geri_bildirim - amac                n= 6 (0 olmayan  3) 0.763->0.906 fark=+0.143 [+0.042; +0.254] r=+1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi: uretim ornekli - aciklama                       n=17 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Phi: uretim dongu - ornekli                          n=17 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: kontrollu_bozma geri_bildirim - amac          n=13 (0 olmayan  4) 0.235->0.214 fark=-0.020 [-0.061; +0.000] r=-0.60 pW=0.3750 pIsaret=0.3750 Holm=1.0000 HolmTum=1.0000
+  Gemma: gercek_hata geri_bildirim - amac              n= 6 (0 olmayan  0) 0.906->0.906 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: uretim ornekli - aciklama                     n=17 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Gemma: uretim dongu - ornekli                        n=17 (0 olmayan  0) 0.000->0.000 fark=+0.000 [+0.000; +0.000] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+-- b) Taban modeller arasi (14 test)
+  Phi - Llama: kontrollu_bozma/amac                    n=13 (0 olmayan 10) 0.216->0.194 fark=-0.022 [-0.080; +0.032] r=-0.22 pW=0.5762 pIsaret=0.4648 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: kontrollu_bozma/geri_bildirim           n=13 (0 olmayan  8) 0.234->0.222 fark=-0.013 [-0.071; +0.038] r=-0.11 pW=0.8438 pIsaret=0.6797 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: gercek_hata/amac                        n= 6 (0 olmayan  5) 0.865->0.763 fark=-0.102 [-0.253; +0.067] r=-0.60 pW=0.3125 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi - Llama: gercek_hata/geri_bildirim               n= 6 (0 olmayan  5) 0.506->0.906 fark=+0.400 [+0.130; +0.688] r=+1.00 pW=0.0625 pIsaret=0.0625 Holm=0.5000 HolmTum=1.0000
+  Phi - Llama: uretim/aciklama                         n=17 (0 olmayan 11) 0.173->0.000 fark=-0.173 [-0.274; -0.083] r=-1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0117 HolmTum=0.0400
+  Phi - Llama: uretim/ornekli                          n=17 (0 olmayan  7) 0.185->0.000 fark=-0.185 [-0.334; -0.061] r=-1.00 pW=0.0156 pIsaret=0.0156 Holm=0.1562 HolmTum=0.5469
+  Phi - Llama: uretim/dongu                            n=17 (0 olmayan 13) 0.295->0.000 fark=-0.295 [-0.448; -0.159] r=-1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0034 HolmTum=0.0115
+  Gemma - Llama: kontrollu_bozma/amac                  n=13 (0 olmayan 10) 0.216->0.235 fark=+0.019 [-0.031; +0.069] r=+0.27 pW=0.4922 pIsaret=0.4883 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: kontrollu_bozma/geri_bildirim         n=13 (0 olmayan 10) 0.234->0.214 fark=-0.020 [-0.086; +0.035] r=-0.09 pW=0.8457 pIsaret=0.5840 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: gercek_hata/amac                      n= 6 (0 olmayan  2) 0.865->0.906 fark=+0.041 [+0.000; +0.121] r=+1.00 pW=0.5000 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Gemma - Llama: gercek_hata/geri_bildirim             n= 6 (0 olmayan  5) 0.506->0.906 fark=+0.400 [+0.130; +0.688] r=+1.00 pW=0.0625 pIsaret=0.0625 Holm=0.5000 HolmTum=1.0000
+  Gemma - Llama: uretim/aciklama                       n=17 (0 olmayan 11) 0.173->0.000 fark=-0.173 [-0.274; -0.083] r=-1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0117 HolmTum=0.0400
+  Gemma - Llama: uretim/ornekli                        n=17 (0 olmayan  7) 0.185->0.000 fark=-0.185 [-0.334; -0.061] r=-1.00 pW=0.0156 pIsaret=0.0156 Holm=0.1562 HolmTum=0.5469
+  Gemma - Llama: uretim/dongu                          n=17 (0 olmayan 13) 0.295->0.000 fark=-0.295 [-0.448; -0.159] r=-1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0034 HolmTum=0.0115
+-- c) LoRA - taban (14 test)
+  Phi-LoRA - Phi: kontrollu_bozma/amac                 n=13 (0 olmayan  8) 0.194->0.338 fark=+0.144 [+0.059; +0.242] r=+1.00 pW=0.0078 pIsaret=0.0078 Holm=0.0703 HolmTum=0.2969
+  Phi-LoRA - Phi: kontrollu_bozma/geri_bildirim        n=13 (0 olmayan  9) 0.222->0.382 fark=+0.160 [+0.055; +0.294] r=+0.91 pW=0.0117 pIsaret=0.0117 Holm=0.0938 HolmTum=0.4219
+  Phi-LoRA - Phi: gercek_hata/amac                     n= 6 (0 olmayan  3) 0.763->0.789 fark=+0.026 [-0.144; +0.180] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA - Phi: gercek_hata/geri_bildirim            n= 6 (0 olmayan  4) 0.906->0.644 fark=-0.262 [-0.441; -0.097] r=-1.00 pW=0.1250 pIsaret=0.1250 Holm=0.8750 HolmTum=1.0000
+  Phi-LoRA - Phi: uretim/aciklama                      n=17 (0 olmayan  4) 0.000->0.030 fark=+0.030 [+0.000; +0.078] r=+1.00 pW=0.1250 pIsaret=0.1250 Holm=0.8750 HolmTum=1.0000
+  Phi-LoRA - Phi: uretim/ornekli                       n=17 (0 olmayan 13) 0.000->0.376 fark=+0.376 [+0.253; +0.492] r=+1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0032 HolmTum=0.0115
+  Phi-LoRA - Phi: uretim/dongu                         n=17 (0 olmayan 15) 0.000->0.486 fark=+0.486 [+0.352; +0.620] r=+1.00 pW=0.0001 pIsaret=0.0001 Holm=0.0009 HolmTum=0.0029
+  Llama-LoRA - Llama: kontrollu_bozma/amac             n=13 (0 olmayan 12) 0.216->0.619 fark=+0.403 [+0.271; +0.549] r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0059 HolmTum=0.0215
+  Llama-LoRA - Llama: kontrollu_bozma/geri_bildirim    n=13 (0 olmayan 11) 0.234->0.654 fark=+0.419 [+0.274; +0.575] r=+1.00 pW=0.0010 pIsaret=0.0010 Holm=0.0098 HolmTum=0.0400
+  Llama-LoRA - Llama: gercek_hata/amac                 n= 6 (0 olmayan  4) 0.865->0.779 fark=-0.086 [-0.213; +0.032] r=-0.40 pW=0.6250 pIsaret=0.5000 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA - Llama: gercek_hata/geri_bildirim        n= 6 (0 olmayan  6) 0.506->0.781 fark=+0.275 [-0.047; +0.617] r=+0.57 pW=0.2500 pIsaret=0.2500 Holm=0.8750 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/aciklama                  n=17 (0 olmayan 12) 0.173->0.320 fark=+0.147 [-0.008; +0.319] r=+0.49 pW=0.1514 pIsaret=0.1069 Holm=0.8750 HolmTum=1.0000
+  Llama-LoRA - Llama: uretim/ornekli                   n=17 (0 olmayan 14) 0.185->0.497 fark=+0.312 [+0.185; +0.438] r=+0.94 pW=0.0006 pIsaret=0.0006 Holm=0.0067 HolmTum=0.0262
+  Llama-LoRA - Llama: uretim/dongu                     n=17 (0 olmayan 13) 0.295->0.443 fark=+0.148 [+0.014; +0.291] r=+0.49 pW=0.1272 pIsaret=0.0640 Holm=0.8750 HolmTum=1.0000
+-- d) LoRA modelleri: kosul (8 test)
+  Phi-LoRA: kontrollu_bozma geri_bildirim - amac       n=13 (0 olmayan  7) 0.338->0.382 fark=+0.044 [-0.010; +0.116] r=+0.50 pW=0.2969 pIsaret=0.2188 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA: gercek_hata geri_bildirim - amac           n= 6 (0 olmayan  3) 0.789->0.644 fark=-0.144 [-0.255; -0.041] r=-1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000 HolmTum=1.0000
+  Phi-LoRA: uretim ornekli - aciklama                  n=17 (0 olmayan 14) 0.030->0.376 fark=+0.346 [+0.200; +0.479] r=+0.92 pW=0.0009 pIsaret=0.0007 Holm=0.0068 HolmTum=0.0359
+  Phi-LoRA: uretim dongu - ornekli                     n=17 (0 olmayan 11) 0.376->0.486 fark=+0.110 [-0.003; +0.223] r=+0.59 pW=0.0879 pIsaret=0.0879 Holm=0.6152 HolmTum=1.0000
+  Llama-LoRA: kontrollu_bozma geri_bildirim - amac     n=13 (0 olmayan  7) 0.619->0.654 fark=+0.035 [-0.010; +0.093] r=+0.36 pW=0.4688 pIsaret=0.3125 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: gercek_hata geri_bildirim - amac         n= 6 (0 olmayan  4) 0.779->0.781 fark=+0.002 [-0.155; +0.143] r=+0.00 pW=1.0000 pIsaret=1.0000 Holm=1.0000 HolmTum=1.0000
+  Llama-LoRA: uretim ornekli - aciklama                n=17 (0 olmayan 14) 0.320->0.497 fark=+0.177 [+0.017; +0.336] r=+0.52 pW=0.0887 pIsaret=0.0527 Holm=0.6152 HolmTum=1.0000
+  Llama-LoRA: uretim dongu - ornekli                   n=17 (0 olmayan  7) 0.497->0.443 fark=-0.054 [-0.134; +0.026] r=-0.29 pW=0.5781 pIsaret=0.3750 Holm=1.0000 HolmTum=1.0000

@@ -1,0 +1,6 @@
+davranis 866 | hedef sayilari ayni: True
+hazir kurallarda fark: yok
+  karsilastirilamadi: Phi-LoRA|uretim|dongu OTRF_A (denetim motoru bazi kurallari islemiyor)
+  karsilastirilamadi: Phi-LoRA|uretim|dongu OTRF_B (denetim motoru bazi kurallari islemiyor)
+makro F1: 88 hucre karsilastirildi, en buyuk fark 0.0000, farkli: 0
+denetim motorunun islemedigi benzersiz kural: 1 / 640 {'NotImplementedError: anahtar kelime': 1} | etkilenen deneme 1

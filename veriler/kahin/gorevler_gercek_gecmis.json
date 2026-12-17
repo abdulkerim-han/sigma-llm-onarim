@@ -1,0 +1,1295 @@
+[
+ {
+  "gorev_id": "gecmis__powershell_encode__b3327f",
+  "kural_id": "powershell_encode",
+  "sigmahq_id": "fb843269-508c-4b76-8b8d-88679db22ce7",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "6ad44598ee57e883def8a3d9d392b302161e3517",
+   "tarih": "2022-02-10",
+   "mesaj": "fix: several FPs against a fresh installed Windows with example applications and basic user interaction 2",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " -Encoding ",
+    " -ec ",
+    "C:\\Packages\\Plugins\\Microsoft.GuestConfiguration.ConfigurationforWindows\\",
+    "\\gc_worker.exe",
+    "\\pwsh.exe"
+   ],
+   "fazla_deger": [],
+   "kosul": [
+    "selection",
+    "selection and not 1 of filter_*"
+   ]
+  },
+  "orijinal_yaml": "title: Suspicious Execution of Powershell with Base64\nid: fb843269-508c-4b76-8b8d-88679db22ce7\nstatus: test\ndescription: Commandline to launch powershell with a base64 payload\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1059.001/T1059.001.md#atomic-test-20---powershell-invoke-known-malicious-cmdlets\n- https://unit42.paloaltonetworks.com/unit42-pulling-back-the-curtains-on-encodedcommand-powershell-attacks/\n- https://mikefrobbins.com/2017/06/15/simple-obfuscation-with-powershell-using-base64-encoding/\nauthor: frack113\ndate: 2022-01-02\nmodified: 2023-01-05\ntags:\n- attack.execution\n- attack.t1059.001\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image|endswith:\n    - \\powershell.exe\n    - \\pwsh.exe\n    CommandLine|contains:\n    - ' -e '\n    - ' -en '\n    - ' -enc '\n    - ' -enco'\n    - ' -ec '\n  filter_encoding:\n    CommandLine|contains: ' -Encoding '\n  filter_azure:\n    ParentImage|contains:\n    - C:\\Packages\\Plugins\\Microsoft.GuestConfiguration.ConfigurationforWindows\\\n    - \\gc_worker.exe\n  condition: selection and not 1 of filter_*\nfalsepositives:\n- Unknown\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_encode/info.yml\n",
+  "bozuk_yaml": "title: Suspicious Execution of Powershell with Base64 \nid: fb843269-508c-4b76-8b8d-88679db22ce7\nstatus: experimental\ndescription: Commandline to lauch powershell with a base64 payload \nauthor: frack113\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1059.001/T1059.001.md#atomic-test-20---powershell-invoke-known-malicious-cmdlets\n    - https://unit42.paloaltonetworks.com/unit42-pulling-back-the-curtains-on-encodedcommand-powershell-attacks/\n    - https://mikefrobbins.com/2017/06/15/simple-obfuscation-with-powershell-using-base64-encoding/\ndate: 2022/01/02\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        Image|endswith: \\powershell.exe\n        CommandLine|contains:\n            - ' -e '\n            - ' -en '\n            - ' -enc '\n            - ' -enco'\n    condition: selection\nfalsepositives:\n    - Unknown\nlevel: medium\ntags:\n    - attack.execution\n    - attack.t1059.001\n",
+  "model_yaml": "title: Suspicious Execution of Powershell with Base64\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image|endswith: \\powershell.exe\n    CommandLine|contains:\n    - ' -e '\n    - ' -en '\n    - ' -enc '\n    - ' -enco'\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    101,
+    3,
+    1
+   ],
+   "dogrulama": [
+    17,
+    0,
+    0
+   ],
+   "test": [
+    16,
+    0,
+    0
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    102,
+    3,
+    0
+   ],
+   "dogrulama": [
+    17,
+    0,
+    0
+   ],
+   "test": [
+    16,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 4,
+  "testte_olculur": false,
+  "hata_kategorisi": "eksik deger",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__powershell_encode__fd32c6",
+  "kural_id": "powershell_encode",
+  "sigmahq_id": "fb843269-508c-4b76-8b8d-88679db22ce7",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "5f37a1e25f7cc49381751e30f876cfb11bb95c4d",
+   "tarih": "2022-01-02",
+   "mesaj": "Update win_pc_susp_powershell_encode.yml",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " -Encoding ",
+    " -e ",
+    " -ec ",
+    " -en ",
+    " -enc ",
+    " -enco",
+    "C:\\Packages\\Plugins\\Microsoft.GuestConfiguration.ConfigurationforWindows\\",
+    "\\gc_worker.exe",
+    "\\pwsh.exe"
+   ],
+   "fazla_deger": [
+    "-e ",
+    "=="
+   ],
+   "kosul": [
+    "selection",
+    "selection and not 1 of filter_*"
+   ]
+  },
+  "orijinal_yaml": "title: Suspicious Execution of Powershell with Base64\nid: fb843269-508c-4b76-8b8d-88679db22ce7\nstatus: test\ndescription: Commandline to launch powershell with a base64 payload\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1059.001/T1059.001.md#atomic-test-20---powershell-invoke-known-malicious-cmdlets\n- https://unit42.paloaltonetworks.com/unit42-pulling-back-the-curtains-on-encodedcommand-powershell-attacks/\n- https://mikefrobbins.com/2017/06/15/simple-obfuscation-with-powershell-using-base64-encoding/\nauthor: frack113\ndate: 2022-01-02\nmodified: 2023-01-05\ntags:\n- attack.execution\n- attack.t1059.001\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image|endswith:\n    - \\powershell.exe\n    - \\pwsh.exe\n    CommandLine|contains:\n    - ' -e '\n    - ' -en '\n    - ' -enc '\n    - ' -enco'\n    - ' -ec '\n  filter_encoding:\n    CommandLine|contains: ' -Encoding '\n  filter_azure:\n    ParentImage|contains:\n    - C:\\Packages\\Plugins\\Microsoft.GuestConfiguration.ConfigurationforWindows\\\n    - \\gc_worker.exe\n  condition: selection and not 1 of filter_*\nfalsepositives:\n- Unknown\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_encode/info.yml\n",
+  "bozuk_yaml": "title: Suspicious Execution of Powershell with Base64 \nid: fb843269-508c-4b76-8b8d-88679db22ce7\nstatus: experimental\ndescription: Commandline to lauch powershell with a base64 payload \nauthor: frack113\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1059.001/T1059.001.md#atomic-test-20---powershell-invoke-known-malicious-cmdlets\ndate: 2022/01/02\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        Image|endswith: \\powershell.exe\n        CommandLine|contains|all:\n            - '-e '\n            - '==' # not all base64 have the ==\n    condition: selection\nfalsepositives:\n    - Unknown\nlevel: medium\ntags:\n    - attack.execution\n    - attack.t1059.001\n",
+  "model_yaml": "title: Suspicious Execution of Powershell with Base64\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image|endswith: \\powershell.exe\n    CommandLine|contains|all:\n    - '-e '\n    - ==\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    1,
+    0,
+    101
+   ],
+   "dogrulama": [
+    0,
+    0,
+    17
+   ],
+   "test": [
+    0,
+    0,
+    16
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    102,
+    3,
+    0
+   ],
+   "dogrulama": [
+    17,
+    0,
+    0
+   ],
+   "test": [
+    16,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 101,
+  "testte_olculur": true,
+  "hata_kategorisi": "eksik deger",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__powershell_encode__3ec0b6",
+  "kural_id": "powershell_encode",
+  "sigmahq_id": "fb843269-508c-4b76-8b8d-88679db22ce7",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "757bf95ecb939b834034cbcfced2b0a12e938827",
+   "tarih": "2022-01-02",
+   "mesaj": "fix detection",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " -Encoding ",
+    " -e ",
+    " -ec ",
+    " -en ",
+    " -enc ",
+    " -enco",
+    "C:\\Packages\\Plugins\\Microsoft.GuestConfiguration.ConfigurationforWindows\\",
+    "\\gc_worker.exe",
+    "\\pwsh.exe"
+   ],
+   "fazla_deger": [
+    "-e ",
+    "=="
+   ],
+   "kosul": [
+    "selection",
+    "selection and not 1 of filter_*"
+   ]
+  },
+  "orijinal_yaml": "title: Suspicious Execution of Powershell with Base64\nid: fb843269-508c-4b76-8b8d-88679db22ce7\nstatus: test\ndescription: Commandline to launch powershell with a base64 payload\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1059.001/T1059.001.md#atomic-test-20---powershell-invoke-known-malicious-cmdlets\n- https://unit42.paloaltonetworks.com/unit42-pulling-back-the-curtains-on-encodedcommand-powershell-attacks/\n- https://mikefrobbins.com/2017/06/15/simple-obfuscation-with-powershell-using-base64-encoding/\nauthor: frack113\ndate: 2022-01-02\nmodified: 2023-01-05\ntags:\n- attack.execution\n- attack.t1059.001\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image|endswith:\n    - \\powershell.exe\n    - \\pwsh.exe\n    CommandLine|contains:\n    - ' -e '\n    - ' -en '\n    - ' -enc '\n    - ' -enco'\n    - ' -ec '\n  filter_encoding:\n    CommandLine|contains: ' -Encoding '\n  filter_azure:\n    ParentImage|contains:\n    - C:\\Packages\\Plugins\\Microsoft.GuestConfiguration.ConfigurationforWindows\\\n    - \\gc_worker.exe\n  condition: selection and not 1 of filter_*\nfalsepositives:\n- Unknown\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_encode/info.yml\n",
+  "bozuk_yaml": "title: Suspicious Execution of Powershell with Base64 \nid: fb843269-508c-4b76-8b8d-88679db22ce7\nstatus: experimental\ndescription: Commandline to lauch powershell with a base64 payload \nauthor: frack113\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1059.001/T1059.001.md#atomic-test-20---powershell-invoke-known-malicious-cmdlets\ndate: 2022/01/02\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        Image|endswith: \\powershell.exe\n        CommandLine|contains:\n            - '-e '\n            - '==' # not all base64 have the ==\n    condition: selection\nfalsepositives:\n    - Unknown\nlevel: medium\ntags:\n    - attack.execution\n    - attack.t1059.001\n",
+  "model_yaml": "title: Suspicious Execution of Powershell with Base64\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image|endswith: \\powershell.exe\n    CommandLine|contains:\n    - '-e '\n    - ==\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    42,
+    2,
+    60
+   ],
+   "dogrulama": [
+    6,
+    0,
+    11
+   ],
+   "test": [
+    7,
+    0,
+    9
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    102,
+    3,
+    0
+   ],
+   "dogrulama": [
+    17,
+    0,
+    0
+   ],
+   "test": [
+    16,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 62,
+  "testte_olculur": true,
+  "hata_kategorisi": "eksik deger",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__powershell_set_policies_to_unsecure_level__02efc1",
+  "kural_id": "powershell_set_policies_to_unsecure_level",
+  "sigmahq_id": "87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "7dbdd4d1c67aa1287e769352bb6f9925a306c02d",
+   "tarih": "2022-09-10",
+   "mesaj": "fix: fixing multiple FPs with the use of VSCode",
+   "yon": "dar ve genis",
+   "eksik_deger": [
+    "-ExecutionPolicy ByPass -File \"C:\\Program Files (x86)\\Avast Software\\Avast\\",
+    "-ExecutionPolicy ByPass -File \"C:\\Program Files\\Avast Software\\Avast",
+    "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files (x86)\\PowerShell\\7\\",
+    "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files\\PowerShell\\7\\",
+    "-executionpolicy ",
+    "Bypass",
+    "C:\\Program Files (x86)\\Avast Software\\Avast\\",
+    "C:\\Program Files\\Avast Software\\Avast\\",
+    "C:\\Windows\\SysWOW64\\msiexec.exe",
+    "C:\\Windows\\System32\\msiexec.exe",
+    "PowerShell.EXE",
+    "\\instup.exe",
+    "\\powershell.exe",
+    "\\powershell_ise.exe",
+    "\\pwsh.exe",
+    "powershell_ise.exe",
+    "pwsh.dll"
+   ],
+   "fazla_deger": [
+    " -executionpolicy ",
+    "RemoteSigned",
+    "bypass"
+   ],
+   "kosul": [
+    "option and level",
+    "all of selection_* and not 1 of filter_main_* and not 1 of filter_optional_*"
+   ]
+  },
+  "orijinal_yaml": "title: Change PowerShell Policies to an Insecure Level\nid: 87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180\nrelated:\n- id: cf2e938e-9a3e-4fe8-a347-411642b28a9f\n  type: similar\n- id: 61d0475c-173f-4844-86f7-f3eebae1c66b\n  type: similar\n- id: fad91067-08c5-4d1a-8d8c-d96a21b37814\n  type: similar\nstatus: test\ndescription: Detects changing the PowerShell script execution policy to a potentially insecure level using the \"-ExecutionPolicy\" flag.\nreferences:\n- https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.4\n- https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4\n- https://adsecurity.org/?p=2604\n- https://thedfirreport.com/2021/11/01/from-zero-to-domain-admin/\nauthor: frack113\ndate: 2021-11-01\nmodified: 2025-10-07\ntags:\n- attack.execution\n- attack.t1059.001\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_img:\n  - OriginalFileName:\n    - powershell_ise.exe\n    - PowerShell.EXE\n    - pwsh.dll\n  - Image|endswith:\n    - \\powershell_ise.exe\n    - \\powershell.exe\n    - \\pwsh.exe\n  selection_option:\n    CommandLine|contains:\n    - '-executionpolicy '\n    - ' -ep '\n    - ' -exec '\n  selection_level:\n    CommandLine|contains:\n    - Bypass\n    - Unrestricted\n  filter_main_powershell_core:\n    ParentImage:\n    - C:\\Windows\\SysWOW64\\msiexec.exe\n    - C:\\Windows\\System32\\msiexec.exe\n    CommandLine|contains:\n    - -NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files\\PowerShell\\7\\\n    - -NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files (x86)\\PowerShell\\7\\\n  filter_optional_avast:\n    ParentImage|contains:\n    - C:\\Program Files\\Avast Software\\Avast\\\n    - C:\\Program Files (x86)\\Avast Software\\Avast\\\n    - \\instup.exe\n    CommandLine|contains:\n    - -ExecutionPolicy ByPass -File \"C:\\Program Files\\Avast Software\\Avast\n    - -ExecutionPolicy ByPass -File \"C:\\Program Files (x86)\\Avast Software\\Avast\\\n  condition: all of selection_* and not 1 of filter_main_* and not 1 of filter_optional_*\nfalsepositives:\n- Administrator scripts\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_set_policies_to_unsecure_level/info.yml\n",
+  "bozuk_yaml": "title: Change PowerShell Policies to an Insecure Level\nid: 87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180\ndescription: Detects use of executionpolicy option to set insecure policies\nstatus: experimental\nreferences:\n    - https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.1\n    - https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.1\n    - https://adsecurity.org/?p=2604\n    - https://thedfirreport.com/2021/11/01/from-zero-to-domain-admin/\ntags:\n    - attack.execution\n    - attack.t1059.001\nauthor: frack113\ndate: 2021/11/01\nmodified: 2022/02/23\nlogsource:\n    product: windows\n    category: process_creation\ndetection:\n    option:\n        CommandLine|contains:\n            - ' -executionpolicy '\n            - ' -ep '\n            - ' -exec '\n    level:\n        CommandLine|contains:\n            - 'Unrestricted'\n            - 'bypass'\n            - 'RemoteSigned'\n    condition: option and level\nfalsepositives:\n    - Administrator script\nlevel: medium\n",
+  "model_yaml": "title: Change PowerShell Policies to an Insecure Level\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  option:\n    CommandLine|contains:\n    - ' -executionpolicy '\n    - ' -ep '\n    - ' -exec '\n  level:\n    CommandLine|contains:\n    - Unrestricted\n    - bypass\n    - RemoteSigned\n  condition: option and level\n",
+  "olcum": {
+   "duzeltme": [
+    54,
+    4,
+    0
+   ],
+   "dogrulama": [
+    11,
+    0,
+    0
+   ],
+   "test": [
+    9,
+    0,
+    1
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    54,
+    0,
+    0
+   ],
+   "dogrulama": [
+    11,
+    0,
+    0
+   ],
+   "test": [
+    10,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 4,
+  "testte_olculur": true,
+  "hata_kategorisi": "eksik filtre + fazla deger",
+  "kapsam_tercihi_olabilir": true
+ },
+ {
+  "gorev_id": "gecmis__powershell_set_policies_to_unsecure_level__79f91a",
+  "kural_id": "powershell_set_policies_to_unsecure_level",
+  "sigmahq_id": "87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "e052677142ca738bc4a6a9b2e1025f552e6cce24",
+   "tarih": "2023-12-21",
+   "mesaj": "Merge PR #4577 from @nasbench - Multiple Fixes & Updates",
+   "yon": "dar ve genis",
+   "eksik_deger": [
+    "-ExecutionPolicy ByPass -File \"C:\\Program Files (x86)\\Avast Software\\Avast\\",
+    "-ExecutionPolicy ByPass -File \"C:\\Program Files\\Avast Software\\Avast",
+    "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files (x86)\\PowerShell\\7\\",
+    "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files\\PowerShell\\7\\",
+    "-executionpolicy ",
+    "Bypass",
+    "C:\\Program Files (x86)\\Avast Software\\Avast\\",
+    "C:\\Program Files\\Avast Software\\Avast\\",
+    "C:\\Windows\\SysWOW64\\msiexec.exe",
+    "C:\\Windows\\System32\\msiexec.exe",
+    "PowerShell.EXE",
+    "\\instup.exe",
+    "\\powershell.exe",
+    "\\powershell_ise.exe",
+    "\\pwsh.exe",
+    "powershell_ise.exe",
+    "pwsh.dll"
+   ],
+   "fazla_deger": [
+    " -executionpolicy ",
+    "C:\\Program Files",
+    "C:\\ProgramData",
+    "RemoteSigned",
+    "\\AppData\\Roaming\\Code\\",
+    "bypass"
+   ],
+   "kosul": [
+    "all of selection* and not filter",
+    "all of selection_* and not 1 of filter_main_* and not 1 of filter_optional_*"
+   ]
+  },
+  "orijinal_yaml": "title: Change PowerShell Policies to an Insecure Level\nid: 87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180\nrelated:\n- id: cf2e938e-9a3e-4fe8-a347-411642b28a9f\n  type: similar\n- id: 61d0475c-173f-4844-86f7-f3eebae1c66b\n  type: similar\n- id: fad91067-08c5-4d1a-8d8c-d96a21b37814\n  type: similar\nstatus: test\ndescription: Detects changing the PowerShell script execution policy to a potentially insecure level using the \"-ExecutionPolicy\" flag.\nreferences:\n- https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.4\n- https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4\n- https://adsecurity.org/?p=2604\n- https://thedfirreport.com/2021/11/01/from-zero-to-domain-admin/\nauthor: frack113\ndate: 2021-11-01\nmodified: 2025-10-07\ntags:\n- attack.execution\n- attack.t1059.001\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_img:\n  - OriginalFileName:\n    - powershell_ise.exe\n    - PowerShell.EXE\n    - pwsh.dll\n  - Image|endswith:\n    - \\powershell_ise.exe\n    - \\powershell.exe\n    - \\pwsh.exe\n  selection_option:\n    CommandLine|contains:\n    - '-executionpolicy '\n    - ' -ep '\n    - ' -exec '\n  selection_level:\n    CommandLine|contains:\n    - Bypass\n    - Unrestricted\n  filter_main_powershell_core:\n    ParentImage:\n    - C:\\Windows\\SysWOW64\\msiexec.exe\n    - C:\\Windows\\System32\\msiexec.exe\n    CommandLine|contains:\n    - -NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files\\PowerShell\\7\\\n    - -NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files (x86)\\PowerShell\\7\\\n  filter_optional_avast:\n    ParentImage|contains:\n    - C:\\Program Files\\Avast Software\\Avast\\\n    - C:\\Program Files (x86)\\Avast Software\\Avast\\\n    - \\instup.exe\n    CommandLine|contains:\n    - -ExecutionPolicy ByPass -File \"C:\\Program Files\\Avast Software\\Avast\n    - -ExecutionPolicy ByPass -File \"C:\\Program Files (x86)\\Avast Software\\Avast\\\n  condition: all of selection_* and not 1 of filter_main_* and not 1 of filter_optional_*\nfalsepositives:\n- Administrator scripts\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_set_policies_to_unsecure_level/info.yml\n",
+  "bozuk_yaml": "title: Change PowerShell Policies to an Insecure Level\nid: 87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180\nrelated:\n    - id: cf2e938e-9a3e-4fe8-a347-411642b28a9f # ProcCreation Registry\n      type: similar\n    - id: 61d0475c-173f-4844-86f7-f3eebae1c66b # ScriptBlock\n      type: similar\n    - id: fad91067-08c5-4d1a-8d8c-d96a21b37814 # Registry\n      type: similar\nstatus: test\ndescription: Detects use of executionpolicy option to set insecure policies\nreferences:\n    - https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.1\n    - https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.1\n    - https://adsecurity.org/?p=2604\n    - https://thedfirreport.com/2021/11/01/from-zero-to-domain-admin/\nauthor: frack113\ndate: 2021/11/01\nmodified: 2022/09/10\ntags:\n    - attack.execution\n    - attack.t1059.001\nlogsource:\n    product: windows\n    category: process_creation\ndetection:\n    selection_option:\n        CommandLine|contains:\n            - ' -executionpolicy '\n            - ' -ep '\n            - ' -exec '\n    selection_level:\n        CommandLine|contains:\n            - 'Unrestricted'\n            - 'bypass'\n            - 'RemoteSigned'\n    filter:\n        CommandLine|contains:\n            - 'C:\\Program Files'\n            - 'C:\\ProgramData'\n            - '\\AppData\\Roaming\\Code\\'\n    condition: all of selection* and not filter\nfalsepositives:\n    - Administrator script\nlevel: medium\n",
+  "model_yaml": "title: Change PowerShell Policies to an Insecure Level\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_option:\n    CommandLine|contains:\n    - ' -executionpolicy '\n    - ' -ep '\n    - ' -exec '\n  selection_level:\n    CommandLine|contains:\n    - Unrestricted\n    - bypass\n    - RemoteSigned\n  filter:\n    CommandLine|contains:\n    - C:\\Program Files\n    - C:\\ProgramData\n    - \\AppData\\Roaming\\Code\\\n  condition: all of selection* and not filter\n",
+  "olcum": {
+   "duzeltme": [
+    52,
+    4,
+    2
+   ],
+   "dogrulama": [
+    9,
+    0,
+    2
+   ],
+   "test": [
+    9,
+    0,
+    1
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    54,
+    0,
+    0
+   ],
+   "dogrulama": [
+    11,
+    0,
+    0
+   ],
+   "test": [
+    10,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 6,
+  "testte_olculur": true,
+  "hata_kategorisi": "fazla genis filtre + fazla deger",
+  "kapsam_tercihi_olabilir": true
+ },
+ {
+  "gorev_id": "gecmis__powershell_set_policies_to_unsecure_level__5df9d7",
+  "kural_id": "powershell_set_policies_to_unsecure_level",
+  "sigmahq_id": "87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "329b5aa0eb6563a097387fb6ae0eec565cba3447",
+   "tarih": "2022-02-23",
+   "mesaj": "fix: reduce level, many legitimate usages expected",
+   "yon": "dar ve genis",
+   "eksik_deger": [
+    " -ep ",
+    " -exec ",
+    "-ExecutionPolicy ByPass -File \"C:\\Program Files (x86)\\Avast Software\\Avast\\",
+    "-ExecutionPolicy ByPass -File \"C:\\Program Files\\Avast Software\\Avast",
+    "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files (x86)\\PowerShell\\7\\",
+    "-NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files\\PowerShell\\7\\",
+    "Bypass",
+    "C:\\Program Files (x86)\\Avast Software\\Avast\\",
+    "C:\\Program Files\\Avast Software\\Avast\\",
+    "C:\\Windows\\SysWOW64\\msiexec.exe",
+    "C:\\Windows\\System32\\msiexec.exe",
+    "PowerShell.EXE",
+    "\\instup.exe",
+    "\\powershell.exe",
+    "\\powershell_ise.exe",
+    "\\pwsh.exe",
+    "powershell_ise.exe",
+    "pwsh.dll"
+   ],
+   "fazla_deger": [
+    "RemoteSigned",
+    "bypass"
+   ],
+   "kosul": [
+    "option and level",
+    "all of selection_* and not 1 of filter_main_* and not 1 of filter_optional_*"
+   ]
+  },
+  "orijinal_yaml": "title: Change PowerShell Policies to an Insecure Level\nid: 87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180\nrelated:\n- id: cf2e938e-9a3e-4fe8-a347-411642b28a9f\n  type: similar\n- id: 61d0475c-173f-4844-86f7-f3eebae1c66b\n  type: similar\n- id: fad91067-08c5-4d1a-8d8c-d96a21b37814\n  type: similar\nstatus: test\ndescription: Detects changing the PowerShell script execution policy to a potentially insecure level using the \"-ExecutionPolicy\" flag.\nreferences:\n- https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.4\n- https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.4\n- https://adsecurity.org/?p=2604\n- https://thedfirreport.com/2021/11/01/from-zero-to-domain-admin/\nauthor: frack113\ndate: 2021-11-01\nmodified: 2025-10-07\ntags:\n- attack.execution\n- attack.t1059.001\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_img:\n  - OriginalFileName:\n    - powershell_ise.exe\n    - PowerShell.EXE\n    - pwsh.dll\n  - Image|endswith:\n    - \\powershell_ise.exe\n    - \\powershell.exe\n    - \\pwsh.exe\n  selection_option:\n    CommandLine|contains:\n    - '-executionpolicy '\n    - ' -ep '\n    - ' -exec '\n  selection_level:\n    CommandLine|contains:\n    - Bypass\n    - Unrestricted\n  filter_main_powershell_core:\n    ParentImage:\n    - C:\\Windows\\SysWOW64\\msiexec.exe\n    - C:\\Windows\\System32\\msiexec.exe\n    CommandLine|contains:\n    - -NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files\\PowerShell\\7\\\n    - -NoProfile -ExecutionPolicy Bypass -File \"C:\\Program Files (x86)\\PowerShell\\7\\\n  filter_optional_avast:\n    ParentImage|contains:\n    - C:\\Program Files\\Avast Software\\Avast\\\n    - C:\\Program Files (x86)\\Avast Software\\Avast\\\n    - \\instup.exe\n    CommandLine|contains:\n    - -ExecutionPolicy ByPass -File \"C:\\Program Files\\Avast Software\\Avast\n    - -ExecutionPolicy ByPass -File \"C:\\Program Files (x86)\\Avast Software\\Avast\\\n  condition: all of selection_* and not 1 of filter_main_* and not 1 of filter_optional_*\nfalsepositives:\n- Administrator scripts\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_set_policies_to_unsecure_level/info.yml\n",
+  "bozuk_yaml": "title: Change PowerShell Policies to a Unsecure Level\nid: 87e3c4e8-a6a8-4ad9-bb4f-46e7ff99a180\ndescription: Detects use of executionpolicy option to set a unsecure policies\nstatus: experimental\nreferences:\n    - https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.1\n    - https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_execution_policies?view=powershell-7.1\n    - https://adsecurity.org/?p=2604\n    - https://thedfirreport.com/2021/11/01/from-zero-to-domain-admin/\ntags:\n    - attack.execution\n    - attack.t1059.001\nauthor: frack113\ndate: 2021/11/01\nlogsource:\n    product: windows\n    category: process_creation\ndetection:\n    option:\n        CommandLine|contains: '-executionpolicy '\n    level:\n        CommandLine|contains:\n            - 'Unrestricted'\n            - 'bypass'\n            - 'RemoteSigned'\n    condition: option and level\nfalsepositives:\n    - Administrator script\nlevel: high\n",
+  "model_yaml": "title: Change PowerShell Policies to a Unsecure Level\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  option:\n    CommandLine|contains: '-executionpolicy '\n  level:\n    CommandLine|contains:\n    - Unrestricted\n    - bypass\n    - RemoteSigned\n  condition: option and level\n",
+  "olcum": {
+   "duzeltme": [
+    51,
+    3,
+    3
+   ],
+   "dogrulama": [
+    11,
+    0,
+    0
+   ],
+   "test": [
+    10,
+    0,
+    0
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    54,
+    0,
+    0
+   ],
+   "dogrulama": [
+    11,
+    0,
+    0
+   ],
+   "test": [
+    10,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 6,
+  "testte_olculur": false,
+  "hata_kategorisi": "eksik deger + eksik filtre",
+  "kapsam_tercihi_olabilir": true
+ },
+ {
+  "gorev_id": "gecmis__powershell_download_iex__e9f400",
+  "kural_id": "powershell_download_iex",
+  "sigmahq_id": "85b0b087-eddf-4a2b-b033-d771fa2b9775",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "7e73028c5ed8f9c088f89fe3d58394b4a1859e0a",
+   "tarih": "2023-01-06",
+   "mesaj": "feat: updates and enhancements",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    "Invoke-Expression",
+    "Invoke-RestMethod ",
+    "iex ",
+    "irm ",
+    "iwr "
+   ],
+   "fazla_deger": [
+    "Invoke-Execution"
+   ],
+   "kosul": [
+    "selection and execution",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: PowerShell Download and Execution Cradles\nid: 85b0b087-eddf-4a2b-b033-d771fa2b9775\nstatus: test\ndescription: Detects PowerShell download and execution cradles.\nreferences:\n- https://github.com/VirtualAlllocEx/Payload-Download-Cradles/blob/88e8eca34464a547c90d9140d70e9866dcbc6a12/Download-Cradles.cmd\n- https://labs.withsecure.com/publications/fin7-target-veeam-servers\nauthor: Florian Roth (Nextron Systems)\ndate: 2022-03-24\nmodified: 2025-07-18\ntags:\n- attack.execution\n- attack.t1059\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_download:\n    CommandLine|contains:\n    - .DownloadString(\n    - .DownloadFile(\n    - 'Invoke-WebRequest '\n    - 'iwr '\n    - 'Invoke-RestMethod '\n    - 'irm '\n  selection_iex:\n    CommandLine|contains:\n    - ;iex $\n    - '| IEX'\n    - '|IEX '\n    - I`E`X\n    - I`EX\n    - IE`X\n    - 'iex '\n    - IEX (\n    - IEX(\n    - Invoke-Expression\n  condition: all of selection_*\nfalsepositives:\n- Some PowerShell installers were seen using similar combinations. Apply filters accordingly\nlevel: high\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_download_iex/info.yml\n",
+  "bozuk_yaml": "title: PowerShell Web Download and Execution\nid: 85b0b087-eddf-4a2b-b033-d771fa2b9775\nstatus: experimental\ndescription: Detects suspicious ways to download files or content and execute them using PowerShell\nreferences:\n    - https://github.com/VirtualAlllocEx/Payload-Download-Cradles/blob/88e8eca34464a547c90d9140d70e9866dcbc6a12/Download-Cradles.cmd\nauthor: Florian Roth\ndate: 2022/03/24\nmodified: 2022/09/02\ntags:\n    - attack.execution\n    - attack.t1059\nlogsource:\n    product: windows\n    category: process_creation\ndetection:\n    selection:\n        CommandLine|contains:\n            - '.DownloadString('\n            - '.DownloadFile('\n            - 'Invoke-WebRequest '\n    execution:\n        CommandLine|contains:\n            - 'IEX('\n            - 'IEX ('\n            - 'I`EX'\n            - 'IE`X'\n            - 'I`E`X'\n            - '| IEX'\n            - '|IEX '\n            - 'Invoke-Execution'\n            - ';iex $'\n    condition: selection and execution\nfalsepositives:\n    - Scripts or tools that download files and execute them\nlevel: high\n",
+  "model_yaml": "title: PowerShell Web Download and Execution\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection:\n    CommandLine|contains:\n    - .DownloadString(\n    - .DownloadFile(\n    - 'Invoke-WebRequest '\n  execution:\n    CommandLine|contains:\n    - IEX(\n    - IEX (\n    - I`EX\n    - IE`X\n    - I`E`X\n    - '| IEX'\n    - '|IEX '\n    - Invoke-Execution\n    - ;iex $\n  condition: selection and execution\n",
+  "olcum": {
+   "duzeltme": [
+    5,
+    2,
+    4
+   ],
+   "dogrulama": [
+    2,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    7,
+    2,
+    2
+   ],
+   "dogrulama": [
+    2,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 6,
+  "testte_olculur": false,
+  "hata_kategorisi": "yanlis deger + eksik deger",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__powershell_download_iex__fb22d7",
+  "kural_id": "powershell_download_iex",
+  "sigmahq_id": "85b0b087-eddf-4a2b-b033-d771fa2b9775",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "1e41c5378ecf42cc09cb4c538cddcdb438455df0",
+   "tarih": "2025-07-28",
+   "mesaj": "Merge PR #5534 from @swachchhanda000 - update PowerShell WebRequest rules",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    "Invoke-RestMethod ",
+    "irm "
+   ],
+   "fazla_deger": [],
+   "kosul": [
+    "all of selection_*",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: PowerShell Download and Execution Cradles\nid: 85b0b087-eddf-4a2b-b033-d771fa2b9775\nstatus: test\ndescription: Detects PowerShell download and execution cradles.\nreferences:\n- https://github.com/VirtualAlllocEx/Payload-Download-Cradles/blob/88e8eca34464a547c90d9140d70e9866dcbc6a12/Download-Cradles.cmd\n- https://labs.withsecure.com/publications/fin7-target-veeam-servers\nauthor: Florian Roth (Nextron Systems)\ndate: 2022-03-24\nmodified: 2025-07-18\ntags:\n- attack.execution\n- attack.t1059\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_download:\n    CommandLine|contains:\n    - .DownloadString(\n    - .DownloadFile(\n    - 'Invoke-WebRequest '\n    - 'iwr '\n    - 'Invoke-RestMethod '\n    - 'irm '\n  selection_iex:\n    CommandLine|contains:\n    - ;iex $\n    - '| IEX'\n    - '|IEX '\n    - I`E`X\n    - I`EX\n    - IE`X\n    - 'iex '\n    - IEX (\n    - IEX(\n    - Invoke-Expression\n  condition: all of selection_*\nfalsepositives:\n- Some PowerShell installers were seen using similar combinations. Apply filters accordingly\nlevel: high\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_download_iex/info.yml\n",
+  "bozuk_yaml": "title: PowerShell Download and Execution Cradles\nid: 85b0b087-eddf-4a2b-b033-d771fa2b9775\nstatus: test\ndescription: Detects PowerShell download and execution cradles.\nreferences:\n    - https://github.com/VirtualAlllocEx/Payload-Download-Cradles/blob/88e8eca34464a547c90d9140d70e9866dcbc6a12/Download-Cradles.cmd\n    - https://labs.withsecure.com/publications/fin7-target-veeam-servers\nauthor: Florian Roth (Nextron Systems)\ndate: 2022-03-24\nmodified: 2023-05-04\ntags:\n    - attack.execution\n    - attack.t1059\nlogsource:\n    product: windows\n    category: process_creation\ndetection:\n    selection_download:\n        CommandLine|contains:\n            - '.DownloadString('\n            - '.DownloadFile('\n            - 'Invoke-WebRequest '\n            - 'iwr '\n    selection_iex:\n        CommandLine|contains:\n            - ';iex $'\n            - '| IEX'\n            - '|IEX '\n            - 'I`E`X'\n            - 'I`EX'\n            - 'IE`X'\n            - 'iex '\n            - 'IEX ('\n            - 'IEX('\n            - 'Invoke-Expression'\n    condition: all of selection_*\nfalsepositives:\n    - Some PowerShell installers were seen using similar combinations. Apply filters accordingly\nlevel: high\n",
+  "model_yaml": "title: PowerShell Download and Execution Cradles\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_download:\n    CommandLine|contains:\n    - .DownloadString(\n    - .DownloadFile(\n    - 'Invoke-WebRequest '\n    - 'iwr '\n  selection_iex:\n    CommandLine|contains:\n    - ;iex $\n    - '| IEX'\n    - '|IEX '\n    - I`E`X\n    - I`EX\n    - IE`X\n    - 'iex '\n    - IEX (\n    - IEX(\n    - Invoke-Expression\n  condition: all of selection_*\n",
+  "olcum": {
+   "duzeltme": [
+    6,
+    2,
+    3
+   ],
+   "dogrulama": [
+    2,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    7,
+    2,
+    2
+   ],
+   "dogrulama": [
+    2,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 5,
+  "testte_olculur": false,
+  "hata_kategorisi": "eksik deger",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__powershell_download_iex__ddac71",
+  "kural_id": "powershell_download_iex",
+  "sigmahq_id": "85b0b087-eddf-4a2b-b033-d771fa2b9775",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "f1b91ba8ac4171fd7ece5d18d6faebb2786a3369",
+   "tarih": "2022-03-24",
+   "mesaj": "refactor: more powershell loader rules",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    "Invoke-Expression",
+    "Invoke-RestMethod ",
+    "Invoke-WebRequest ",
+    "iex ",
+    "irm ",
+    "iwr ",
+    "| IEX",
+    "|IEX "
+   ],
+   "fazla_deger": [
+    "Invoke-Execution"
+   ],
+   "kosul": [
+    "selection and execution",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: PowerShell Download and Execution Cradles\nid: 85b0b087-eddf-4a2b-b033-d771fa2b9775\nstatus: test\ndescription: Detects PowerShell download and execution cradles.\nreferences:\n- https://github.com/VirtualAlllocEx/Payload-Download-Cradles/blob/88e8eca34464a547c90d9140d70e9866dcbc6a12/Download-Cradles.cmd\n- https://labs.withsecure.com/publications/fin7-target-veeam-servers\nauthor: Florian Roth (Nextron Systems)\ndate: 2022-03-24\nmodified: 2025-07-18\ntags:\n- attack.execution\n- attack.t1059\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection_download:\n    CommandLine|contains:\n    - .DownloadString(\n    - .DownloadFile(\n    - 'Invoke-WebRequest '\n    - 'iwr '\n    - 'Invoke-RestMethod '\n    - 'irm '\n  selection_iex:\n    CommandLine|contains:\n    - ;iex $\n    - '| IEX'\n    - '|IEX '\n    - I`E`X\n    - I`EX\n    - IE`X\n    - 'iex '\n    - IEX (\n    - IEX(\n    - Invoke-Expression\n  condition: all of selection_*\nfalsepositives:\n- Some PowerShell installers were seen using similar combinations. Apply filters accordingly\nlevel: high\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_powershell_download_iex/info.yml\n",
+  "bozuk_yaml": "title: PowerShell Web Download and Execution\nid: 85b0b087-eddf-4a2b-b033-d771fa2b9775\nstatus: experimental\ndescription: Detects suspicious ways to download files or content using PowerShell\nauthor: Florian Roth\ndate: 2022/03/24\nreferences:\n   - https://github.com/VirtualAlllocEx/Payload-Download-Cradles/blob/main/Download-Cradles.cmd\nlogsource:\n   product: windows\n   category: process_creation\ndetection:\n   selection:\n      CommandLine|contains:\n         - '.DownloadString('\n         - '.DownloadFile('\n   execution:\n      CommandLine|contains:\n         - 'IEX('\n         - 'IEX ('\n         - 'I`EX'\n         - 'IE`X'\n         - 'I`E`X'\n         - 'Invoke-Execution'\n         - ';iex $'\n   condition: selection and execution\nfalsepositives:\n   - Scripts or tools that download files and execute them\nlevel: high\n",
+  "model_yaml": "title: PowerShell Web Download and Execution\nlogsource:\n  product: windows\n  category: process_creation\ndetection:\n  selection:\n    CommandLine|contains:\n    - .DownloadString(\n    - .DownloadFile(\n  execution:\n    CommandLine|contains:\n    - IEX(\n    - IEX (\n    - I`EX\n    - IE`X\n    - I`E`X\n    - Invoke-Execution\n    - ;iex $\n  condition: selection and execution\n",
+  "olcum": {
+   "duzeltme": [
+    4,
+    0,
+    5
+   ],
+   "dogrulama": [
+    2,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    7,
+    2,
+    2
+   ],
+   "dogrulama": [
+    2,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 5,
+  "testte_olculur": false,
+  "hata_kategorisi": "yanlis deger + eksik deger",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__cmd_del_execution__dd7d8e",
+  "kural_id": "cmd_del_execution",
+  "sigmahq_id": "379fa130-190e-4c3f-b7bc-6c8e834485f3",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "bda5a032c85e47448dc1473967b980e467d1ae33",
+   "tarih": "2022-08-20",
+   "mesaj": "update 20220820",
+   "yon": "dar ve genis",
+   "eksik_deger": [
+    " -f",
+    " -q",
+    " -s",
+    "Cmd.Exe",
+    "\\cmd.exe",
+    "erase "
+   ],
+   "fazla_deger": [
+    "/f",
+    "/q",
+    "/s",
+    "rmdir"
+   ],
+   "kosul": [
+    "selection",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: File Deletion Via Del\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: test\ndescription: 'Detects execution of the builtin \"del\"/\"erase\" commands in order to delete files.\n\n  Adversaries may delete files left behind by the actions of their intrusion activity.\n\n  Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n\n  Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary''s footprint.\n\n  '\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\n- https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/erase\nauthor: frack113\ndate: 2022-01-15\nmodified: 2024-03-05\ntags:\n- attack.stealth\n- attack.t1070.004\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_img:\n  - Image|endswith: \\cmd.exe\n  - OriginalFileName: Cmd.Exe\n  selection_del:\n    CommandLine|contains:\n    - 'del '\n    - 'erase '\n  selection_flags:\n    CommandLine|contains|windash:\n    - ' -f'\n    - ' -s'\n    - ' -q'\n  condition: all of selection_*\nfalsepositives:\n- False positives levels will differ Depending on the environment. You can use a combination of ParentImage and other keywords from the CommandLine field to filter legitimate activity\nlevel: low\n",
+  "bozuk_yaml": "title: Windows Cmd Delete File\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: experimental\ndescription: |\n    Adversaries may delete files left behind by the actions of their intrusion activity.\n    Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n    Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary's footprint.\nauthor: frack113\ndate: 2022/01/15\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        - CommandLine|contains|all:\n            - 'del '\n            - /f\n        - CommandLine|contains|all:\n            - rmdir\n            - /s\n            - /q\n    condition: selection\nfalsepositives:\n    - Legitimate script\nlevel: low\ntags:\n    - attack.defense_evasion\n    - attack.t1070.004\n",
+  "model_yaml": "title: Windows Cmd Delete File\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n  - CommandLine|contains|all:\n    - 'del '\n    - /f\n  - CommandLine|contains|all:\n    - rmdir\n    - /s\n    - /q\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    3,
+    0,
+    4
+   ],
+   "dogrulama": [
+    6,
+    0,
+    6
+   ],
+   "test": [
+    1,
+    1,
+    3
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    4,
+    0,
+    3
+   ],
+   "dogrulama": [
+    6,
+    0,
+    6
+   ],
+   "test": [
+    3,
+    0,
+    1
+   ]
+  },
+  "gelistirmede_hata": 4,
+  "testte_olculur": true,
+  "hata_kategorisi": "fazla secim + eksik deger",
+  "kapsam_tercihi_olabilir": true
+ },
+ {
+  "gorev_id": "gecmis__cmd_del_execution__14d45f",
+  "kural_id": "cmd_del_execution",
+  "sigmahq_id": "379fa130-190e-4c3f-b7bc-6c8e834485f3",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "39928d2cdf1304e76935ca7248ac7fd7c8997e26",
+   "tarih": "2023-02-27",
+   "mesaj": "feat: update del related detection (#4046)",
+   "yon": "dar ve genis",
+   "eksik_deger": [
+    " -f",
+    " -q",
+    " -s",
+    "Cmd.Exe",
+    "\\cmd.exe",
+    "del ",
+    "erase "
+   ],
+   "fazla_deger": [
+    " del ",
+    "/f",
+    "/q",
+    "/s",
+    "rmdir"
+   ],
+   "kosul": [
+    "selection",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: File Deletion Via Del\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: test\ndescription: 'Detects execution of the builtin \"del\"/\"erase\" commands in order to delete files.\n\n  Adversaries may delete files left behind by the actions of their intrusion activity.\n\n  Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n\n  Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary''s footprint.\n\n  '\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\n- https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/erase\nauthor: frack113\ndate: 2022-01-15\nmodified: 2024-03-05\ntags:\n- attack.stealth\n- attack.t1070.004\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_img:\n  - Image|endswith: \\cmd.exe\n  - OriginalFileName: Cmd.Exe\n  selection_del:\n    CommandLine|contains:\n    - 'del '\n    - 'erase '\n  selection_flags:\n    CommandLine|contains|windash:\n    - ' -f'\n    - ' -s'\n    - ' -q'\n  condition: all of selection_*\nfalsepositives:\n- False positives levels will differ Depending on the environment. You can use a combination of ParentImage and other keywords from the CommandLine field to filter legitimate activity\nlevel: low\n",
+  "bozuk_yaml": "title: Windows Cmd Delete File\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: experimental\ndescription: |\n    Adversaries may delete files left behind by the actions of their intrusion activity.\n    Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n    Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary's footprint.\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\nauthor: frack113\ndate: 2022/01/15\nmodified: 2022/08/20\ntags:\n    - attack.defense_evasion\n    - attack.t1070.004\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        - CommandLine|contains|all:\n            - ' del '\n            - /f\n        - CommandLine|contains|all:\n            - rmdir\n            - /s\n            - /q\n    condition: selection\nfalsepositives:\n    - Legitimate scripts\nlevel: low\n",
+  "model_yaml": "title: Windows Cmd Delete File\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n  - CommandLine|contains|all:\n    - ' del '\n    - /f\n  - CommandLine|contains|all:\n    - rmdir\n    - /s\n    - /q\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    2,
+    0,
+    5
+   ],
+   "dogrulama": [
+    2,
+    0,
+    10
+   ],
+   "test": [
+    1,
+    1,
+    3
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    4,
+    0,
+    3
+   ],
+   "dogrulama": [
+    6,
+    0,
+    6
+   ],
+   "test": [
+    3,
+    0,
+    1
+   ]
+  },
+  "gelistirmede_hata": 5,
+  "testte_olculur": true,
+  "hata_kategorisi": "fazla secim + eksik deger",
+  "kapsam_tercihi_olabilir": true
+ },
+ {
+  "gorev_id": "gecmis__cmd_del_execution__3959f6",
+  "kural_id": "cmd_del_execution",
+  "sigmahq_id": "379fa130-190e-4c3f-b7bc-6c8e834485f3",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "39928d2cdf1304e76935ca7248ac7fd7c8997e26",
+   "tarih": "2023-02-27",
+   "mesaj": "[bu commit ile gelen surum] feat: update del related detection (#4046)",
+   "yon": "dar ve genis",
+   "eksik_deger": [
+    " -f",
+    " -q",
+    " -s",
+    "Cmd.Exe",
+    "\\cmd.exe",
+    "del ",
+    "erase "
+   ],
+   "fazla_deger": [
+    " del ",
+    "/f",
+    "/q",
+    "/s",
+    "rmdir"
+   ],
+   "kosul": [
+    "selection",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: File Deletion Via Del\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: test\ndescription: 'Detects execution of the builtin \"del\"/\"erase\" commands in order to delete files.\n\n  Adversaries may delete files left behind by the actions of their intrusion activity.\n\n  Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n\n  Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary''s footprint.\n\n  '\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\n- https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/erase\nauthor: frack113\ndate: 2022-01-15\nmodified: 2024-03-05\ntags:\n- attack.stealth\n- attack.t1070.004\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_img:\n  - Image|endswith: \\cmd.exe\n  - OriginalFileName: Cmd.Exe\n  selection_del:\n    CommandLine|contains:\n    - 'del '\n    - 'erase '\n  selection_flags:\n    CommandLine|contains|windash:\n    - ' -f'\n    - ' -s'\n    - ' -q'\n  condition: all of selection_*\nfalsepositives:\n- False positives levels will differ Depending on the environment. You can use a combination of ParentImage and other keywords from the CommandLine field to filter legitimate activity\nlevel: low\n",
+  "bozuk_yaml": "title: Windows Cmd Delete File\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: experimental\ndescription: |\n    Adversaries may delete files left behind by the actions of their intrusion activity.\n    Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n    Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary's footprint.\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\nauthor: frack113\ndate: 2022/01/15\nmodified: 2023/02/24\ntags:\n    - attack.defense_evasion\n    - attack.t1070.004\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        - CommandLine|contains|all:\n            - ' del '\n            - /f\n        - CommandLine|contains|all:\n            - ' del '\n            - /s\n        - CommandLine|contains|all:\n            - rmdir\n            - /s\n            - /q\n    condition: selection\nfalsepositives:\n    - Legitimate scripts\nlevel: low\n",
+  "model_yaml": "title: Windows Cmd Delete File\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n  - CommandLine|contains|all:\n    - ' del '\n    - /f\n  - CommandLine|contains|all:\n    - ' del '\n    - /s\n  - CommandLine|contains|all:\n    - rmdir\n    - /s\n    - /q\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    3,
+    0,
+    4
+   ],
+   "dogrulama": [
+    2,
+    0,
+    10
+   ],
+   "test": [
+    1,
+    1,
+    3
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    4,
+    0,
+    3
+   ],
+   "dogrulama": [
+    6,
+    0,
+    6
+   ],
+   "test": [
+    3,
+    0,
+    1
+   ]
+  },
+  "gelistirmede_hata": 4,
+  "testte_olculur": true,
+  "hata_kategorisi": "fazla secim + eksik deger",
+  "kapsam_tercihi_olabilir": true
+ },
+ {
+  "gorev_id": "gecmis__cmd_del_execution__090bc2",
+  "kural_id": "cmd_del_execution",
+  "sigmahq_id": "379fa130-190e-4c3f-b7bc-6c8e834485f3",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "262cb31143573e77b7bf06dc896eca8d1e06d4d8",
+   "tarih": "2022-01-16",
+   "mesaj": "Fix CommandLine",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " -f",
+    " -q",
+    " -s",
+    "Cmd.Exe",
+    "\\cmd.exe",
+    "erase "
+   ],
+   "fazla_deger": [
+    "/f",
+    "/q",
+    "/s",
+    "rmdir"
+   ],
+   "kosul": [
+    "selection",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: File Deletion Via Del\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: test\ndescription: 'Detects execution of the builtin \"del\"/\"erase\" commands in order to delete files.\n\n  Adversaries may delete files left behind by the actions of their intrusion activity.\n\n  Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n\n  Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary''s footprint.\n\n  '\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\n- https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/erase\nauthor: frack113\ndate: 2022-01-15\nmodified: 2024-03-05\ntags:\n- attack.stealth\n- attack.t1070.004\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_img:\n  - Image|endswith: \\cmd.exe\n  - OriginalFileName: Cmd.Exe\n  selection_del:\n    CommandLine|contains:\n    - 'del '\n    - 'erase '\n  selection_flags:\n    CommandLine|contains|windash:\n    - ' -f'\n    - ' -s'\n    - ' -q'\n  condition: all of selection_*\nfalsepositives:\n- False positives levels will differ Depending on the environment. You can use a combination of ParentImage and other keywords from the CommandLine field to filter legitimate activity\nlevel: low\n",
+  "bozuk_yaml": "title: Windows Cmd Delete File \nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: experimental\ndescription: |\n  Adversaries may delete files left behind by the actions of their intrusion activity.\n  Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n  Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary's footprint. \nauthor: frack113\ndate: 2022/01/15\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/master/atomics/T1070.004/T1070.004.md\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        - Image|contains|all:\n            - 'del '\n            - /f\n        - Image|contains|all:    \n            - rmdir\n            - /s\n            - /q \n    condition: selection\nfalsepositives:\n    - Legitim script\nlevel: low\ntags:\n    - attack.defense_evasion\n    - attack.t1070.004",
+  "model_yaml": "title: Windows Cmd Delete File\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n  - Image|contains|all:\n    - 'del '\n    - /f\n  - Image|contains|all:\n    - rmdir\n    - /s\n    - /q\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    0,
+    0,
+    7
+   ],
+   "dogrulama": [
+    0,
+    0,
+    12
+   ],
+   "test": [
+    0,
+    0,
+    4
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    4,
+    0,
+    3
+   ],
+   "dogrulama": [
+    6,
+    0,
+    6
+   ],
+   "test": [
+    3,
+    0,
+    1
+   ]
+  },
+  "gelistirmede_hata": 7,
+  "testte_olculur": true,
+  "hata_kategorisi": "yanlis alan",
+  "kapsam_tercihi_olabilir": true
+ },
+ {
+  "gorev_id": "gecmis__cmd_del_execution__b56a98",
+  "kural_id": "cmd_del_execution",
+  "sigmahq_id": "379fa130-190e-4c3f-b7bc-6c8e834485f3",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "149256b0b9895f6699a5e380187ff638340013dc",
+   "tarih": "2023-03-07",
+   "mesaj": "fix: add missing modified date",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " -f",
+    " -q",
+    " -s"
+   ],
+   "fazla_deger": [
+    " /f",
+    " /q",
+    " /s"
+   ],
+   "kosul": [
+    "all of selection_*",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: File Deletion Via Del\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: test\ndescription: 'Detects execution of the builtin \"del\"/\"erase\" commands in order to delete files.\n\n  Adversaries may delete files left behind by the actions of their intrusion activity.\n\n  Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n\n  Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary''s footprint.\n\n  '\nreferences:\n- https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\n- https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/erase\nauthor: frack113\ndate: 2022-01-15\nmodified: 2024-03-05\ntags:\n- attack.stealth\n- attack.t1070.004\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_img:\n  - Image|endswith: \\cmd.exe\n  - OriginalFileName: Cmd.Exe\n  selection_del:\n    CommandLine|contains:\n    - 'del '\n    - 'erase '\n  selection_flags:\n    CommandLine|contains|windash:\n    - ' -f'\n    - ' -s'\n    - ' -q'\n  condition: all of selection_*\nfalsepositives:\n- False positives levels will differ Depending on the environment. You can use a combination of ParentImage and other keywords from the CommandLine field to filter legitimate activity\nlevel: low\n",
+  "bozuk_yaml": "title: File Deletion Via Del\nid: 379fa130-190e-4c3f-b7bc-6c8e834485f3\nstatus: experimental\ndescription: |\n    Detects execution of the builtin \"del\"/\"erase\" commands in order to delete files.\n    Adversaries may delete files left behind by the actions of their intrusion activity.\n    Malware, tools, or other non-native files dropped or created on a system by an adversary may leave traces to indicate to what was done within a network and how.\n    Removal of these files can occur during an intrusion, or as part of a post-intrusion process to minimize the adversary's footprint.\nreferences:\n    - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1070.004/T1070.004.md\n    - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/erase\nauthor: frack113\ndate: 2022/01/15\nmodified: 2023/03/06\ntags:\n    - attack.defense_evasion\n    - attack.t1070.004\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection_img:\n        - Image|endswith: '\\cmd.exe'\n        - OriginalFileName: 'Cmd.Exe'\n    selection_del:\n        CommandLine|contains:\n            - 'del '\n            - 'erase '\n    selection_flags:\n        CommandLine|contains|all:\n            - ' /f' # Force deleting of read-only files.\n            - ' /s' # Delete specified files from all subdirectories.\n            - ' /q' # Quiet mode, do not ask if ok to delete on global wildcard\n    condition: all of selection_*\nfalsepositives:\n    - False positives levels will differ Depending on the environment. You can use a combination of ParentImage and other keywords from the CommandLine field to filter legitimate activity\nlevel: low\n",
+  "model_yaml": "title: File Deletion Via Del\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_img:\n  - Image|endswith: \\cmd.exe\n  - OriginalFileName: Cmd.Exe\n  selection_del:\n    CommandLine|contains:\n    - 'del '\n    - 'erase '\n  selection_flags:\n    CommandLine|contains|all:\n    - ' /f'\n    - ' /s'\n    - ' /q'\n  condition: all of selection_*\n",
+  "olcum": {
+   "duzeltme": [
+    1,
+    0,
+    6
+   ],
+   "dogrulama": [
+    1,
+    0,
+    11
+   ],
+   "test": [
+    0,
+    0,
+    4
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    4,
+    0,
+    3
+   ],
+   "dogrulama": [
+    6,
+    0,
+    6
+   ],
+   "test": [
+    3,
+    0,
+    1
+   ]
+  },
+  "gelistirmede_hata": 6,
+  "testte_olculur": true,
+  "hata_kategorisi": "yanlis operator (all)",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__certutil_download__4b989b",
+  "kural_id": "certutil_download",
+  "sigmahq_id": "19b08b1c-861d-4e75-a1ef-ea0c1baf202b",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "d9c93074d4d6cf1e7016848b96310dad7a4cc96c",
+   "tarih": "2025-12-03",
+   "mesaj": "Merge PR #5785 from @RiqTam - Update Certutil download rules",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    "URL "
+   ],
+   "fazla_deger": [],
+   "kosul": [
+    "all of selection_*",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: Suspicious Download Via Certutil.EXE\nid: 19b08b1c-861d-4e75-a1ef-ea0c1baf202b\nrelated:\n    - id: 13e6fe51-d478-4c7e-b0f2-6da9b400a829\n      type: similar\nstatus: test\ndescription: Detects the execution of certutil with certain flags that allow the utility to download files.\nreferences:\n    - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/certutil\n    - https://forensicitguy.github.io/agenttesla-vba-certutil-download/\n    - https://news.sophos.com/en-us/2021/04/13/compromised-exchange-server-hosting-cryptojacker-targeting-other-exchange-servers/\n    - https://twitter.com/egre55/status/1087685529016193025\n    - https://lolbas-project.github.io/lolbas/Binaries/Certutil/\n    - https://www.hexacorn.com/blog/2020/08/23/certutil-one-more-gui-lolbin\nauthor: Florian Roth (Nextron Systems), Jonhnathan Ribeiro, oscd.community, Nasreddine Bencherchali (Nextron Systems)\ndate: 2023-02-15\nmodified: 2025-12-01\ntags:\n    - attack.stealth\n    - attack.t1027\n    - attack.command-and-control\n    - attack.t1105\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection_img:\n        - Image|endswith: '\\certutil.exe'\n        - OriginalFileName: 'CertUtil.exe'\n    selection_flags:\n        CommandLine|contains:\n            - 'urlcache '\n            - 'verifyctl '\n            - 'URL '\n    selection_http:\n        CommandLine|contains: 'http'\n    condition: all of selection_*\nfalsepositives:\n    - Unknown\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_certutil_download/info.yml\n",
+  "bozuk_yaml": "title: Suspicious Download Via Certutil.EXE\nid: 19b08b1c-861d-4e75-a1ef-ea0c1baf202b\nrelated:\n    - id: 13e6fe51-d478-4c7e-b0f2-6da9b400a829\n      type: similar\nstatus: test\ndescription: Detects the execution of certutil with certain flags that allow the utility to download files.\nreferences:\n    - https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/certutil\n    - https://forensicitguy.github.io/agenttesla-vba-certutil-download/\n    - https://news.sophos.com/en-us/2021/04/13/compromised-exchange-server-hosting-cryptojacker-targeting-other-exchange-servers/\n    - https://twitter.com/egre55/status/1087685529016193025\n    - https://lolbas-project.github.io/lolbas/Binaries/Certutil/\nauthor: Florian Roth (Nextron Systems), Jonhnathan Ribeiro, oscd.community, Nasreddine Bencherchali (Nextron Systems)\ndate: 2023-02-15\ntags:\n    - attack.defense-evasion\n    - attack.t1027\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection_img:\n        - Image|endswith: '\\certutil.exe'\n        - OriginalFileName: 'CertUtil.exe'\n    selection_flags:\n        CommandLine|contains:\n            - 'urlcache '\n            - 'verifyctl '\n    selection_http:\n        CommandLine|contains: 'http'\n    condition: all of selection_*\nfalsepositives:\n    - Unknown\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_certutil_download/info.yml\n",
+  "model_yaml": "title: Suspicious Download Via Certutil.EXE\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_img:\n  - Image|endswith: \\certutil.exe\n  - OriginalFileName: CertUtil.exe\n  selection_flags:\n    CommandLine|contains:\n    - 'urlcache '\n    - 'verifyctl '\n  selection_http:\n    CommandLine|contains: http\n  condition: all of selection_*\n",
+  "olcum": {
+   "duzeltme": [
+    1,
+    0,
+    0
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    10,
+    0,
+    1
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    1,
+    0,
+    0
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    11,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 0,
+  "testte_olculur": true,
+  "hata_kategorisi": "eksik deger",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__bitsadmin_download__90049c",
+  "kural_id": "bitsadmin_download",
+  "sigmahq_id": "d059842b-6b9d-4ed1-b5c3-5b89143c6ede",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "8effde4e1d98bcb4912be04cd09515fadb490879",
+   "tarih": "2021-07-16",
+   "mesaj": "More suspicious flag fot bitsadmin execution",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " /addfile ",
+    " /create ",
+    "bitsadmin.exe",
+    "http"
+   ],
+   "fazla_deger": [
+    "copy bitsadmin.exe"
+   ],
+   "kosul": [
+    "selection1 or selection2",
+    "selection_img and (selection_cmd or all of selection_cli_*)"
+   ]
+  },
+  "orijinal_yaml": "title: File Download Via Bitsadmin\nid: d059842b-6b9d-4ed1-b5c3-5b89143c6ede\nstatus: test\ndescription: Detects usage of bitsadmin downloading a file\nreferences:\n    - https://blog.netspi.com/15-ways-to-download-a-file/#bitsadmin\n    - https://isc.sans.edu/diary/22264\n    - https://lolbas-project.github.io/lolbas/Binaries/Bitsadmin/\nauthor: Michael Haag, FPT.EagleEye\ndate: 2017-03-09\nmodified: 2023-02-15\ntags:\n    - attack.persistence\n    - attack.execution\n    - attack.stealth\n    - attack.t1197\n    - attack.s0190\n    - attack.t1036.003\n    - attack.command-and-control\n    - attack.t1105\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection_img:\n        - Image|endswith: '\\bitsadmin.exe'\n        - OriginalFileName: 'bitsadmin.exe'\n    selection_cmd:\n        CommandLine|contains: ' /transfer '\n    selection_cli_1:\n        CommandLine|contains:\n            - ' /create '\n            - ' /addfile '\n    selection_cli_2:\n        CommandLine|contains: 'http'\n    condition: selection_img and (selection_cmd or all of selection_cli_*)\nfalsepositives:\n    - Some legitimate apps use this, but limited.\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_bitsadmin_download/info.yml\nsimulation:\n    - type: atomic-red-team\n      name: Windows - BITSAdmin BITS Download\n      technique: T1105\n      atomic_guid: a1921cd3-9a2d-47d5-a891-f1d0f2a7a31b\n",
+  "bozuk_yaml": "title: Bitsadmin Download\nid: d059842b-6b9d-4ed1-b5c3-5b89143c6ede\nstatus: experimental\ndescription: Detects usage of bitsadmin downloading a file\nreferences:\n    - https://blog.netspi.com/15-ways-to-download-a-file/#bitsadmin\n    - https://isc.sans.edu/diary/22264\ntags:\n    - attack.defense_evasion\n    - attack.persistence\n    - attack.t1197\n    - attack.s0190\n    - attack.t1036.003    \ndate: 2017/03/09\nmodified: 2020/09/06\nauthor: Michael Haag\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection1:\n        Image|endswith:\n            - '\\bitsadmin.exe'\n        CommandLine|contains:\n            - ' /transfer '\n    selection2:\n        CommandLine|contains:\n            - 'copy bitsadmin.exe'\n    condition: selection1 or selection2\nfields:\n    - CommandLine\n    - ParentCommandLine\nfalsepositives:\n    - Some legitimate apps use this, but limited.\nlevel: medium\n",
+  "model_yaml": "title: Bitsadmin Download\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection1:\n    Image|endswith:\n    - \\bitsadmin.exe\n    CommandLine|contains:\n    - ' /transfer '\n  selection2:\n    CommandLine|contains:\n    - copy bitsadmin.exe\n  condition: selection1 or selection2\n",
+  "olcum": {
+   "duzeltme": [
+    2,
+    0,
+    0
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    2,
+    0,
+    1
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    2,
+    0,
+    0
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 0,
+  "testte_olculur": true,
+  "hata_kategorisi": "eksik secim",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__bitsadmin_download__9409ed",
+  "kural_id": "bitsadmin_download",
+  "sigmahq_id": "d059842b-6b9d-4ed1-b5c3-5b89143c6ede",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "e1244acf49204c7bbb8519b2ce972647a06bb5e6",
+   "tarih": "2019-12-06",
+   "mesaj": "rule: fixed and extended bitsadmin rule",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " /addfile ",
+    " /create ",
+    " /transfer ",
+    "\\bitsadmin.exe",
+    "bitsadmin.exe",
+    "http"
+   ],
+   "fazla_deger": [
+    "*\\bitsadmin.exe",
+    "/transfer"
+   ],
+   "kosul": [
+    "selection",
+    "selection_img and (selection_cmd or all of selection_cli_*)"
+   ]
+  },
+  "orijinal_yaml": "title: File Download Via Bitsadmin\nid: d059842b-6b9d-4ed1-b5c3-5b89143c6ede\nstatus: test\ndescription: Detects usage of bitsadmin downloading a file\nreferences:\n    - https://blog.netspi.com/15-ways-to-download-a-file/#bitsadmin\n    - https://isc.sans.edu/diary/22264\n    - https://lolbas-project.github.io/lolbas/Binaries/Bitsadmin/\nauthor: Michael Haag, FPT.EagleEye\ndate: 2017-03-09\nmodified: 2023-02-15\ntags:\n    - attack.persistence\n    - attack.execution\n    - attack.stealth\n    - attack.t1197\n    - attack.s0190\n    - attack.t1036.003\n    - attack.command-and-control\n    - attack.t1105\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection_img:\n        - Image|endswith: '\\bitsadmin.exe'\n        - OriginalFileName: 'bitsadmin.exe'\n    selection_cmd:\n        CommandLine|contains: ' /transfer '\n    selection_cli_1:\n        CommandLine|contains:\n            - ' /create '\n            - ' /addfile '\n    selection_cli_2:\n        CommandLine|contains: 'http'\n    condition: selection_img and (selection_cmd or all of selection_cli_*)\nfalsepositives:\n    - Some legitimate apps use this, but limited.\nlevel: medium\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_bitsadmin_download/info.yml\nsimulation:\n    - type: atomic-red-team\n      name: Windows - BITSAdmin BITS Download\n      technique: T1105\n      atomic_guid: a1921cd3-9a2d-47d5-a891-f1d0f2a7a31b\n",
+  "bozuk_yaml": "title: Bitsadmin Download\nid: d059842b-6b9d-4ed1-b5c3-5b89143c6ede\nstatus: experimental\ndescription: Detects usage of bitsadmin downloading a file\nreferences:\n    - https://blog.netspi.com/15-ways-to-download-a-file/#bitsadmin\n    - https://isc.sans.edu/diary/22264\ntags:\n    - attack.defense_evasion\n    - attack.persistence\n    - attack.t1197\n    - attack.s0190\nauthor: Michael Haag\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection:\n        Image:\n            - '*\\bitsadmin.exe'\n        CommandLine:\n            - /transfer\n    condition: selection\nfields:\n    - CommandLine\n    - ParentCommandLine\nfalsepositives:\n    - Some legitimate apps use this, but limited.\nlevel: medium\n",
+  "model_yaml": "title: Bitsadmin Download\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image:\n    - '*\\bitsadmin.exe'\n    CommandLine:\n    - /transfer\n  condition: selection\n",
+  "olcum": {
+   "duzeltme": [
+    0,
+    0,
+    2
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    0,
+    0,
+    3
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    2,
+    0,
+    0
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    3,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 2,
+  "testte_olculur": true,
+  "hata_kategorisi": "yanlis operator (contains yok)",
+  "kapsam_tercihi_olabilir": false
+ },
+ {
+  "gorev_id": "gecmis__reg_dumping_sensitive_hives__7a9d34",
+  "kural_id": "reg_dumping_sensitive_hives",
+  "sigmahq_id": "fd877b94-9bb5-4191-bb25-d79cbd93c167",
+  "tur": "gercek_gecmis",
+  "bozma": {
+   "op": "gecmis_surum",
+   "commit": "0795ed646902350e457ef77a90e7179ad9b1997e",
+   "tarih": "2023-02-04",
+   "mesaj": "feat: additional updates and fixes",
+   "yon": "dar (FN)",
+   "eksik_deger": [
+    " export ",
+    " eˣport ",
+    " save ",
+    " ˢave ",
+    "reg.exe"
+   ],
+   "fazla_deger": [
+    "export",
+    "eˣport",
+    "save",
+    "ˢave"
+   ],
+   "kosul": [
+    "all of selection_*",
+    "all of selection_*"
+   ]
+  },
+  "orijinal_yaml": "title: Dumping of Sensitive Hives Via Reg.EXE\nid: fd877b94-9bb5-4191-bb25-d79cbd93c167\nrelated:\n    - id: 038cd51c-3ad8-41c5-ba8f-5d1c92f3cc1e\n      type: obsolete\n    - id: 4d6c9da1-318b-4edf-bcea-b6c93fa98fd0\n      type: obsolete\nstatus: test\ndescription: Detects the usage of \"reg.exe\" in order to dump sensitive registry hives. This includes SAM, SYSTEM and SECURITY hives.\nreferences:\n    - https://www.slideshare.net/heirhabarov/hunting-for-credentials-dumping-in-windows-environment\n    - https://eqllib.readthedocs.io/en/latest/analytics/aed95fc6-5e3f-49dc-8b35-06508613f979.html\n    - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1003/T1003.md\n    - https://www.wietzebeukema.nl/blog/windows-command-line-obfuscation\n    - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1003.002/T1003.002.md#atomic-test-1---registry-dump-of-sam-creds-and-secrets\nauthor: Teymur Kheirkhabarov, Endgame, JHasenbusch, Daniil Yugoslavskiy, oscd.community, frack113\ndate: 2019-10-22\nmodified: 2023-12-13\ntags:\n    - attack.credential-access\n    - attack.t1003.002\n    - attack.t1003.004\n    - attack.t1003.005\n    - car.2013-07-001\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection_img:\n        - Image|endswith: '\\reg.exe'\n        - OriginalFileName: 'reg.exe'\n    selection_cli_flag:\n        CommandLine|contains:\n            - ' save '\n            - ' export '\n            - ' ˢave '\n            - ' eˣport '\n    selection_cli_hklm:\n        CommandLine|contains:\n            - 'hklm'\n            - 'hk˪m'\n            - 'hkey_local_machine'\n            - 'hkey_˪ocal_machine'\n            - 'hkey_loca˪_machine'\n            - 'hkey_˪oca˪_machine'\n    selection_cli_hive:\n        CommandLine|contains:\n            - '\\system'\n            - '\\sam'\n            - '\\security'\n            - '\\ˢystem'\n            - '\\syˢtem'\n            - '\\ˢyˢtem'\n            - '\\ˢam'\n            - '\\ˢecurity'\n    condition: all of selection_*\nfalsepositives:\n    - Dumping hives for legitimate purpouse i.e. backup or forensic investigation\nlevel: high\nregression_tests_path: regression_data/rules/windows/process_creation/proc_creation_win_reg_dumping_sensitive_hives/info.yml\n",
+  "bozuk_yaml": "title: Grabbing Sensitive Hives via Reg Utility\nid: fd877b94-9bb5-4191-bb25-d79cbd93c167\nstatus: test\ndescription: Dump sam, system or security hives using REG.exe utility\nreferences:\n    - https://www.slideshare.net/heirhabarov/hunting-for-credentials-dumping-in-windows-environment\n    - https://eqllib.readthedocs.io/en/latest/analytics/aed95fc6-5e3f-49dc-8b35-06508613f979.html\n    - https://github.com/redcanaryco/atomic-red-team/blob/f339e7da7d05f6057fdfcdd3742bfcf365fee2a9/atomics/T1003/T1003.md\n    - https://www.wietzebeukema.nl/blog/windows-command-line-obfuscation\nauthor: Teymur Kheirkhabarov, Endgame, JHasenbusch, Daniil Yugoslavskiy, oscd.community\ndate: 2019/10/22\nmodified: 2021/11/27\ntags:\n    - attack.credential_access\n    - attack.t1003.002\n    - attack.t1003.004\n    - attack.t1003.005\n    - car.2013-07-001\nlogsource:\n    category: process_creation\n    product: windows\ndetection:\n    selection_1:\n        Image|endswith: '\\reg.exe'\n        CommandLine|contains:\n            - 'save'\n            - 'export'\n            - 'ˢave'\n            - 'eˣport'\n    selection_2:\n        CommandLine|contains:\n            - 'hklm'\n            - 'hk˪m'\n            - 'hkey_local_machine'\n            - 'hkey_˪ocal_machine'\n            - 'hkey_loca˪_machine'\n            - 'hkey_˪oca˪_machine'\n    selection_3:\n        CommandLine|endswith:\n            - '\\system'\n            - '\\sam'\n            - '\\security'\n            - '\\ˢystem'\n            - '\\syˢtem'\n            - '\\ˢyˢtem'\n            - '\\ˢam'\n            - '\\ˢecurity'\n    condition: all of selection_*\nfalsepositives:\n    - Dumping hives for legitimate purpouse i.e. backup or forensic investigation\nlevel: medium\n",
+  "model_yaml": "title: Grabbing Sensitive Hives via Reg Utility\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection_1:\n    Image|endswith: \\reg.exe\n    CommandLine|contains:\n    - save\n    - export\n    - ˢave\n    - eˣport\n  selection_2:\n    CommandLine|contains:\n    - hklm\n    - hk˪m\n    - hkey_local_machine\n    - hkey_˪ocal_machine\n    - hkey_loca˪_machine\n    - hkey_˪oca˪_machine\n  selection_3:\n    CommandLine|endswith:\n    - \\system\n    - \\sam\n    - \\security\n    - \\ˢystem\n    - \\syˢtem\n    - \\ˢyˢtem\n    - \\ˢam\n    - \\ˢecurity\n  condition: all of selection_*\n",
+  "olcum": {
+   "duzeltme": [
+    0,
+    0,
+    5
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    0,
+    0,
+    1
+   ]
+  },
+  "bugunku": {
+   "duzeltme": [
+    5,
+    0,
+    0
+   ],
+   "dogrulama": [
+    0,
+    0,
+    0
+   ],
+   "test": [
+    1,
+    0,
+    0
+   ]
+  },
+  "gelistirmede_hata": 5,
+  "testte_olculur": true,
+  "hata_kategorisi": "yanlis operator (endswith)",
+  "kapsam_tercihi_olabilir": false
+ }
+]

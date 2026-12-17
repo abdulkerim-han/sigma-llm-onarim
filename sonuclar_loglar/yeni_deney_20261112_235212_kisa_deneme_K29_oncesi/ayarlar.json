@@ -1,0 +1,15 @@
+{
+ "kok": ".",
+ "model": "llama3.1:8b",
+ "tekrar": 1,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 1,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "devam": null,
+ "ozet": null
+}

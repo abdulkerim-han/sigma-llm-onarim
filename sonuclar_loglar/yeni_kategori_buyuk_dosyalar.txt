@@ -1,0 +1,36 @@
+21:08 1/35 51 MB tekil {'3': 745, '13': 352, '11': 50, '12': 6} attack_techniques/T1546.002/scrnsave_reg/sysmon.log
+21:08 2/35 51 MB tekil {'11': 509, '3': 9, '13': 195} attack_techniques/T1018/atomic_red_team/windows-sysmon.log
+21:08 3/35 52 MB tekil {'3': 613, '13': 998, '12': 1510, '11': 52} malware/azorult/sysmon.log
+21:08 4/35 52 MB tekil {'3': 742, '13': 538, '11': 798, '12': 89} attack_techniques/T1087.002/blackmatter_schcache/windows-sysmon.log
+21:08 5/35 53 MB tekil {'3': 965, '13': 322, '11': 890, '12': 1} honeypots/casper/datasets1/windows-sysmon.log
+21:08 6/35 54 MB tekil {'3': 179, '13': 221, '11': 81, '12': 10, '14': 1} malware/revil/inf1/windows-sysmon.log
+21:08 7/35 54 MB tekil {'11': 594, '13': 551, '12': 14, '3': 7} attack_techniques/T1059.001/obfuscated_powershell/windows-sysmon.log
+21:08 8/35 56 MB tekil {'3': 710, '11': 1257, '13': 485, '12': 25} attack_techniques/T1070/fsutil_file_zero/windows-sysmon.log
+21:08 9/35 57 MB tekil {'3': 271, '13': 4109, '11': 1830, '12': 6} attack_techniques/T1566.001/onenote_spear_phishing/sysmon.log
+21:08 10/35 60 MB tekil {'3': 21, '11': 21, '13': 25, '12': 5} malware/icedid/simulated_icedid/windows-sysmon.log
+21:08 11/35 61 MB tekil {'11': 940, '3': 581, '13': 525, '12': 59} malware/ransomware_ttp/data1/windows-sysmon.log
+21:08 12/35 76 MB tekil {'3': 87, '13': 72, '11': 608} malware/swift_slicer/sysmon.log
+21:09 13/35 78 MB tekil {'3': 887, '13': 4262, '12': 11, '11': 1869} malware/icedid/phish_icedid/windows-sysmon.log
+21:09 14/35 79 MB tekil {'11': 1722, '3': 986, '13': 682, '12': 14} malware/clop/clop_a/windows-sysmon.log
+21:09 15/35 85 MB tekil {'3': 225, '11': 582, '13': 1160, '12': 1242} attack_techniques/T1069.001/atomic_red_team/windows-sysmon.log
+21:09 16/35 88 MB tekil {'3': 189, '13': 221, '11': 24, '12': 5} malware/revil/inf2/windows-sysmon.log
+21:09 17/35 89 MB tekil {'11': 582, '13': 1882, '12': 59, '3': 356} malware/qakbot/qbot_3/sysmon.log
+21:09 18/35 91 MB tekil {'3': 863, '11': 2102, '13': 4419, '12': 15} attack_techniques/T1566.001/datasets/windows-sysmon.log
+21:09 19/35 92 MB tekil {'13': 16, '3': 5, '11': 8} malware/qakbot/qbot_wermgr2/sysmon_wermgr2.log
+21:09 20/35 99 MB tekil {'3': 59, '11': 4, '13': 132, '12': 1} malware/brute_ratel/wallpaper_via_transcodedwallpaper/sysmon.log
+21:09 21/35 99 MB tekil {'3': 102, '13': 10, '11': 4} attack_techniques/T1505.003/windows-sysmon.log
+21:09 22/35 104 MB tekil {'3': 59, '13': 357, '12': 212, '11': 6} malware/winpeas/sysmon.log
+21:09 23/35 119 MB tekil {'3': 472, '13': 631, '11': 867, '12': 56} attack_techniques/T1547.012/printnightmare/mimikatz-windows-sysmon.log
+21:09 24/35 128 MB tekil {'3': 78, '13': 65, '11': 4, '12': 5} malware/fin7/fin7_js_2/sysmon.log
+21:09 25/35 131 MB tekil {'3': 109, '11': 8, '13': 21, '12': 1} attack_techniques/T1505.003/windows-sysmon_proxylogon.log
+21:10 26/35 151 MB tekil {'3': 1324, '13': 4523, '11': 2157, '12': 8} malware/icedid/inf_icedid/windows-sysmon.log
+21:10 27/35 156 MB tekil {'3': 524, '13': 559, '11': 5133, '12': 195} attack_techniques/T1055/cobalt_strike/windows-sysmon.log
+21:10 28/35 165 MB tekil {'11': 613, '3': 999, '13': 433, '12': 5} malware/clop/clop_b/windows-sysmon.log
+21:10 29/35 189 MB tekil {'3': 1248, '11': 7104, '13': 656, '12': 62} attack_techniques/T1548/darkside_cmstp_com/windows-sysmon.log
+21:10 30/35 278 MB tekil {'3': 1608, '13': 2230, '11': 1651, '12': 8} attack_techniques/T1053.005/taskschedule/windows-sysmon.log
+21:10 31/35 299 MB tekil {'11': 747, '13': 1801, '12': 17, '3': 19} suspicious_behaviour/certutil_exe_certificate_extraction/windows-sysmon.log
+21:10 32/35 378 MB tekil {'3': 243, '13': 72, '11': 10, '12': 3} attack_techniques/T1505.003/windows-sysmon_umservices.log
+21:11 33/35 382 MB tekil {'3': 55096, '13': 3674, '12': 11, '11': 434} malware/xmrig_miner/windows-sysmon.log
+21:11 34/35 463 MB tekil {'11': 506, '3': 1061, '13': 526, '12': 12} malware/trickbot/infection/windows-sysmon.log
+21:11 35/35 477 MB tekil {'3': 78468, '11': 3971, '13': 3113, '12': 4} malware/minergate/windows-sysmon.log
+BITTI

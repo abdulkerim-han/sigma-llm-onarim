@@ -1,0 +1,101 @@
+net_user_add                                 {'yanlis_operator': 1, 'yanlis_alan': 1, 'fazladan_kosul': 3, 'baglac_degisimi': 0, 'deger_kisaltma': 2, 'yazim_hatasi': 1} {'fark yok': 7}
+regedit_import_keys                          {'yanlis_operator': 1, 'yanlis_alan': 1, 'fazladan_kosul': 2, 'baglac_degisimi': 2, 'deger_kisaltma': 1, 'yazim_hatasi': 1} {'fark yok': 7}
+schtasks_creation                            {'yanlis_operator': 2, 'yanlis_alan': 2, 'fazladan_kosul': 3, 'baglac_degisimi': 4, 'deger_kisaltma': 1, 'yazim_hatasi': 2} {'fark yok': 6}
+sc_stop_service                              {'yanlis_operator': 1, 'yanlis_alan': 1, 'fazladan_kosul': 2, 'baglac_degisimi': 0, 'deger_kisaltma': 1, 'yazim_hatasi': 1} {'fark yok': 6}
+powershell_encode                            {'yanlis_operator': 2, 'yanlis_alan': 2, 'fazladan_kosul': 3, 'baglac_degisimi': 2, 'deger_kisaltma': 4, 'yazim_hatasi': 3} {'fark yok': 5}
+powershell_base64_invoke                     {'yanlis_operator': 2, 'yanlis_alan': 1, 'fazladan_kosul': 6, 'baglac_degisimi': 0, 'deger_kisaltma': 5, 'yazim_hatasi': 1} {'fark yok': 15}
+powershell_set_policies_to_unsecure_level    {'yanlis_operator': 2, 'yanlis_alan': 2, 'fazladan_kosul': 6, 'baglac_degisimi': 4, 'deger_kisaltma': 0, 'yazim_hatasi': 2} {'fark yok': 24}
+susp_local_system_owner_account_discovery    {'yanlis_operator': 5, 'yanlis_alan': 3, 'fazladan_kosul': 3, 'baglac_degisimi': 6, 'deger_kisaltma': 7, 'yazim_hatasi': 3} {'fark yok': 39}
+powershell_download_iex                      {'yanlis_operator': 2, 'yanlis_alan': 2, 'fazladan_kosul': 4, 'baglac_degisimi': 0, 'deger_kisaltma': 6, 'yazim_hatasi': 1} {'fark yok': 20}
+cmd_del_execution                            {'yanlis_operator': 1, 'yanlis_alan': 2, 'fazladan_kosul': 6, 'baglac_degisimi': 0, 'deger_kisaltma': 1, 'yazim_hatasi': 0} {'fark yok': 6}
+sc_create_service                            {'yanlis_operator': 1, 'yanlis_alan': 2, 'fazladan_kosul': 3, 'baglac_degisimi': 2, 'deger_kisaltma': 0, 'yazim_hatasi': 3} {'fark yok': 5}
+certutil_download                            {'yanlis_operator': 2, 'yanlis_alan': 2, 'fazladan_kosul': 4, 'baglac_degisimi': 0, 'deger_kisaltma': 1, 'yazim_hatasi': 2} {'fark yok': 10}
+bitsadmin_download                           {'yanlis_operator': 1, 'yanlis_alan': 0, 'fazladan_kosul': 2, 'baglac_degisimi': 1, 'deger_kisaltma': 0, 'yazim_hatasi': 1} {'fark yok': 24}
+csc_susp_dynamic_compilation                 {'yanlis_operator': 3, 'yanlis_alan': 2, 'fazladan_kosul': 6, 'baglac_degisimi': 6, 'deger_kisaltma': 1, 'yazim_hatasi': 2} {'fark yok': 38}
+hostname_execution                           {'yanlis_operator': 1, 'yanlis_alan': 1, 'fazladan_kosul': 3, 'baglac_degisimi': 0, 'deger_kisaltma': 1, 'yazim_hatasi': 1} {}
+reg_dumping_sensitive_hives                  {'yanlis_operator': 3, 'yanlis_alan': 0, 'fazladan_kosul': 9, 'baglac_degisimi': 0, 'deger_kisaltma': 4, 'yazim_hatasi': 3} {'fark yok': 37}
+82 gorev, 16 kural -> veriler/kahin/gorevler_gorulmeyen.json
+tur: {'yanlis_operator': 16, 'yanlis_alan': 14, 'fazladan_kosul': 16, 'deger_kisaltma': 13, 'yazim_hatasi': 15, 'baglac_degisimi': 8}
+yon: {'genisletir': 22, 'daraltir': 60}
+   net_user_add | {'secim': 'selection_cli', 'alan': 'CommandLine|contains|all', 'op': 'yanlis_operator', 'yeni': 'CommandLine|contains', 'yon': 'genisletir'}
+   net_user_add | {'secim': 'selection_cli', 'alan': 'CommandLine|contains|all', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains|all', 'yon': 'daraltir'}
+   net_user_add | {'op': 'fazladan_kosul', 'secim': 'selection_cli', 'alan': 'ParentImage|endswith', 'deger': '\\explorer.exe', 'yon': 'daraltir'}
+   net_user_add | {'secim': 'selection_img', 'alan': 'Image|endswith', 'op': 'deger_kisaltma', 'deger': '\\net.exe', 'yeni': '.exe', 'yon': 'genisletir'}
+   net_user_add | {'secim': 'selection_cli', 'alan': 'CommandLine|contains|all', 'op': 'yazim_hatasi', 'deger': 'user', 'yeni': 'usre', 'yon': 'daraltir'}
+   regedit_import_keys | {'secim': 'selection_cli', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   regedit_import_keys | {'secim': 'selection_cli', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   regedit_import_keys | {'op': 'fazladan_kosul', 'secim': 'selection_cli', 'alan': 'ParentImage|contains', 'deger': '\\Microsoft Office\\', 'yon': 'daraltir'}
+   regedit_import_keys | {'op': 'baglac_degisimi', 'parca': 'and not -> and', 'yeni': 'all of selection_* and all of filter_*', 'yon': 'daraltir'}
+   regedit_import_keys | {'secim': 'selection_img', 'alan': 'Image|endswith', 'op': 'deger_kisaltma', 'deger': '\\regedit.exe', 'yeni': '.exe', 'yon': 'genisletir'}
+   regedit_import_keys | {'secim': 'selection_cli', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': '.reg', 'yeni': '.rge', 'yon': 'daraltir'}
+   schtasks_creation | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'yanlis_operator', 'yeni': 'Image|startswith', 'yon': 'daraltir'}
+   schtasks_creation | {'secim': 'selection', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   schtasks_creation | {'op': 'fazladan_kosul', 'secim': 'selection', 'alan': 'ParentImage|endswith', 'deger': '\\explorer.exe', 'yon': 'daraltir'}
+   schtasks_creation | {'op': 'baglac_degisimi', 'parca': 'and not -> or not', 'yeni': 'selection and not 1 of filter_main_* or not 1 of filter_optional_*', 'yon': 'genisletir'}
+   schtasks_creation | {'secim': 'selection', 'alan': 'CommandLine|contains', 'op': 'deger_kisaltma', 'deger': ' /create ', 'yeni': ' /', 'yon': 'genisletir'}
+   schtasks_creation | {'secim': 'selection', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': ' /create ', 'yeni': ' /craete ', 'yon': 'daraltir'}
+   sc_stop_service | {'secim': 'selection_cli', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   sc_stop_service | {'secim': 'selection_cli', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   sc_stop_service | {'op': 'fazladan_kosul', 'secim': 'selection_cli', 'alan': 'ParentImage|endswith', 'deger': '\\explorer.exe', 'yon': 'daraltir'}
+   sc_stop_service | {'secim': 'selection_cli', 'alan': 'CommandLine|contains', 'op': 'deger_kisaltma', 'deger': ' stop ', 'yeni': ' s', 'yon': 'genisletir'}
+   sc_stop_service | {'secim': 'selection_cli', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': ' stop ', 'yeni': ' stpo ', 'yon': 'daraltir'}
+   powershell_encode | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'yanlis_operator', 'yeni': 'Image|startswith', 'yon': 'daraltir'}
+   powershell_encode | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'yanlis_alan', 'yeni': 'ParentImage|endswith', 'yon': 'daraltir'}
+   powershell_encode | {'op': 'fazladan_kosul', 'secim': 'selection', 'alan': 'User|contains', 'deger': 'SYSTEM', 'yon': 'daraltir'}
+   powershell_encode | {'op': 'baglac_degisimi', 'parca': 'and not -> and', 'yeni': 'selection and 1 of filter_*', 'yon': 'daraltir'}
+   powershell_encode | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'deger_kisaltma', 'deger': '\\pwsh.exe', 'yeni': '.exe', 'yon': 'genisletir'}
+   powershell_encode | {'secim': 'selection', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': ' -enc ', 'yeni': ' -ecn ', 'yon': 'daraltir'}
+   powershell_base64_invoke | {'secim': 'selection_cli_invoke', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   powershell_base64_invoke | {'secim': 'selection_cli_invoke', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   powershell_base64_invoke | {'op': 'fazladan_kosul', 'secim': 'selection_cli_enc', 'alan': 'User|contains', 'deger': 'SYSTEM', 'yon': 'daraltir'}
+   powershell_base64_invoke | {'secim': 'selection_cli_invoke', 'alan': 'CommandLine|contains', 'op': 'deger_kisaltma', 'deger': 'JAG4AdgBvAGsAZQAtA', 'yeni': 'JA', 'yon': 'genisletir'}
+   powershell_base64_invoke | {'secim': 'selection_cli_invoke', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': 'kAbgB2AG8AawBlAC0A', 'yeni': 'kAbgB2AG8AwaBlAC0A', 'yon': 'daraltir'}
+   powershell_set_policies_to_uns | {'secim': 'selection_option', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   powershell_set_policies_to_uns | {'secim': 'selection_option', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   powershell_set_policies_to_uns | {'op': 'fazladan_kosul', 'secim': 'selection_level', 'alan': 'User|contains', 'deger': 'SYSTEM', 'yon': 'daraltir'}
+   powershell_set_policies_to_uns | {'op': 'baglac_degisimi', 'parca': 'and not -> or not', 'yeni': 'all of selection_* or not 1 of filter_main_* and not 1 of filter_optional_*', 'yon': 'genisletir'}
+   powershell_set_policies_to_uns | {'secim': 'selection_level', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': 'Bypass', 'yeni': 'Bypsas', 'yon': 'daraltir'}
+   susp_local_system_owner_accoun | {'secim': 'selection_cmd', 'alan': 'CommandLine|contains|all', 'op': 'yanlis_operator', 'yeni': 'CommandLine|contains', 'yon': 'genisletir'}
+   susp_local_system_owner_accoun | {'secim': 'filter_net', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'genisletir'}
+   susp_local_system_owner_accoun | {'op': 'fazladan_kosul', 'secim': 'selection_net', 'alan': 'ParentImage|contains', 'deger': '\\Microsoft Office\\', 'yon': 'daraltir'}
+   susp_local_system_owner_accoun | {'op': 'baglac_degisimi', 'parca': 'and not -> or not', 'yeni': '(selection_cmd or not filter_cmd) or (selection_net and not filter_net) or 1 of selection_other_*', 'yon': 'genisletir'}
+   susp_local_system_owner_accoun | {'secim': 'selection_net', 'alan': 'Image|endswith', 'op': 'deger_kisaltma', 'deger': '\\net.exe', 'yeni': '.exe', 'yon': 'genisletir'}
+   susp_local_system_owner_accoun | {'secim': 'selection_net', 'alan': 'Image|endswith', 'op': 'yazim_hatasi', 'deger': '\\net1.exe', 'yeni': '\\net1.xee', 'yon': 'daraltir'}
+   powershell_download_iex | {'secim': 'selection_iex', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   powershell_download_iex | {'secim': 'selection_download', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   powershell_download_iex | {'op': 'fazladan_kosul', 'secim': 'selection_download', 'alan': 'ParentImage|contains', 'deger': '\\Microsoft Office\\', 'yon': 'daraltir'}
+   powershell_download_iex | {'secim': 'selection_iex', 'alan': 'CommandLine|contains', 'op': 'deger_kisaltma', 'deger': 'IEX (', 'yeni': 'IE', 'yon': 'genisletir'}
+   powershell_download_iex | {'secim': 'selection_download', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': '.DownloadString(', 'yeni': '.DownloaSdtring(', 'yon': 'daraltir'}
+   cmd_del_execution | {'secim': 'selection_del', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   cmd_del_execution | {'secim': 'selection_flags', 'alan': 'CommandLine|contains|windash', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains|windash', 'yon': 'daraltir'}
+   cmd_del_execution | {'op': 'fazladan_kosul', 'secim': 'selection_del', 'alan': 'User|contains', 'deger': 'SYSTEM', 'yon': 'daraltir'}
+   cmd_del_execution | {'secim': 'selection_del', 'alan': 'CommandLine|contains', 'op': 'deger_kisaltma', 'deger': 'erase ', 'yeni': 'er', 'yon': 'genisletir'}
+   sc_create_service | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'yanlis_operator', 'yeni': 'Image|startswith', 'yon': 'daraltir'}
+   sc_create_service | {'secim': 'selection', 'alan': 'CommandLine|contains|all', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains|all', 'yon': 'daraltir'}
+   sc_create_service | {'op': 'fazladan_kosul', 'secim': 'selection', 'alan': 'ParentImage|contains', 'deger': '\\Microsoft Office\\', 'yon': 'daraltir'}
+   sc_create_service | {'op': 'baglac_degisimi', 'parca': 'and not -> or not', 'yeni': 'selection or not 1 of filter_optional_*', 'yon': 'genisletir'}
+   sc_create_service | {'secim': 'selection', 'alan': 'CommandLine|contains|all', 'op': 'yazim_hatasi', 'deger': 'create', 'yeni': 'cretae', 'yon': 'daraltir'}
+   certutil_download | {'secim': 'selection_flags', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   certutil_download | {'secim': 'selection_flags', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   certutil_download | {'op': 'fazladan_kosul', 'secim': 'selection_http', 'alan': 'User|contains', 'deger': 'SYSTEM', 'yon': 'daraltir'}
+   certutil_download | {'secim': 'selection_img', 'alan': 'Image|endswith', 'op': 'deger_kisaltma', 'deger': '\\certutil.exe', 'yeni': '.exe', 'yon': 'genisletir'}
+   certutil_download | {'secim': 'selection_flags', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': 'urlcache ', 'yeni': 'urlccahe ', 'yon': 'daraltir'}
+   bitsadmin_download | {'secim': 'selection_cmd', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   bitsadmin_download | {'op': 'fazladan_kosul', 'secim': 'selection_cmd', 'alan': 'User|contains', 'deger': 'SYSTEM', 'yon': 'daraltir'}
+   bitsadmin_download | {'op': 'baglac_degisimi', 'parca': 'or -> and', 'yeni': 'selection_img and (selection_cmd and all of selection_cli_*)', 'yon': 'daraltir'}
+   bitsadmin_download | {'secim': 'selection_cmd', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': ' /transfer ', 'yeni': ' /trasnfer ', 'yon': 'daraltir'}
+   csc_susp_dynamic_compilation | {'secim': 'filter_optional_ansible', 'alan': 'ParentCommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'ParentCommandLine|startswith', 'yon': 'genisletir'}
+   csc_susp_dynamic_compilation | {'secim': 'selection_susp_location_1', 'alan': 'CommandLine|contains', 'op': 'yanlis_alan', 'yeni': 'ParentCommandLine|contains', 'yon': 'daraltir'}
+   csc_susp_dynamic_compilation | {'op': 'fazladan_kosul', 'secim': 'selection_susp_location_1', 'alan': 'ParentImage|contains', 'deger': '\\Microsoft Office\\', 'yon': 'daraltir'}
+   csc_susp_dynamic_compilation | {'op': 'baglac_degisimi', 'parca': 'and not -> or not', 'yeni': 'selection_img and 1 of selection_susp_location_* or not 1 of filter_main_* and not 1 of filter_optional_*', 'yon': 'genisletir'}
+   csc_susp_dynamic_compilation | {'secim': 'selection_img', 'alan': 'Image|endswith', 'op': 'deger_kisaltma', 'deger': '\\csc.exe', 'yeni': '.exe', 'yon': 'genisletir'}
+   csc_susp_dynamic_compilation | {'secim': 'selection_img', 'alan': 'Image|endswith', 'op': 'yazim_hatasi', 'deger': '\\csc.exe', 'yeni': '\\csc.xee', 'yon': 'daraltir'}
+   hostname_execution | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'yanlis_operator', 'yeni': 'Image|startswith', 'yon': 'daraltir'}
+   hostname_execution | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'yanlis_alan', 'yeni': 'ParentImage|endswith', 'yon': 'daraltir'}
+   hostname_execution | {'op': 'fazladan_kosul', 'secim': 'selection', 'alan': 'User|contains', 'deger': 'SYSTEM', 'yon': 'daraltir'}
+   hostname_execution | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'deger_kisaltma', 'deger': '\\HOSTNAME.EXE', 'yeni': '.EXE', 'yon': 'genisletir'}
+   hostname_execution | {'secim': 'selection', 'alan': 'Image|endswith', 'op': 'yazim_hatasi', 'deger': '\\HOSTNAME.EXE', 'yeni': '\\HOSTNMAE.EXE', 'yon': 'daraltir'}
+   reg_dumping_sensitive_hives | {'secim': 'selection_cli_flag', 'alan': 'CommandLine|contains', 'op': 'yanlis_operator', 'yeni': 'CommandLine|startswith', 'yon': 'daraltir'}
+   reg_dumping_sensitive_hives | {'op': 'fazladan_kosul', 'secim': 'selection_cli_hive', 'alan': 'ParentImage|endswith', 'deger': '\\explorer.exe', 'yon': 'daraltir'}
+   reg_dumping_sensitive_hives | {'secim': 'selection_cli_flag', 'alan': 'CommandLine|contains', 'op': 'deger_kisaltma', 'deger': ' save ', 'yeni': ' s', 'yon': 'genisletir'}
+   reg_dumping_sensitive_hives | {'secim': 'selection_cli_hklm', 'alan': 'CommandLine|contains', 'op': 'yazim_hatasi', 'deger': 'hklm', 'yeni': 'hkml', 'yon': 'daraltir'}

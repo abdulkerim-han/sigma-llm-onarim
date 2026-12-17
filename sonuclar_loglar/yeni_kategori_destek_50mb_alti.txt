@@ -1,0 +1,90 @@
+dosya 495
+
+R1: gelistirme 8 davranis/9 klasor | dogrulama 7 davranis/2 klasor | test 3 davranis/3 klasor (tekrar cikmadan 5) -> UYGUN
+   G 1 kl. c:\program files\microsoft office\root\integration\addons\onedrivesetup.exe | hku\<guid>\software\microsoft\windows\currentversion\runonce\onedrive | c:\program files (x86)\microsoft onedrive\onedrive.exe /background /setautostart
+   G 1 kl. c:\windows\regedit.exe | hklm\software\microsoft\windows\currentversion\run\atomic | "mshta" "javascript:a=new activexobject("wscript.shell");a.run("calc.exe",0,true);close();
+   G 1 kl. c:\windows\system32\msiexec.exe | hklm\software\wow<n>node\microsoft\windows\currentversion\run\teamsmachineinstaller | %%programfiles%%\teams installer\teams.exe --checkinstall --source=proplus
+   D 1 kl. c:\program files (x86)\microsoft\edgewebview\application\141.0.<n>.99\installer\setup.exe | hklm\software\microsoft\windows\currentversion\runonce\msedge_cleanup_<guid> | "c:\program files (x86)\microsoft\edgewebview\application\141.0.<n>.99\installer\setup.exe
+   D 1 kl. c:\temp\remcos.exe | hku\<sid>\software\microsoft\windows\currentversion\run\win32 | "c:\users\<u>\appdata\roaming\win32\win32.exe"
+   D 1 kl. c:\users\<u>\appdata\local\microsoft\onedrive\update\onedrivesetup.exe | hku\<sid>\software\microsoft\windows\currentversion\runonce\delete cached standalone updat | c:\windows\system32\cmd.exe /q /c del /q "c:\users\<u>\appdata\local\microsoft\onedrive\st
+   T 1 kl. c:\temp\agent_tesla-deob.exe | hku\<sid>\software\microsoft\windows\currentversion\run\%insregname% | \%%insfolder%%\%%insname%%
+   T 1 kl. c:\windows\system32\msiexec.exe | hklm\software\wow<n>node\microsoft\windows\currentversion\run\sunjavaupdatesched | "c:\program files (x86)\common files\java\java update\jusched.exe"
+   T 1 kl. c:\windows\syswow64\reg.exe | hku\<sid>\software\microsoft\windows\currentversion\run\discord | c:\users\<u>\appdata\local\discord\update.exe --processstart discord.exe
+
+R2: gelistirme 15 davranis/3 klasor | dogrulama 0 davranis/0 klasor | test 1 davranis/1 klasor (tekrar cikmadan 1) -> KESIF
+   G 1 kl. c:\windows\regedit.exe | hklm\software\microsoft\windows nt\currentversion\image file execution options\bcdedit.exe | c:\program files\raccine\raccine.exe
+   G 1 kl. c:\windows\regedit.exe | hklm\software\microsoft\windows nt\currentversion\image file execution options\diskshadow. | c:\program files\raccine\raccine.exe
+   G 1 kl. c:\windows\regedit.exe | hklm\software\microsoft\windows nt\currentversion\image file execution options\net.exe\deb | c:\program files\raccine\raccine.exe
+   T 1 kl. c:\windows\regedit.exe | hklm\software\microsoft\windows nt\currentversion\image file execution options\taskmgr.exe | hotkey disabled
+
+R3: gelistirme 4 davranis/3 klasor | dogrulama 0 davranis/0 klasor | test 1 davranis/1 klasor (tekrar cikmadan 1) -> KESIF
+   G 1 kl. c:\atomicredteam\atomics\t<n>.001\bin\notprocdump.exe | hku\<sid>\software\sysinternals\procdump\eulaaccepted | dword (0x00000001)
+   G 1 kl. c:\atomicredteam\atomics\t<n>.001\bin\notprocdump64.exe | hku\<sid>\software\sysinternals\procdump\eulaaccepted | dword (0x00000001)
+   G 1 kl. c:\temp\notps.exe | hku\<sid>\software\sysinternals\psexec\eulaaccepted | dword (0x00000001)
+   T 1 kl. c:\users\<u>\appdata\local\temp\_vea.exe | hku\<sid>\software\sysinternals\psexec\eulaaccepted | dword (0x00000001)
+
+N1: gelistirme 27 davranis/44 klasor | dogrulama 20 davranis/3 klasor | test 20 davranis/7 klasor (tekrar cikmadan 29) -> UYGUN
+   G 1 kl. c:\temp\dcrat.exe | 443
+   G 1 kl. c:\temp\dcrat.exe | 53
+   G 1 kl. c:\temp\dcrat.exe | 80
+   D 1 kl. c:\temp\test\conti.exe | 445
+   D 1 kl. c:\users\<u>\appdata\local\bravesoftware\brave-browser\user data\cpoalefficncklhjfpglfiple | 443
+   D 1 kl. c:\users\<u>\appdata\local\bravesoftware\brave-browser\user data\cpoalefficncklhjfpglfiple | 9000
+   T 1 kl. c:\temp\agent_tesla-deob.exe | 21
+   T 1 kl. c:\temp\agent_tesla-deob.exe | 25
+   T 1 kl. c:\temp\doublezero-cleaned.exe | 389
+   T 1 kl. c:\temp\doublezero.exe | 389
+   T 1 kl. c:\temp\new\stage2.exe | 443
+   T 1 kl. c:\users\<u>\appdata\local\discord\app-1.0.<n>\discord.exe | 443
+
+N2: gelistirme 2 davranis/2 klasor | dogrulama 2 davranis/1 klasor | test 0 davranis/0 klasor (tekrar cikmadan 0) -> KESIF
+   G 1 kl. c:\windows\system32\cscript.exe | 80
+   G 1 kl. c:\windows\syswow64\cscript.exe | 443
+   D 1 kl. c:\windows\system32\wscript.exe | 443
+   D 1 kl. c:\windows\syswow64\wscript.exe | 443
+
+F1: gelistirme 8 davranis/14 klasor | dogrulama 8 davranis/4 klasor | test 8 davranis/4 klasor (tekrar cikmadan 9) -> UYGUN
+   G 12 kl. c:\windows\system32\cmd.exe | c:\users\<u>\appdata\roaming\microsoft\windows\start menu\programs\startup\runwallpaperset
+   G 1 kl. c:\windows\system32\windowspowershell\v1.0\powershell.exe | c:\programdata\microsoft\windows\start menu\programs\startup\batstartup.bat
+   G 1 kl. c:\windows\system32\windowspowershell\v1.0\powershell.exe | c:\programdata\microsoft\windows\start menu\programs\startup\jsestartup.jse
+   D 1 kl. c:\users\<u>\appdata\roaming\svchosts.exe | c:\users\<u>\appdata\roaming\microsoft\windows\start menu\programs\startup\read_it.txt
+   D 1 kl. c:\users\<u>\appdata\roaming\svchosts.exe | c:\users\<u>\appdata\roaming\microsoft\windows\start menu\programs\startup\svchosts.url
+   D 1 kl. c:\windows\system32\svchost.exe | c:\programdata\microsoft\windows\start menu\programs\startup\ryukreadme.html
+   T 1 kl. c:\program files\amazon\ec2launch\ec2launch.exe | c:\users\<u>\appdata\roaming\microsoft\windows\start menu\programs\startup\setwallpaper.ln
+   T 1 kl. c:\program files\amazon\ec2launch\ec2launch.exe | c:\users\default\appdata\roaming\microsoft\windows\start menu\programs\startup\setwallpape
+   T 1 kl. c:\users\<u>\appdata\local\temp\anydesk.exe | c:\programdata\microsoft\windows\start menu\programs\startup\anydesk.lnk
+   T 1 kl. c:\users\<u>\appdata\local\temp\installutil.exe | c:\users\<u>\appdata\roaming\microsoft\windows\start menu\programs\startup\runwallpaperset
+   T 1 kl. c:\users\<u>\appdata\local\temp\installutil.exe | c:\users\default\appdata\roaming\microsoft\windows\start menu\programs\startup\runwallpape
+   T 1 kl. c:\users\<u>\appdata\roaming\svchost.exe | c:\users\<u>\appdata\roaming\microsoft\windows\start menu\programs\startup\read_it.txt
+
+F2: gelistirme 8 davranis/35 klasor | dogrulama 2 davranis/2 klasor | test 1 davranis/1 klasor (tekrar cikmadan 3) -> KESIF
+   G 1 kl. c:\program files\microsoft office\root\office16\winword.exe | c:\users\public\hg32j.bat
+   G 1 kl. c:\program files\microsoft office\root\office16\winword.exe | c:\users\public\kjh4ek\ban3j.bat
+   G 1 kl. c:\program files\microsoft office\root\office16\winword.exe | c:\users\public\kjh4ek\ndj34h.bat
+   D 1 kl. c:\users\<u>\desktop\<ozet>.exe | c:\users\public\mtejh.exe
+   D 1 kl. c:\windows\system32\curl.exe | c:\users\public\music\allthethingsx64.dll
+   T 1 kl. c:\program files\microsoft office\root\office16\excel.exe | c:\users\public\fewuhofe.exe
+
+F3: gelistirme 2 davranis/2 klasor | dogrulama 6 davranis/2 klasor | test 2 davranis/1 klasor (tekrar cikmadan 3) -> KESIF
+   G 1 kl. c:\program files\7-zip\7zg.exe | c:\temp\downloads\svchost.exe
+   G 1 kl. c:\windows\system32\windowspowershell\v1.0\powershell.exe | c:\users\public\winlogon.exe
+   D 1 kl. c:\windows\system32\cmd.exe | c:\lsm.exe
+   D 1 kl. c:\windows\system32\cmd.exe | c:\svchost.exe
+   D 1 kl. c:\windows\system32\cmd.exe | c:\users\<u>\appdata\roaming\svchost.exe
+   T 1 kl. c:\temp\svchost.exe | c:\users\<u>\appdata\roaming\svchost.exe
+   T 1 kl. c:\windows\explorer.exe | c:\temp\svchost.exe
+
+S1: gelistirme 23 davranis/5 klasor | dogrulama 0 davranis/0 klasor | test 4 davranis/3 klasor (tekrar cikmadan 4) -> UYGUN
+   G 1 kl. 221bob | c:\temp\mimidrv.sys.path
+   G 1 kl. 22bob | c:\temp\mimidrv.sys.path
+   G 1 kl. 2bob | c:\temp\mimidrv.sys.path
+   T 1 kl. bluetooth service | c:\\users\\administrator\\appdata\\roaming\\bluetooth\\bluetoothservice.exe
+   T 1 kl. sliver | c:\windows\temp\_yellow_po.exe ""
+   T 1 kl. sliver | c:\windows\temp\ptune-up8.exe ""
+   T 1 kl. werfault service | c:\programdata\customwerfault\werfault.exe
+
+S2: gelistirme 1 davranis/1 klasor | dogrulama 0 davranis/0 klasor | test 3 davranis/1 klasor (tekrar cikmadan 3) -> KESIF
+   G 1 kl. artservice | c:\windows\system32\cmd.exe /c powershell.exe -nop -w hidden -command new-item -itemtype f
+   T 1 kl. btobto | %comspec% /q /c echo cd  ^> \\127.0.0.1\c$\__output 2^>^&1 > %temp%\execute.bat & %comspec
+   T 1 kl. btobto | %comspec% /q /c echo hostname ^> \\127.0.0.1\c$\__output 2^>^&1 > %temp%\execute.bat & %co
+   T 1 kl. btobto | %comspec% /q /c echo whoami ^> \\127.0.0.1\c$\__output 2^>^&1 > %temp%\execute.bat & %coms

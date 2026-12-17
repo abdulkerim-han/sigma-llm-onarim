@@ -1,0 +1,28 @@
+gorev 82 | benzersiz kimlik 82 | en fazla 1/kural-tur: True
+1. grupla ayni bozuk kural: 0
+bozuk kural metni egitim verisinde: 0
+egitim cevaplarindaki duzenleme islemleri: {'rename_field': 249, 'add_value': 325, 'set_condition': 255, 'set_field': 78}
+  F1 dusmeyen: regedit_import_keys yanlis_operator gelistirme 0.00/0.00 test 0.00/1.00 (bozuk/hazir)
+  F1 dusmeyen: regedit_import_keys yanlis_alan gelistirme 0.00/0.00 test 0.00/1.00 (bozuk/hazir)
+  F1 dusmeyen: regedit_import_keys fazladan_kosul gelistirme 0.00/0.00 test 0.00/1.00 (bozuk/hazir)
+  F1 dusmeyen: regedit_import_keys baglac_degisimi gelistirme 0.00/0.00 test 0.00/1.00 (bozuk/hazir)
+  F1 dusmeyen: regedit_import_keys deger_kisaltma gelistirme 0.00/0.00 test 0.08/1.00 (bozuk/hazir)
+  F1 dusmeyen: regedit_import_keys yazim_hatasi gelistirme 0.00/0.00 test 0.00/1.00 (bozuk/hazir)
+  F1 dusmeyen: powershell_encode deger_kisaltma gelistirme 0.96/0.99 test 1.00/1.00 (bozuk/hazir)
+  F1 dusmeyen: susp_local_system_owner_account_discovery yanlis_alan gelistirme 0.89/0.86 test 0.67/0.75 (bozuk/hazir)
+  F1 dusmeyen: susp_local_system_owner_account_discovery fazladan_kosul gelistirme 1.00/0.86 test 0.50/0.75 (bozuk/hazir)
+  F1 dusmeyen: susp_local_system_owner_account_discovery yazim_hatasi gelistirme 0.92/0.86 test 0.67/0.75 (bozuk/hazir)
+  F1 dusmeyen: csc_susp_dynamic_compilation yanlis_operator gelistirme 1.00/0.93 test 1.00/0.83 (bozuk/hazir)
+  yanlis_operator   gorev=16 test F1: bozuk 0.114 hazir 0.944 | olculebilir 15
+  yanlis_alan       gorev=14 test F1: bozuk 0.218 hazir 0.936 | olculebilir 14
+  fazladan_kosul    gorev=16 test F1: bozuk 0.143 hazir 0.944 | olculebilir 16
+  deger_kisaltma    gorev=13 test F1: bozuk 0.459 hazir 0.931 | olculebilir 12
+  yazim_hatasi      gorev=15 test F1: bozuk 0.253 hazir 0.950 | olculebilir 15
+  baglac_degisimi   gorev= 8 test F1: bozuk 0.040 hazir 0.947 | olculebilir 8
+
+Sure tahmini (1. grup kayitlarindan, ayni calisma duzeni):
+  Llama       {'amac': 49.0, 'geri_bildirim': 110.7} sn/deneme -> toplam 10.9 saat
+  Phi         {'amac': 21.4, 'geri_bildirim': 32.1} sn/deneme -> toplam 3.7 saat
+  Gemma       {'amac': 20.0, 'geri_bildirim': 33.0} sn/deneme -> toplam 3.6 saat
+  Phi-LoRA    {'amac': 5.6, 'geri_bildirim': 16.5} sn/deneme -> toplam 1.5 saat
+  Llama-LoRA  {'amac': 8.9, 'geri_bildirim': 27.4} sn/deneme -> toplam 2.5 saat

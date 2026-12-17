@@ -1,0 +1,183 @@
+{
+ "olay_sayisi": 101,
+ "niyet_uyusmazligi": [],
+ "hazir_kurallar": {
+  "net_user_add": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "regedit_import_keys": {
+   "TP": 3,
+   "FP": 1,
+   "FN": 0,
+   "precision": 0.75,
+   "recall": 1.0,
+   "F1": 0.8571428571428571
+  },
+  "schtasks_creation": {
+   "TP": 2,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.6666666666666666,
+   "F1": 0.8
+  },
+  "sc_stop_service": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "powershell_encode": {
+   "TP": 5,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.8333333333333334,
+   "F1": 0.9090909090909091
+  },
+  "powershell_base64_invoke": {
+   "TP": 2,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.6666666666666666,
+   "F1": 0.8
+  },
+  "powershell_set_policies_to_unsecure_level": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "sysinternals_sysmon_config_update": {
+   "TP": 3,
+   "FP": 1,
+   "FN": 0,
+   "precision": 0.75,
+   "recall": 1.0,
+   "F1": 0.8571428571428571
+  },
+  "susp_local_system_owner_account_discovery": {
+   "TP": 3,
+   "FP": 1,
+   "FN": 0,
+   "precision": 0.75,
+   "recall": 1.0,
+   "F1": 0.8571428571428571
+  },
+  "powershell_download_iex": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "cmd_del_execution": {
+   "TP": 2,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.6666666666666666,
+   "F1": 0.8
+  },
+  "sc_create_service": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "certutil_download": {
+   "TP": 2,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.6666666666666666,
+   "F1": 0.8
+  },
+  "bitsadmin_download": {
+   "TP": 2,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.6666666666666666,
+   "F1": 0.8
+  },
+  "csc_susp_dynamic_compilation": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "hostname_execution": {
+   "TP": 2,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "reg_dumping_sensitive_hives": {
+   "TP": 3,
+   "FP": 1,
+   "FN": 0,
+   "precision": 0.75,
+   "recall": 1.0,
+   "F1": 0.8571428571428571
+  }
+ },
+ "gruplar": {
+  "duzeltme|gercek_hata|amac": {
+   "n": 5,
+   "precision": 1.0,
+   "recall": 0.3,
+   "F1": 0.342
+  },
+  "duzeltme|kontrollu_bozma|amac": {
+   "n": 35,
+   "precision": 0.626,
+   "recall": 0.452,
+   "F1": 0.356
+  },
+  "duzeltme|kontrollu_bozma|geri_bildirim": {
+   "n": 31,
+   "precision": 0.529,
+   "recall": 0.516,
+   "F1": 0.365
+  }
+ },
+ "kural_bazinda": {
+  "cmd_del_execution|duzeltme|amac": 0.5,
+  "cmd_del_execution|duzeltme|geri_bildirim": 0.4,
+  "csc_susp_dynamic_compilation|duzeltme|amac": 0.4,
+  "csc_susp_dynamic_compilation|duzeltme|geri_bildirim": 0.933,
+  "net_user_add|duzeltme|amac": 0.218,
+  "net_user_add|duzeltme|geri_bildirim": 0.366,
+  "powershell_base64_invoke|duzeltme|amac": 0.133,
+  "powershell_base64_invoke|duzeltme|geri_bildirim": 0.0,
+  "powershell_download_iex|duzeltme|amac": 0.16,
+  "powershell_download_iex|duzeltme|geri_bildirim": 0.323,
+  "powershell_encode|duzeltme|amac": 0.572,
+  "powershell_encode|duzeltme|geri_bildirim": 0.532,
+  "powershell_set_policies_to_unsecure_level|duzeltme|geri_bildirim": 0.305,
+  "regedit_import_keys|duzeltme|amac": 0.07,
+  "regedit_import_keys|duzeltme|geri_bildirim": 0.167,
+  "sc_create_service|duzeltme|geri_bildirim": 0.462,
+  "schtasks_creation|duzeltme|amac": 0.333,
+  "susp_local_system_owner_account_discovery|duzeltme|amac": 0.526,
+  "sysinternals_sysmon_config_update|duzeltme|geri_bildirim": 0.167
+ }
+}

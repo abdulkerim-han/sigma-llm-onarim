@@ -1,0 +1,46 @@
+llama-lora zaten bitmis
+phi-lora zaten bitmis
+=== 17.12 12:02 phi: 250/492
+[+] 82 is (82 duzeltme, 0 uretim), 492 kosu -> sonuclar_loglar/yeni_deney_gorulmeyen_phi
+  [251/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t1 gecersiz tur=1 test F1=- | 1 dk
+  [252/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t2 gecersiz tur=1 test F1=- | 1 dk
+  [253/492] gorulmeyen__susp_local_system_owner_account_di amac          t0 GECERLI  tur=1 test F1=0.0 | 1 dk
+  [254/492] gorulmeyen__susp_local_system_owner_account_di amac          t1 gecersiz tur=1 test F1=- | 2 dk
+  [255/492] gorulmeyen__susp_local_system_owner_account_di amac          t2 gecersiz tur=1 test F1=- | 2 dk
+  [256/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t0 gecersiz tur=1 test F1=- | 2 dk
+  [257/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t1 gecersiz tur=1 test F1=- | 3 dk
+  [258/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t2 gecersiz tur=1 test F1=- | 3 dk
+  [259/492] gorulmeyen__susp_local_system_owner_account_di amac          t0 gecersiz tur=1 test F1=- | 4 dk
+  [260/492] gorulmeyen__susp_local_system_owner_account_di amac          t1 gecersiz tur=1 test F1=- | 4 dk
+  [261/492] gorulmeyen__susp_local_system_owner_account_di amac          t2 gecersiz tur=1 test F1=- | 4 dk
+  [262/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t0 GECERLI  tur=3 test F1=0.5 | 5 dk
+  [263/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t1 gecersiz tur=1 test F1=- | 6 dk
+  [264/492] gorulmeyen__susp_local_system_owner_account_di geri_bildirim t2 gecersiz tur=1 test F1=- | 6 dk
+  [265/492] gorulmeyen__powershell_download_iex__yanlis_op amac          t0 GECERLI  tur=1 test F1=0.0 | 6 dk
+  [266/492] gorulmeyen__powershell_download_iex__yanlis_op amac          t1 GECERLI  tur=1 test F1=0.75 | 7 dk
+  [267/492] gorulmeyen__powershell_download_iex__yanlis_op amac          t2 gecersiz tur=1 test F1=- | 7 dk
+  [268/492] gorulmeyen__powershell_download_iex__yanlis_op geri_bildirim t0 gecersiz tur=1 test F1=- | 8 dk
+  [269/492] gorulmeyen__powershell_download_iex__yanlis_op geri_bildirim t1 gecersiz tur=1 test F1=- | 8 dk
+  [270/492] gorulmeyen__powershell_download_iex__yanlis_op geri_bildirim t2 GECERLI  tur=2 test F1=0.0 | 9 dk
+  [271/492] gorulmeyen__powershell_download_iex__yanlis_al amac          t0 GECERLI  tur=1 test F1=0.0 | 9 dk
+  [272/492] gorulmeyen__powershell_download_iex__yanlis_al amac          t1 gecersiz tur=1 test F1=- | 10 dk
+  [273/492] gorulmeyen__powershell_download_iex__yanlis_al amac          t2 GECERLI  tur=1 test F1=0.0 | 10 dk
+    [!] Ollama yanit govdesi: b'{"error":"prediction aborted, token repeat limit reached"}'
+    [!] Ollama hatasi (500); 10 sn sonra yeniden deneniyor
+  [274/492] gorulmeyen__powershell_download_iex__yanlis_al geri_bildirim t0 gecersiz tur=1 test F1=- | 11 dk
+  [275/492] gorulmeyen__powershell_download_iex__yanlis_al geri_bildirim t1 gecersiz tur=1 test F1=- | 12 dk
+  [276/492] gorulmeyen__powershell_download_iex__yanlis_al geri_bildirim t2 gecersiz tur=1 test F1=- | 13 dk
+  [277/492] gorulmeyen__powershell_download_iex__fazladan_ amac          t0 gecersiz tur=1 test F1=- | 13 dk
+  [278/492] gorulmeyen__powershell_download_iex__fazladan_ amac          t1 GECERLI  tur=1 test F1=0.0 | 14 dk
+  [279/492] gorulmeyen__powershell_download_iex__fazladan_ amac          t2 gecersiz tur=1 test F1=- | 14 dk
+  [280/492] gorulmeyen__powershell_download_iex__fazladan_ geri_bildirim t0 gecersiz tur=1 test F1=- | 15 dk
+  [281/492] gorulmeyen__powershell_download_iex__fazladan_ geri_bildirim t1 gecersiz tur=1 test F1=- | 16 dk
+  [282/492] gorulmeyen__powershell_download_iex__fazladan_ geri_bildirim t2 gecersiz tur=1 test F1=- | 17 dk
+  [283/492] gorulmeyen__powershell_download_iex__deger_kis amac          t0 gecersiz tur=1 test F1=- | 17 dk
+  [284/492] gorulmeyen__powershell_download_iex__deger_kis amac          t1 gecersiz tur=1 test F1=- | 17 dk
+  [285/492] gorulmeyen__powershell_download_iex__deger_kis amac          t2 gecersiz tur=1 test F1=- | 18 dk
+  [286/492] gorulmeyen__powershell_download_iex__deger_kis geri_bildirim t0 gecersiz tur=1 test F1=- | 18 dk
+  [287/492] gorulmeyen__powershell_download_iex__deger_kis geri_bildirim t1 gecersiz tur=1 test F1=- | 20 dk
+  [288/492] gorulmeyen__powershell_download_iex__deger_kis geri_bildirim t2 GECERLI  tur=2 test F1=0.0 | 21 dk
+  [289/492] gorulmeyen__powershell_download_iex__yazim_hat amac          t0 gecersiz tur=1 test F1=- | 21 dk
+  [290/492] gorulmeyen__powershell_download_iex__yazim_hat amac          t1 GECERLI  tur=1 test F1=0.0 | 22 dk

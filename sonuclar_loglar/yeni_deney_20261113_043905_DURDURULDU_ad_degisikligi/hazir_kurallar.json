@@ -1,0 +1,26 @@
+{
+ "powershell_download_iex": {
+  "TP": 3,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "cmd_del_execution": {
+  "TP": 3,
+  "FP": 0,
+  "FN": 1,
+  "precision": 1.0,
+  "recall": 0.75,
+  "F1": 0.8571428571428571
+ },
+ "sc_create_service": {
+  "TP": 1,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ }
+}

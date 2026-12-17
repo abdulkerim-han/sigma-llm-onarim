@@ -1,0 +1,27 @@
+# Referans kural (kahin) deneyi ayarlari. Yollar proje kokune (bitirmeprojesi/) gore.
+olay_dosyasi: v1/kahin/veri/degerlendirme_olaylari.json
+gorev_dosyasi: v1/kahin/veri/gorevler.json
+amac_dosyasi: v1/kahin/amaclar.yml
+sira_tohumu: 2026     # gorev sirasini karistirir (deney yarida kesilse de kurallar dengeli kalir)
+
+# Windows uygulama denetimi Zircolite.exe'yi engelledigi icin (WinError 4551) Zircolite'in icinde kullandigi
+# yol, yani pySigma + SQLite, dogrudan Python'dan calistirilir (K-19). Exe calisirsa: motor: zircolite
+motor: pysigma
+zircolite_exe: 04_Araclar_ve_Motorlar/zircolite/Zircolite.exe
+sigma_exe: modul      # sigma-cli exe yerine Python modulu (ayni nedenle)
+
+modeller:
+  - {ad: "llama3.1:8b", saglayici: ollama}   # K-23; phi4-mini pilotlari (1-4) yan bulgu
+ollama_url: http://localhost:11434
+sicaklik: 0.7
+num_ctx: 8192
+en_fazla_token: 1500
+tekrar: 3
+sozdizimi_deneme: 2
+geri_bildirim_ust_sinir: 5
+
+# duzenleme_json / duzenleme: model yalniz duzenleme listesi verir, kodla uygulanir (K-21). tam_kural: model kurali yeniden yazar (pilot 1-2).
+cikti_bicimi: duzenleme_json   # K-22: JSON semasiyla sinirli duzenleme listesi
+
+kosullar: [amac, geri_bildirim]
+cikti_klasoru: v1/sonuclar

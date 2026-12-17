@@ -1,0 +1,23 @@
+{
+ "sigmahq_kural": 1193,
+ "haric": 35,
+ "akraba": 245,
+ "alan_disi": 120,
+ "aday": 793,
+ "atilan": {
+  "mutant_yok": 53
+ },
+ "ornek": 1957,
+ "egitim": 1863,
+ "dogrulama": 94,
+ "tur": {
+  "uretim_aciklama": 793,
+  "duzeltme_amac": 740,
+  "duzeltme_dogru": 71,
+  "duzeltme_gb": 167,
+  "uretim_ornekli": 121,
+  "uretim_dongu": 65
+ },
+ "gelistirme_olayi": 2432,
+ "sizinti_test_komut_satiri": 0
+}

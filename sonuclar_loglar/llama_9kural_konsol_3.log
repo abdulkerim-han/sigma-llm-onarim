@@ -1,0 +1,150 @@
+﻿[+] 34 is (25 duzeltme, 9 uretim), 231 kosu -> sonuclar_loglar\yeni_deney_20261113_044152
+  [107/231] susp_local_system_owner_account_discovery__06  geri_bildirim t1 gecersiz tur=1 test F1=- | 2 dk
+  [108/231] susp_local_system_owner_account_discovery__06  geri_bildirim t2 gecersiz tur=1 test F1=- | 3 dk
+  [109/231] susp_local_system_owner_account_discovery__07  amac          t0 gecersiz tur=1 test F1=- | 4 dk
+  [110/231] susp_local_system_owner_account_discovery__07  amac          t1 GECERLI  tur=1 test F1=0.67 | 4 dk
+  [111/231] susp_local_system_owner_account_discovery__07  amac          t2 GECERLI  tur=1 test F1=0.29 | 5 dk
+  [112/231] susp_local_system_owner_account_discovery__07  geri_bildirim t0 gecersiz tur=1 test F1=- | 6 dk
+  [113/231] susp_local_system_owner_account_discovery__07  geri_bildirim t1 gecersiz tur=1 test F1=- | 7 dk
+  [114/231] susp_local_system_owner_account_discovery__07  geri_bildirim t2 gecersiz tur=1 test F1=- | 8 dk
+  [115/231] susp_local_system_owner_account_discovery__08  amac          t0 GECERLI  tur=1 test F1=0.67 | 8 dk
+  [116/231] susp_local_system_owner_account_discovery__08  amac          t1 GECERLI  tur=1 test F1=0.5 | 9 dk
+  [117/231] susp_local_system_owner_account_discovery__08  amac          t2 gecersiz tur=1 test F1=- | 11 dk
+  [118/231] susp_local_system_owner_account_discovery__08  geri_bildirim t0 gecersiz tur=1 test F1=- | 11 dk
+  [119/231] susp_local_system_owner_account_discovery__08  geri_bildirim t1 GECERLI  tur=2 test F1=0.67 | 13 dk
+  [120/231] susp_local_system_owner_account_discovery__08  geri_bildirim t2 GECERLI  tur=1 test F1=0.5 | 14 dk
+  [121/231] susp_local_system_owner_account_discovery__09  amac          t0 GECERLI  tur=1 test F1=0.5 | 14 dk
+  [122/231] susp_local_system_owner_account_discovery__09  amac          t1 gecersiz tur=1 test F1=- | 15 dk
+  [123/231] susp_local_system_owner_account_discovery__09  amac          t2 GECERLI  tur=1 test F1=0.5 | 16 dk
+  [124/231] susp_local_system_owner_account_discovery__09  geri_bildirim t0 GECERLI  tur=3 test F1=0.0 | 17 dk
+  [125/231] susp_local_system_owner_account_discovery__09  geri_bildirim t1 gecersiz tur=1 test F1=- | 18 dk
+  [126/231] susp_local_system_owner_account_discovery__09  geri_bildirim t2 gecersiz tur=1 test F1=- | 20 dk
+  [127/231] susp_local_system_owner_account_discovery__10  amac          t0 GECERLI  tur=1 test F1=0.01 | 20 dk
+  [128/231] susp_local_system_owner_account_discovery__10  amac          t1 GECERLI  tur=1 test F1=0.02 | 21 dk
+  [129/231] susp_local_system_owner_account_discovery__10  amac          t2 gecersiz tur=1 test F1=- | 22 dk
+  [130/231] susp_local_system_owner_account_discovery__10  geri_bildirim t0 GECERLI  tur=3 test F1=0.02 | 26 dk
+  [131/231] susp_local_system_owner_account_discovery__10  geri_bildirim t1 gecersiz tur=1 test F1=- | 27 dk
+  [132/231] susp_local_system_owner_account_discovery__10  geri_bildirim t2 GECERLI  tur=3 test F1=0.02 | 31 dk
+  [133/231] susp_local_system_owner_account_discovery__11  amac          t0 GECERLI  tur=1 test F1=0.02 | 32 dk
+  [134/231] susp_local_system_owner_account_discovery__11  amac          t1 gecersiz tur=1 test F1=- | 32 dk
+  [135/231] susp_local_system_owner_account_discovery__11  amac          t2 gecersiz tur=1 test F1=- | 34 dk
+  [136/231] susp_local_system_owner_account_discovery__11  geri_bildirim t0 gecersiz tur=1 test F1=- | 35 dk
+  [137/231] susp_local_system_owner_account_discovery__11  geri_bildirim t1 gecersiz tur=1 test F1=- | 36 dk
+  [138/231] susp_local_system_owner_account_discovery__11  geri_bildirim t2 GECERLI  tur=3 test F1=0.0 | 38 dk
+  [139/231] susp_local_system_owner_account_discovery__12  amac          t0 gecersiz tur=1 test F1=- | 39 dk
+  [140/231] susp_local_system_owner_account_discovery__12  amac          t1 GECERLI  tur=1 test F1=0.5 | 40 dk
+  [141/231] susp_local_system_owner_account_discovery__12  amac          t2 GECERLI  tur=1 test F1=0.36 | 41 dk
+  [142/231] susp_local_system_owner_account_discovery__12  geri_bildirim t0 gecersiz tur=1 test F1=- | 42 dk
+  [143/231] susp_local_system_owner_account_discovery__12  geri_bildirim t1 gecersiz tur=1 test F1=- | 44 dk
+  [144/231] susp_local_system_owner_account_discovery__12  geri_bildirim t2 gecersiz tur=1 test F1=- | 45 dk
+  [145/231] susp_local_system_owner_account_discovery__13  amac          t0 GECERLI  tur=1 test F1=0.43 | 46 dk
+  [146/231] susp_local_system_owner_account_discovery__13  amac          t1 GECERLI  tur=1 test F1=0.43 | 47 dk
+  [147/231] susp_local_system_owner_account_discovery__13  amac          t2 GECERLI  tur=1 test F1=0.43 | 47 dk
+  [148/231] susp_local_system_owner_account_discovery__13  geri_bildirim t0 GECERLI  tur=2 test F1=0.44 | 49 dk
+  [149/231] susp_local_system_owner_account_discovery__13  geri_bildirim t1 GECERLI  tur=1 test F1=0.5 | 50 dk
+  [150/231] susp_local_system_owner_account_discovery__13  geri_bildirim t2 GECERLI  tur=1 test F1=0.5 | 52 dk
+  [151/231] uretim__susp_local_system_owner_account_discov aciklama      t0 GECERLI  tur=1 test F1=0.0 | 52 dk
+  [152/231] uretim__susp_local_system_owner_account_discov aciklama      t1 GECERLI  tur=1 test F1=0.01 | 52 dk
+  [153/231] uretim__susp_local_system_owner_account_discov aciklama      t2 GECERLI  tur=1 test F1=0.02 | 52 dk
+  [154/231] uretim__susp_local_system_owner_account_discov ornekli       t0 GECERLI  tur=1 test F1=0.29 | 53 dk
+  [155/231] uretim__susp_local_system_owner_account_discov ornekli       t1 GECERLI  tur=1 test F1=0.22 | 54 dk
+  [156/231] uretim__susp_local_system_owner_account_discov ornekli       t2 gecersiz tur=1 test F1=- | 55 dk
+  [157/231] uretim__susp_local_system_owner_account_discov dongu         t0 GECERLI  tur=3 test F1=0.22 | 57 dk
+  [158/231] uretim__susp_local_system_owner_account_discov dongu         t1 GECERLI  tur=3 test F1=0.22 | 59 dk
+  [159/231] uretim__susp_local_system_owner_account_discov dongu         t2 GECERLI  tur=3 test F1=0.29 | 61 dk
+  [160/231] uretim__powershell_download_iex                aciklama      t0 gecersiz tur=1 test F1=- | 62 dk
+  [161/231] uretim__powershell_download_iex                aciklama      t1 GECERLI  tur=1 test F1=0.1 | 63 dk
+  [162/231] uretim__powershell_download_iex                aciklama      t2 GECERLI  tur=1 test F1=0.0 | 63 dk
+  [163/231] uretim__powershell_download_iex                ornekli       t0 gecersiz tur=1 test F1=- | 66 dk
+  [164/231] uretim__powershell_download_iex                ornekli       t1 gecersiz tur=1 test F1=- | 67 dk
+  [165/231] uretim__powershell_download_iex                ornekli       t2 gecersiz tur=1 test F1=- | 68 dk
+  [166/231] uretim__powershell_download_iex                dongu         t0 gecersiz tur=3 test F1=- | 74 dk
+  [167/231] uretim__powershell_download_iex                dongu         t1 gecersiz tur=3 test F1=- | 77 dk
+  [168/231] uretim__powershell_download_iex                dongu         t2 GECERLI  tur=3 test F1=0.86 | 84 dk
+  [169/231] uretim__cmd_del_execution                      aciklama      t0 GECERLI  tur=1 test F1=0.0 | 84 dk
+  [170/231] uretim__cmd_del_execution                      aciklama      t1 GECERLI  tur=1 test F1=0.0 | 85 dk
+  [171/231] uretim__cmd_del_execution                      aciklama      t2 GECERLI  tur=1 test F1=0.32 | 85 dk
+  [172/231] uretim__cmd_del_execution                      ornekli       t0 GECERLI  tur=1 test F1=0.0 | 86 dk
+  [173/231] uretim__cmd_del_execution                      ornekli       t1 gecersiz tur=1 test F1=- | 86 dk
+  [174/231] uretim__cmd_del_execution                      ornekli       t2 gecersiz tur=1 test F1=- | 87 dk
+  [175/231] uretim__cmd_del_execution                      dongu         t0 GECERLI  tur=3 test F1=0.0 | 88 dk
+  [176/231] uretim__cmd_del_execution                      dongu         t1 GECERLI  tur=3 test F1=0.02 | 90 dk
+  [177/231] uretim__cmd_del_execution                      dongu         t2 GECERLI  tur=3 test F1=0.1 | 92 dk
+  [178/231] uretim__sc_create_service                      aciklama      t0 GECERLI  tur=1 test F1=0.01 | 92 dk
+  [179/231] uretim__sc_create_service                      aciklama      t1 GECERLI  tur=1 test F1=0.01 | 92 dk
+  [180/231] uretim__sc_create_service                      aciklama      t2 GECERLI  tur=1 test F1=1.0 | 92 dk
+  [181/231] uretim__sc_create_service                      ornekli       t0 gecersiz tur=1 test F1=- | 93 dk
+  [182/231] uretim__sc_create_service                      ornekli       t1 gecersiz tur=1 test F1=- | 94 dk
+  [183/231] uretim__sc_create_service                      ornekli       t2 GECERLI  tur=1 test F1=1.0 | 94 dk
+  [184/231] uretim__sc_create_service                      dongu         t0 GECERLI  tur=1 test F1=1.0 | 95 dk
+  [185/231] uretim__sc_create_service                      dongu         t1 gecersiz tur=3 test F1=- | 97 dk
+  [186/231] uretim__sc_create_service                      dongu         t2 GECERLI  tur=1 test F1=1.0 | 97 dk
+  [187/231] uretim__certutil_download                      aciklama      t0 GECERLI  tur=1 test F1=0.0 | 97 dk
+  [188/231] uretim__certutil_download                      aciklama      t1 GECERLI  tur=1 test F1=1.0 | 97 dk
+  [189/231] uretim__certutil_download                      aciklama      t2 GECERLI  tur=1 test F1=0.45 | 98 dk
+  [190/231] uretim__certutil_download                      ornekli       t0 gecersiz tur=1 test F1=- | 98 dk
+  [191/231] uretim__certutil_download                      ornekli       t1 gecersiz tur=1 test F1=- | 99 dk
+  [192/231] uretim__certutil_download                      ornekli       t2 gecersiz tur=1 test F1=- | 99 dk
+  [193/231] uretim__certutil_download                      dongu         t0 GECERLI  tur=2 test F1=0.62 | 100 dk
+  [194/231] uretim__certutil_download                      dongu         t1 GECERLI  tur=2 test F1=0.17 | 101 dk
+  [195/231] uretim__certutil_download                      dongu         t2 GECERLI  tur=3 test F1=0.17 | 103 dk
+  [196/231] uretim__bitsadmin_download                     aciklama      t0 GECERLI  tur=1 test F1=0.1 | 103 dk
+  [197/231] uretim__bitsadmin_download                     aciklama      t1 GECERLI  tur=1 test F1=1.0 | 103 dk
+  [198/231] uretim__bitsadmin_download                     aciklama      t2 GECERLI  tur=1 test F1=0.0 | 104 dk
+  [199/231] uretim__bitsadmin_download                     ornekli       t0 gecersiz tur=1 test F1=- | 104 dk
+  [200/231] uretim__bitsadmin_download                     ornekli       t1 gecersiz tur=1 test F1=- | 105 dk
+  [201/231] uretim__bitsadmin_download                     ornekli       t2 GECERLI  tur=1 test F1=1.0 | 106 dk
+  [202/231] uretim__bitsadmin_download                     dongu         t0 gecersiz tur=3 test F1=- | 107 dk
+  [203/231] uretim__bitsadmin_download                     dongu         t1 GECERLI  tur=2 test F1=0.8 | 109 dk
+  [204/231] uretim__bitsadmin_download                     dongu         t2 GECERLI  tur=1 test F1=1.0 | 109 dk
+  [205/231] uretim__csc_susp_dynamic_compilation           aciklama      t0 GECERLI  tur=1 test F1=1.0 | 109 dk
+  [206/231] uretim__csc_susp_dynamic_compilation           aciklama      t1 gecersiz tur=1 test F1=- | 110 dk
+  [207/231] uretim__csc_susp_dynamic_compilation           aciklama      t2 gecersiz tur=1 test F1=- | 111 dk
+  [208/231] uretim__csc_susp_dynamic_compilation           ornekli       t0 gecersiz tur=1 test F1=- | 111 dk
+  [209/231] uretim__csc_susp_dynamic_compilation           ornekli       t1 gecersiz tur=1 test F1=- | 113 dk
+  [210/231] uretim__csc_susp_dynamic_compilation           ornekli       t2 gecersiz tur=1 test F1=- | 114 dk
+  [211/231] uretim__csc_susp_dynamic_compilation           dongu         t0 GECERLI  tur=3 test F1=0.62 | 115 dk
+  [212/231] uretim__csc_susp_dynamic_compilation           dongu         t1 gecersiz tur=3 test F1=- | 118 dk
+  [213/231] uretim__csc_susp_dynamic_compilation           dongu         t2 gecersiz tur=3 test F1=- | 121 dk
+  [214/231] uretim__hostname_execution                     aciklama      t0 GECERLI  tur=1 test F1=1.0 | 121 dk
+  [215/231] uretim__hostname_execution                     aciklama      t1 GECERLI  tur=1 test F1=0.0 | 121 dk
+  [216/231] uretim__hostname_execution                     aciklama      t2 GECERLI  tur=1 test F1=1.0 | 121 dk
+  [217/231] uretim__hostname_execution                     ornekli       t0 GECERLI  tur=1 test F1=1.0 | 122 dk
+  [218/231] uretim__hostname_execution                     ornekli       t1 GECERLI  tur=1 test F1=0.67 | 122 dk
+  [219/231] uretim__hostname_execution                     ornekli       t2 GECERLI  tur=1 test F1=0.0 | 123 dk
+  [220/231] uretim__hostname_execution                     dongu         t0 GECERLI  tur=3 test F1=0.67 | 124 dk
+  [221/231] uretim__hostname_execution                     dongu         t1 GECERLI  tur=1 test F1=1.0 | 124 dk
+  [222/231] uretim__hostname_execution                     dongu         t2 GECERLI  tur=3 test F1=1.0 | 125 dk
+  [223/231] uretim__reg_dumping_sensitive_hives            aciklama      t0 gecersiz tur=1 test F1=- | 126 dk
+  [224/231] uretim__reg_dumping_sensitive_hives            aciklama      t1 GECERLI  tur=1 test F1=0.17 | 126 dk
+  [225/231] uretim__reg_dumping_sensitive_hives            aciklama      t2 gecersiz tur=1 test F1=- | 127 dk
+  [226/231] uretim__reg_dumping_sensitive_hives            ornekli       t0 gecersiz tur=1 test F1=- | 128 dk
+  [227/231] uretim__reg_dumping_sensitive_hives            ornekli       t1 gecersiz tur=1 test F1=- | 128 dk
+  [228/231] uretim__reg_dumping_sensitive_hives            ornekli       t2 GECERLI  tur=1 test F1=0.0 | 129 dk
+  [229/231] uretim__reg_dumping_sensitive_hives            dongu         t0 GECERLI  tur=3 test F1=0.0 | 131 dk
+  [230/231] uretim__reg_dumping_sensitive_hives            dongu         t1 gecersiz tur=3 test F1=- | 133 dk
+  [231/231] uretim__reg_dumping_sensitive_hives            dongu         t2 GECERLI  tur=3 test F1=0.0 | 134 dk
+
+Hazir SigmaHQ kurallari (test bolumu):
+  susp_local_system_owner_account_discovery    P=0.60 R=1.00 F1=0.75 (FP=2 FN=0)
+  powershell_download_iex                      P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  cmd_del_execution                            P=1.00 R=0.75 F1=0.86 (FP=0 FN=1)
+  sc_create_service                            P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  certutil_download                            P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  bitsadmin_download                           P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  csc_susp_dynamic_compilation                 P=1.00 R=0.71 F1=0.83 (FP=0 FN=26)
+  hostname_execution                           P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  reg_dumping_sensitive_hives                  P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+
+KURAL DUZELTME (test bolumu; P/R/F1/kazanc gecerli ciktilar uzerinden)
+  gercek_hata/amac                   gecerli=  4/12  P=1.00 R=0.68 F1=0.71 baslangic_F1=0.86 kazanc=-0.18 is=4 kopya=0 tur=1.00
+  gercek_hata/geri_bildirim          gecerli=  7/12  P=0.75 R=0.55 F1=0.50 baslangic_F1=0.86 kazanc=-0.33 is=4 kopya=0 tur=1.92
+  kontrollu_bozma/amac               gecerli= 35/63  P=0.45 R=0.66 F1=0.38 baslangic_F1=0.36 kazanc=-0.00 is=21 kopya=0 tur=1.00
+  kontrollu_bozma/geri_bildirim      gecerli= 28/63  P=0.50 R=0.55 F1=0.31 baslangic_F1=0.36 kazanc=-0.00 is=21 kopya=2 tur=1.52
+
+SIFIRDAN KURAL URETME (test bolumu; P/R/F1/kazanc gecerli ciktilar uzerinden)
+  uretim/aciklama                    gecerli= 22/27  P=0.42 R=0.64 F1=0.33 kopya=0 tur=1.00
+  uretim/dongu                       gecerli= 20/27  P=0.67 R=0.61 F1=0.49 kopya=3 tur=2.59
+  uretim/ornekli                     gecerli=  9/27  P=0.65 R=0.52 F1=0.46 kopya=2 tur=1.00
+
+-> sonuclar_loglar\yeni_deney_20261113_044152\ozet.json

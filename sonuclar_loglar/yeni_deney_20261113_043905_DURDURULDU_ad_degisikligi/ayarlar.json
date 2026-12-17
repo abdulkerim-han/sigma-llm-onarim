@@ -1,0 +1,16 @@
+{
+ "kok": ".",
+ "model": "llama3.1:8b",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "uretim",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "local_accounts_discovery,powershell_download_iex,cmd_del_execution,sc_create_service,certutil_download,bitsadmin_download,csc_dynamic_compilation,hostname_execution,reg_dumping_sensitive_hives",
+ "devam": null,
+ "ozet": null
+}

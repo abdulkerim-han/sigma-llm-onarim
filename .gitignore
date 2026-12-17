@@ -1,0 +1,39 @@
+# Buyuk dosyalar
+*.gguf
+*.zip
+veriler/sigmahq_depo/
+
+# Kisisel, kuruma ait veya telifli belgeler
+*.pdf
+*.docx
+belgeler/makaleler/
+belgeler/Drive_Belgeleri_Inceleme_20261113.md
+kodlar/belge/taslak_docx.py
+
+# Bagimsiz etiketleme bitene kadar: degerlendirici listeleri ve cevap anahtarlari
+veriler/yeniden_olcum/bagimsiz/
+veriler/yeniden_olcum/ikinci_kisi/
+veriler/otrf/bagimsiz/
+veriler/otrf/bagimsiz_anahtar/
+sonuclar_loglar/ikinci_kisi_kontrol*.txt
+*.xlsx
+
+# Eski Colab surumleri ve gecici dosyalar
+colab/onceki_*/
+__pycache__/
+*.pyc
+tmp/
+~$*
+.env
+.claude/settings.local.json
+
+# Ic calisma notlari, danisman yazismasi ve eski rapor taslaklari
+.claude/
+CLAUDE.md
+00_BASLA_BURADAN.md
+belgeler/HOCA_DENETIMI.md
+belgeler/Yol_Haritasi_Degerlendirme_20261206.md
+belgeler/Is_Listesi_Degerlendirme.md
+belgeler/Sonuc_Raporu_20261114.md
+belgeler/arsiv/
+belgeler/arka_plan/

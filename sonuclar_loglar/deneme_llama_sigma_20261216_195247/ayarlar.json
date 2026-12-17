@@ -1,0 +1,17 @@
+{
+ "kok": ".",
+ "model": "llama3.1-sigma",
+ "tekrar": 1,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 5,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "gorevler": "veriler/kahin/gorevler_gorulmeyen.json",
+ "devam": null,
+ "ozet": null
+}

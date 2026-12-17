@@ -1,0 +1,34 @@
+﻿LİTERATÜRDE BULUNAN BENZER VEYA YAKIN KAYNAKLAR
+(Derlenme: 18 Ekim 2026)
+
+1. Sigma-Hunter: A Domain-Specific Language Model for Threat Hunting and Detection Engineering
+   Davaslioglu, Kompella (Nexcepta)
+   https://arxiv.org/html/2610.09007v1
+
+2. Evaluating LLM Generated Detection Rules in Cybersecurity
+   Bertiger ve diğ. (Sublime Security), 2025
+   https://arxiv.org/abs/2509.16749
+
+3. GRIDAI: Generating and Repairing Intrusion Detection Rules via Collaboration among Multiple LLM-based Agents
+   2025
+   https://arxiv.org/abs/2510.13257
+
+4. RulePilot: An LLM-Powered Agent for Security Rule Generation
+   ICSE 2026
+   https://arxiv.org/abs/2511.12224
+
+5. CTI-REALM: Benchmark to Evaluate Agent Performance on Security Detection Rule Generation Capabilities
+   Chakraborty, Ho, Cook, Meléndez (Microsoft), 2026
+   https://arxiv.org/abs/2603.13517
+
+6. Beyond the Syntax: Do Security Experts Trust LLMs for NIDS Rule Engineering?
+   Di Filippo, Palma, Bonomi, Bardhi, Agiollo, Kuipers, 2026
+   https://arxiv.org/abs/2607.05916
+
+7. Structured Feedback Improves Repair in an LLM Agent Loop
+   Ray, Goyal, 2026
+   https://arxiv.org/abs/2607.14167
+
+8. From Texts to Rules: Generating Sigma Rules with Large Language Models from Cyber Threat Reports (SIGMERGE)
+   Cai, Qiu, Li, Cheng, Chen; USENIX Security 2026
+   https://www.usenix.org/conference/usenixsecurity26/presentation/cai

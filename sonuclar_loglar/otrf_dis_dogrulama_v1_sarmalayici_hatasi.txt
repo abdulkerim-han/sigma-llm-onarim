@@ -1,0 +1,140 @@
+2921 olay (1 bos), 957 davranis; 91 davranis gelistirme/dogrulamada gectigi icin cikti, 866 kaldi; 5 tanesi Splunk testinde de var
+Cikan davranislar icinde hedef: {'susp_local_system_owner_account_discovery': 2}
+
+kural                                          hedef sarm. | hazir SigmaHQ: TP FP FN  F1
+net_user_add                                       6     1 | (6, 0, 0)  1.000
+regedit_import_keys                                0     0 | (0, 0, 0)  -
+schtasks_creation                                  3     1 | (3, 0, 0)  1.000
+sc_stop_service                                    2     0 | (2, 0, 0)  1.000
+powershell_encode                                 20     4 | (20, 1, 0)  0.976
+powershell_base64_invoke                           0     0 | (0, 0, 0)  -
+powershell_set_policies_to_unsecure_level          3     0 | (3, 0, 0)  1.000
+sysinternals_sysmon_config_update                  0     0 | (0, 0, 0)  -
+susp_local_system_owner_account_discovery          9     1 | (9, 47, 0)  0.277
+powershell_download_iex                            0     0 | (0, 0, 0)  -
+cmd_del_execution                                  0     0 | (0, 0, 0)  -
+sc_create_service                                  1     0 | (1, 0, 0)  1.000
+certutil_download                                  0     0 | (0, 0, 0)  -
+bitsadmin_download                                 1     0 | (1, 0, 0)  1.000
+csc_susp_dynamic_compilation                      11     0 | (11, 0, 0)  1.000
+hostname_execution                                 0     0 | (0, 0, 0)  -
+reg_dumping_sensitive_hives                        2     0 | (2, 1, 0)  0.800
+Hedefi olan kural: 10 | hazir kurallarin makro F1: 0.905
+
+Hazir kurallarin yanlis alarmlari (ilk 60):
+   powershell_encode  "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -NoP -NonI -W Hidden -c $x=$((gp HKCU:Software\Microsoft\Windows Updat
+   susp_local_system_owner_accoun  "C:\windows\system32\net.exe" use y: https://d.docs.live.net/E260BEAE58AE0245 /user:urukhai2020@outlook.com V@m0s0rc0!2020
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\pgustavo Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\pgustavo W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\pgustavo Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\pgustavo Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\pgustavo P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\lrodriguez Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\lrodriguez W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\lrodriguez Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\lrodriguez Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\lrodriguez P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\mmidge Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\mmidge W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\mmidge Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\mmidge Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\IT001\ADMIN$ /user:shire\mmidge P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\pgustavo Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\pgustavo W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\pgustavo Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\pgustavo Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\pgustavo P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\lrodriguez Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\lrodriguez W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\lrodriguez Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\lrodriguez Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\lrodriguez P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\mmidge Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\mmidge W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\mmidge Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\mmidge Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\ACCT001\ADMIN$ /user:shire\mmidge P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\pgustavo Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\pgustavo W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\pgustavo Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\pgustavo Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\pgustavo P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\lrodriguez Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\lrodriguez W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\lrodriguez Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\lrodriguez Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\lrodriguez P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\mmidge Password123
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\mmidge W1n1!19
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\mmidge Luch0!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\mmidge Hunt1ng!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\ADMIN$ /user:shire\mmidge P3dr0Dulc3!
+   susp_local_system_owner_accoun  "C:\Windows\system32\net.exe" use \\HFDC01\C$ /user:shire\pgustavo W1n1!19
+   reg_dumping_sensitive_hives  "reg" save HKLM\security\policy\secrets C:\Users\wardog\AppData\Local\Temp\secrets
+
+Makro F1, hedefi olan kurallar (10). Splunk sutunu: AYNI kurallarin Splunk test F1 degeri
+model      grup                            kural  bas.OTRF  OTRF A  OTRF B |  bas.Spl Splunk A Splunk B
+Llama      gercek_hata/amac                    3     0.751   0.653   0.122 |    0.860    0.856    0.200
+Llama      gercek_hata/geri_bildirim           3     0.751   0.366   0.304 |    0.860    0.346    0.179
+Llama      kontrollu_bozma/amac                8     0.355   0.257   0.153 |    0.276    0.220    0.124
+Llama      kontrollu_bozma/geri_bildirim       8     0.355   0.307   0.172 |    0.276    0.250    0.125
+Llama      uretim/aciklama                    10       nan   0.185   0.185 |      nan    0.165    0.165
+Llama      uretim/ornekli                     10       nan   0.164   0.164 |      nan    0.259    0.259
+Llama      uretim/dongu                       10       nan   0.240   0.240 |      nan    0.335    0.335
+Phi        gercek_hata/amac                    3     0.751   0.609   0.220 |    0.860    0.684    0.203
+Phi        gercek_hata/geri_bildirim           3     0.751   0.751   0.000 |    0.860    0.860    0.000
+Phi        kontrollu_bozma/amac                8     0.355   0.336   0.062 |    0.276    0.258    0.053
+Phi        kontrollu_bozma/geri_bildirim       8     0.355   0.348   0.105 |    0.276    0.281    0.080
+Phi        uretim/aciklama                    10       nan   0.000   0.000 |      nan    0.000    0.000
+Phi        uretim/ornekli                     10       nan   0.000   0.000 |      nan    0.000    0.000
+Phi        uretim/dongu                       10       nan   0.000   0.000 |      nan    0.000    0.000
+Gemma      gercek_hata/amac                    3     0.751   0.751   0.248 |    0.860    0.860    0.306
+Gemma      gercek_hata/geri_bildirim           3     0.751   0.751   0.000 |    0.860    0.860    0.000
+Gemma      kontrollu_bozma/amac                8     0.355   0.354   0.090 |    0.276    0.276    0.071
+Gemma      kontrollu_bozma/geri_bildirim       8     0.355   0.354   0.003 |    0.276    0.276    0.001
+Gemma      uretim/aciklama                    10       nan   0.000   0.000 |      nan    0.000    0.000
+Gemma      uretim/ornekli                     10       nan   0.000   0.000 |      nan    0.000    0.000
+Gemma      uretim/dongu                       10       nan   0.000   0.000 |      nan    0.000    0.000
+Phi-LoRA   gercek_hata/amac                    3     0.751   0.751   0.751 |    0.860    0.860    0.860
+Phi-LoRA   gercek_hata/geri_bildirim           3     0.751   0.723   0.614 |    0.860    0.778    0.666
+Phi-LoRA   kontrollu_bozma/amac                8     0.355   0.409   0.408 |    0.276    0.343    0.342
+Phi-LoRA   kontrollu_bozma/geri_bildirim       8     0.355   0.428   0.426 |    0.276    0.367    0.364
+Phi-LoRA   uretim/aciklama                    10       nan   0.069   0.069 |      nan    0.017    0.017
+Phi-LoRA   uretim/ornekli                     10       nan   0.495   0.495 |      nan    0.473    0.473
+Phi-LoRA   uretim/dongu                       10       nan   0.595   0.595 |      nan    0.558    0.558
+Llama-LoRA gercek_hata/amac                    3     0.751   0.640   0.640 |    0.860    0.768    0.768
+Llama-LoRA gercek_hata/geri_bildirim           3     0.751   0.799   0.799 |    0.860    0.832    0.832
+Llama-LoRA kontrollu_bozma/amac                8     0.355   0.694   0.694 |    0.276    0.627    0.627
+Llama-LoRA kontrollu_bozma/geri_bildirim       8     0.355   0.622   0.622 |    0.276    0.658    0.658
+Llama-LoRA uretim/aciklama                    10       nan   0.365   0.365 |      nan    0.435    0.435
+Llama-LoRA uretim/ornekli                     10       nan   0.571   0.571 |      nan    0.565    0.565
+Llama-LoRA uretim/dongu                       10       nan   0.552   0.552 |      nan    0.535    0.535
+
+Hedefi olmayan kurallar: gecerli kural basina ortalama yanlis alarm (davranis)
+Llama      gercek_hata/amac                  3 kural  0.00
+Llama      gercek_hata/geri_bildirim         2 kural  216.00
+Llama      kontrollu_bozma/amac              5 kural  14.31
+Llama      kontrollu_bozma/geri_bildirim     5 kural  11.92
+Llama      uretim/aciklama                   6 kural  17.42
+Llama      uretim/ornekli                    5 kural  15.80
+Llama      uretim/dongu                      7 kural  21.24
+Phi        gercek_hata/amac                  1 kural  0.00
+Phi        kontrollu_bozma/amac              4 kural  8.62
+Phi        kontrollu_bozma/geri_bildirim     5 kural  63.60
+Gemma      gercek_hata/amac                  2 kural  0.00
+Gemma      kontrollu_bozma/amac              5 kural  13.49
+Gemma      kontrollu_bozma/geri_bildirim     3 kural  5.00
+Phi-LoRA   gercek_hata/amac                  3 kural  0.00
+Phi-LoRA   gercek_hata/geri_bildirim         3 kural  0.00
+Phi-LoRA   kontrollu_bozma/amac              5 kural  0.11
+Phi-LoRA   kontrollu_bozma/geri_bildirim     5 kural  0.00
+Phi-LoRA   uretim/aciklama                   2 kural  0.00
+Phi-LoRA   uretim/ornekli                    7 kural  7.57
+Phi-LoRA   uretim/dongu                      7 kural  6.19
+Llama-LoRA gercek_hata/amac                  3 kural  0.00
+Llama-LoRA gercek_hata/geri_bildirim         3 kural  0.00
+Llama-LoRA kontrollu_bozma/amac              5 kural  0.22
+Llama-LoRA kontrollu_bozma/geri_bildirim     5 kural  0.36
+Llama-LoRA uretim/aciklama                   7 kural  1.95
+Llama-LoRA uretim/ornekli                    7 kural  7.14
+Llama-LoRA uretim/dongu                      7 kural  2.48

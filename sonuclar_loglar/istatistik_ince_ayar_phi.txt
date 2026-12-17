@@ -1,0 +1,54 @@
+Kayit sayilari: {'Llama': 459, 'Phi': 459, 'Phi-LoRA': 459}
+==================== GECERLILIK ORANI (kural duzeyi; fark = Phi-LoRA - Phi) ====================
+  Gecerlilik kontrollu_bozma/amac                      n=13 (sifir olmayan 13)  ort1=0.223 ort2=0.998  fark=+0.775  %95GA [+0.660; +0.880]  p=0.000
+  Gecerlilik kontrollu_bozma/geri_bildirim             n=13 (sifir olmayan 13)  ort1=0.289 ort2=0.979  fark=+0.689  %95GA [+0.596; +0.787]  p=0.000
+  Gecerlilik gercek_hata/amac                          n= 6 (sifir olmayan  6)  ort1=0.278 ort2=1.000  fark=+0.722  %95GA [+0.556; +0.889]  p=0.031
+  Gecerlilik gercek_hata/geri_bildirim                 n= 6 (sifir olmayan  6)  ort1=0.000 ort2=0.944  fark=+0.944  %95GA [+0.833; +1.000]  p=0.031
+  Gecerlilik uretim/aciklama                           n=17 (sifir olmayan  8)  ort1=0.000 ort2=0.216  fark=+0.216  %95GA [+0.098; +0.333]  p=0.008
+  Gecerlilik uretim/ornekli                            n=17 (sifir olmayan 17)  ort1=0.000 ort2=0.902  fark=+0.902  %95GA [+0.824; +0.961]  p=0.000
+  Gecerlilik uretim/dongu                              n=17 (sifir olmayan 17)  ort1=0.000 ort2=1.000  fark=+1.000  %95GA [+1.000; +1.000]  p=0.000
+
+==================== BIRINCIL F1 (gecersiz: duzeltme=baslangic, uretim=0) ====================
+Ana karsilastirma (fark = Phi-LoRA - Phi):
+  kontrollu_bozma/amac                                 n=13 (sifir olmayan  8)  ort1=0.194 ort2=0.338  fark=+0.144  %95GA [+0.058; +0.241]  p=0.008
+  kontrollu_bozma/geri_bildirim                        n=13 (sifir olmayan  9)  ort1=0.222 ort2=0.382  fark=+0.160  %95GA [+0.053; +0.292]  p=0.012
+  gercek_hata/amac (betimsel, 6 kural)                 n= 6 (sifir olmayan  3)  ort1=0.763 ort2=0.789  fark=+0.026  %95GA [-0.144; +0.180]  p=1.000
+  gercek_hata/geri_bildirim (betimsel, 6 kural)        n= 6 (sifir olmayan  4)  ort1=0.906 ort2=0.644  fark=-0.262  %95GA [-0.441; -0.097]  p=0.125
+  uretim/aciklama                                      n=17 (sifir olmayan  4)  ort1=0.000 ort2=0.030  fark=+0.030  %95GA [+0.000; +0.078]  p=0.125
+  uretim/ornekli                                       n=17 (sifir olmayan 13)  ort1=0.000 ort2=0.376  fark=+0.376  %95GA [+0.253; +0.491]  p=0.000
+  uretim/dongu                                         n=17 (sifir olmayan 15)  ort1=0.000 ort2=0.486  fark=+0.486  %95GA [+0.354; +0.627]  p=0.000
+Betimsel (fark = Phi-LoRA - Llama):
+  kontrollu_bozma/amac                                 n=13 (sifir olmayan 10)  ort1=0.216 ort2=0.338  fark=+0.122  %95GA [+0.056; +0.199]  p=0.006
+  kontrollu_bozma/geri_bildirim                        n=13 (sifir olmayan 10)  ort1=0.234 ort2=0.382  fark=+0.147  %95GA [+0.057; +0.251]  p=0.010
+  gercek_hata/amac                                     n= 6 (sifir olmayan  3)  ort1=0.865 ort2=0.789  fark=-0.076  %95GA [-0.187; +0.004]  p=0.500
+  gercek_hata/geri_bildirim                            n= 6 (sifir olmayan  6)  ort1=0.506 ort2=0.644  fark=+0.138  %95GA [-0.252; +0.572]  p=0.625
+  uretim/aciklama                                      n=17 (sifir olmayan 13)  ort1=0.173 ort2=0.030  fark=-0.143  %95GA [-0.260; -0.029]  p=0.018
+  uretim/ornekli                                       n=17 (sifir olmayan 13)  ort1=0.185 ort2=0.376  fark=+0.191  %95GA [+0.045; +0.335]  p=0.034
+  uretim/dongu                                         n=17 (sifir olmayan 14)  ort1=0.295 ort2=0.486  fark=+0.191  %95GA [+0.056; +0.334]  p=0.020
+Kosul karsilastirmalari Phi-LoRA icinde (fark = ikinci - birinci):
+  kontrollu  geri_bildirim - amac                      n=13 (sifir olmayan  7)  ort1=0.338 ort2=0.382  fark=+0.044  %95GA [-0.010; +0.113]  p=0.297
+  uretim  ornekli - aciklama                           n=17 (sifir olmayan 14)  ort1=0.030 ort2=0.376  fark=+0.346  %95GA [+0.201; +0.479]  p=0.001
+  uretim  dongu - ornekli                              n=17 (sifir olmayan 11)  ort1=0.376 ort2=0.486  fark=+0.110  %95GA [-0.005; +0.229]  p=0.088
+
+==================== IKINCIL F1 (yalniz gecerli ciktilar) ====================
+Ana karsilastirma (fark = Phi-LoRA - Phi):
+  kontrollu_bozma/amac                                 n= 8 (sifir olmayan  7)  ort1=0.183 ort2=0.410  fark=+0.227  %95GA [+0.103; +0.350]  p=0.031
+  kontrollu_bozma/geri_bildirim                        n=10 (sifir olmayan  7)  ort1=0.194 ort2=0.370  fark=+0.176  %95GA [+0.057; +0.310]  p=0.031
+  gercek_hata/amac (betimsel, 6 kural)                 n= 4 (sifir olmayan  3)  ort1=0.354 ort2=0.811  fark=+0.458  %95GA [+0.167; +0.708]  p=0.250
+  gercek_hata/geri_bildirim (betimsel, 6 kural)        ortak kural yok
+  uretim/aciklama                                      ortak kural yok
+  uretim/ornekli                                       ortak kural yok
+  uretim/dongu                                         ortak kural yok
+Betimsel (fark = Phi-LoRA - Llama):
+  kontrollu_bozma/amac                                 n=13 (sifir olmayan 11)  ort1=0.231 ort2=0.338  fark=+0.107  %95GA [+0.040; +0.184]  p=0.007
+  kontrollu_bozma/geri_bildirim                        n=13 (sifir olmayan 10)  ort1=0.201 ort2=0.382  fark=+0.181  %95GA [+0.071; +0.291]  p=0.010
+  gercek_hata/amac                                     n= 5 (sifir olmayan  3)  ort1=0.859 ort2=0.796  fark=-0.063  %95GA [-0.200; +0.016]  p=0.750
+  gercek_hata/geri_bildirim                            n= 5 (sifir olmayan  5)  ort1=0.330 ort2=0.640  fark=+0.310  %95GA [-0.179; +0.762]  p=0.312
+  uretim/aciklama                                      n= 7 (sifir olmayan  7)  ort1=0.221 ort2=0.110  fark=-0.111  %95GA [-0.367; +0.168]  p=0.578
+  uretim/ornekli                                       n=13 (sifir olmayan 10)  ort1=0.380 ort2=0.424  fark=+0.044  %95GA [-0.200; +0.300]  p=0.770
+  uretim/dongu                                         n=16 (sifir olmayan 13)  ort1=0.414 ort2=0.496  fark=+0.081  %95GA [-0.075; +0.242]  p=0.331
+Kosul karsilastirmalari Phi-LoRA icinde (fark = ikinci - birinci):
+  kontrollu  geri_bildirim - amac                      n=13 (sifir olmayan  7)  ort1=0.338 ort2=0.382  fark=+0.044  %95GA [-0.010; +0.113]  p=0.297
+  uretim  ornekli - aciklama                           n= 8 (sifir olmayan  8)  ort1=0.097 ort2=0.463  fark=+0.367  %95GA [+0.058; +0.643]  p=0.078
+  uretim  dongu - ornekli                              n=17 (sifir olmayan 10)  ort1=0.433 ort2=0.486  fark=+0.053  %95GA [-0.077; +0.177]  p=0.322
+

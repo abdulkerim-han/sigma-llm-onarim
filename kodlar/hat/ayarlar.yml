@@ -1,0 +1,30 @@
+# BENIOKU: Prototip deneyinin ayarlari (dosya yollari, model, sicaklik, tekrar sayisi, motor).
+# Prototip (dikey dilim) ayarlari. Yollar CALISMAMIZ/ klasorune gore.
+etiket_dosyasi: veriler/etiketleme/etiketler_v1.json
+hedef_tanimlari: kodlar/etiketleme/hedef_davranislar.yml
+kurallar:
+  R3_certutil_download: ../_DIGER/02_Gercek_Veriler_ve_Gercek_Kurallar/03_Senaryo_Certutil_Dosya_Indirme_T1105/01_KURAL_Orijinal_SigmaHQ_proc_creation_win_certutil_download.yml
+  R4_shadow_deletion: ../_DIGER/02_Gercek_Veriler_ve_Gercek_Kurallar/SigmaHQ_Orijinal_Kurallari/proc_creation_win_susp_shadow_copies_deletion.yml
+
+# Degerlendirme motoru: "zircolite" (Windows'ta resmi) veya "yedek" (python, hizli, sinirli)
+motor: zircolite
+zircolite_exe: ../_DIGER/04_Araclar_ve_Motorlar/zircolite/Zircolite.exe
+sigma_exe: C:\Users\kerim\AppData\Local\Programs\Python\Python313\Scripts\sigma.exe   # v0'daki yol; yoksa 'sigma'
+
+# Model(ler). saglayici: ollama | sahte_kimlik (kurali degistirmeden dondurur) | sahte_kahin (orijinali dondurur)
+# Hoca talimati: Llama, Phi, Gemma. Ilk model Phi; digerleri prototip calisinca eklenecek (yorumu kaldir).
+# Etiketleri cekmeden once 'ollama list' / ollama.com/library ile dogrula.
+modeller:
+  - {ad: "phi4-mini", saglayici: ollama}
+  # - {ad: "gemma4:e2b-it-qat", saglayici: ollama}
+  # - {ad: "llama3.2:3b", saglayici: ollama}
+ollama_url: http://localhost:11434
+sicaklik: 0.7         # tekrarlar arasi degiskenligi olcmek icin 0 degil
+num_ctx: 8192        # gemma4:e2b icin 6 GB VRAM'de 4096'ya dusurmek gerekebilir
+en_fazla_token: 1500  # yanit uzunlugu siniri; kural + aciklama icin fazlasiyla yeter (K-13)
+tekrar: 3             # her (gorev, kosul, model) icin
+sozdizimi_deneme: 2   # gecersiz cikti olursa hata mesajiyla en fazla bu kadar yeniden deneme
+geri_bildirim_ust_sinir: 5   # prompt'a konan en fazla FP ve FN ornegi (her biri)
+
+kosullar: [amac, geri_bildirim]   # 'baslangic' modelsiz olarak her zaman hesaplanir
+cikti_klasoru: sonuclar_loglar

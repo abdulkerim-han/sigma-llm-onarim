@@ -1,0 +1,85 @@
+Test kurali: 17 / 17 depoda | egitim+dogrulama kurali: 793 | akraba diye cikarilan: 245
+Depoda bulunmayan test kurallari: []
+
+[tespit] en yakin komsu kosinusu, ortanca (en buyuk): test->egitim 0.28 (0.85) | test->cikarilan akraba 0.47 (0.99) | egitim->egitim 0.42
+
+[metin] en yakin komsu kosinusu, ortanca (en buyuk): test->egitim 0.28 (0.48) | test->cikarilan akraba 0.50 (0.92) | egitim->egitim 0.32
+
+Test kurali -> egitimdeki en benzer kural (tespit degerleri) | ayni ATT&CK teknigini tasiyan egitim kurali sayisi
+  net_user_add                                 0.85 net_use_mount_internet_share                         | metin 0.19 net_use_password_plaintext                       | 2
+  regedit_import_keys                          0.38 regedit_export_critical_keys                         | metin 0.41 regedit_export_keys                              | 14
+  schtasks_creation                            0.40 appvlp_uncommon_child_process                        | metin 0.28 schtasks_disable                                 | 1
+  sc_stop_service                              0.38 sc_sdset_modification                                | metin 0.29 sc_sdset_hide_sevices                            | 1
+  powershell_encode                            0.16 certutil_encode                                      | metin 0.34 powershell_base64_encoded_cmd                    | 43
+  powershell_base64_invoke                     0.28 powershell_base64_encoded_obfusc                     | metin 0.48 powershell_base64_iex                            | 48
+  powershell_set_policies_to_unsecure_level    0.38 tapinstall_execution                                 | metin 0.22 powershell_applocker_policy_discovery_via_get_applockerpolicy | 43
+  sysinternals_sysmon_config_update            0.18 pktmon_execution                                     | metin 0.15 bcdedit_boot_conf_tamper                         | 40
+  susp_local_system_owner_account_discovery    0.24 whoami_all_execution                                 | metin 0.20 net_groups_and_accounts_recon                    | 11
+  powershell_download_iex                      0.15 powershell_remotefxvgpudisablement_abuse             | metin 0.35 ieexec_download                                  | 33
+  cmd_del_execution                            0.31 cmd_ping_del_combined_execution                      | metin 0.13 rar_compress_data                                | 2
+  sc_create_service                            0.47 netsh_fw_add_rule                                    | metin 0.38 sc_sdset_hide_sevices                            | 7
+  certutil_download                            0.44 certutil_encode                                      | metin 0.42 certutil_export_pfx                              | 47
+  bitsadmin_download                           0.20 baaupdate_susp_child_process                         | metin 0.26 msohtmed_download                                | 32
+  csc_susp_dynamic_compilation                 0.27 powershell_base64_wmi_classes                        | metin 0.31 jsc_execution                                    | 2
+  hostname_execution                           0.15 webshell_susp_process_spawned_from_webserver         | metin 0.20 susp_network_scan_loop                           | 10
+  reg_dumping_sensitive_hives                  0.20 regedit_export_critical_keys                         | metin 0.27 wbadmin_dump_sensitive_files                     | 7
+
+Davranis: gelistirme 2432, test 632
+  tum test davranislari              n=632: normallestirilince ayni 150; Jaccard>=0.95: 170 (%27); Jaccard>=0.8: 270 (%43); Jaccard>=0.6: 341 (%54)
+  test hedefleri (en az bir kural)   n=149: normallestirilince ayni 53; Jaccard>=0.95: 68 (%46); Jaccard>=0.8: 108 (%72); Jaccard>=0.6: 126 (%85)
+  Test hedefleri, kural bazinda (n | normal ayni | J>=.8 | en buyuk J ortancasi):
+    net_user_add                                   2 |   0 |   0 | 0.39
+    regedit_import_keys                            1 |   0 |   0 | 0.53
+    schtasks_creation                              5 |   0 |   0 | 0.30
+    sc_stop_service                                1 |   0 |   0 | 0.51
+    powershell_encode                             16 |   0 |  15 | 0.98
+    powershell_base64_invoke                      13 |   0 |  13 | 0.99
+    powershell_set_policies_to_unsecure_level     10 |   0 |   0 | 0.60
+    sysinternals_sysmon_config_update              0 |   0 |   0 | -
+    susp_local_system_owner_account_discovery      3 |   0 |   2 | 0.86
+    powershell_download_iex                        3 |   0 |   0 | 0.37
+    cmd_del_execution                              4 |   0 |   0 | 0.36
+    sc_create_service                              1 |   0 |   0 | 0.60
+    certutil_download                             11 |   0 |   1 | 0.65
+    bitsadmin_download                             3 |   0 |   0 | 0.48
+    csc_susp_dynamic_compilation                  89 |  52 |  89 | 1.00
+    hostname_execution                             1 |   1 |   1 | 1.00
+    reg_dumping_sensitive_hives                    1 |   0 |   0 | 0.46
+
+Kaynak dosya sayisi: {'duzeltme': 141, 'dogrulama': 47, 'test': 52, None: 65} | birden cok bolumde gecen: 60 | adlandirilmis bolumler arasinda: 0
+
+Kayitla uyusmayan yeniden olcum: 0
+Makro-F1; duzeltmede yalniz gecerli ciktilar, uretimde gecersiz = 0. Parantez: hedefi kalan kural sayisi
+  Llama/gercek_hata/amac                       tam: 0.859 (5) | J>=.95 haric: 0.854 (5) | J>=.8 haric: 0.625 (4) | ayni kurallarda tam: 0.867
+  Llama/gercek_hata/geri_bildirim              tam: 0.330 (5) | J>=.95 haric: 0.331 (5) | J>=.8 haric: 0.417 (4) | ayni kurallarda tam: 0.343
+  Llama/kontrollu_bozma/amac                   tam: 0.252 (12) | J>=.95 haric: 0.238 (11) | J>=.8 haric: 0.207 (10) | ayni kurallarda tam: 0.211
+  Llama/kontrollu_bozma/geri_bildirim          tam: 0.239 (12) | J>=.95 haric: 0.241 (11) | J>=.8 haric: 0.201 (10) | ayni kurallarda tam: 0.208
+  Llama/uretim/aciklama                        tam: 0.184 (16) | J>=.95 haric: 0.163 (14) | J>=.8 haric: 0.152 (13) | ayni kurallarda tam: 0.149
+  Llama/uretim/ornekli                         tam: 0.196 (16) | J>=.95 haric: 0.180 (14) | J>=.8 haric: 0.157 (13) | ayni kurallarda tam: 0.199
+  Llama/uretim/dongu                           tam: 0.313 (16) | J>=.95 haric: 0.257 (14) | J>=.8 haric: 0.224 (13) | ayni kurallarda tam: 0.291
+  Phi/gercek_hata/amac                         tam: 0.354 (4) | J>=.95 haric: 0.372 (4) | J>=.8 haric: 0.333 (3) | ayni kurallarda tam: 0.333
+  Phi/kontrollu_bozma/amac                     tam: 0.187 (8) | J>=.95 haric: 0.187 (7) | J>=.8 haric: 0.172 (7) | ayni kurallarda tam: 0.191
+  Phi/kontrollu_bozma/geri_bildirim            tam: 0.228 (9) | J>=.95 haric: 0.255 (8) | J>=.8 haric: 0.190 (7) | ayni kurallarda tam: 0.198
+  Phi/uretim/aciklama                          tam: 0.000 (16) | J>=.95 haric: 0.000 (14) | J>=.8 haric: 0.000 (13) | ayni kurallarda tam: 0.000
+  Phi/uretim/ornekli                           tam: 0.000 (16) | J>=.95 haric: 0.000 (14) | J>=.8 haric: 0.000 (13) | ayni kurallarda tam: 0.000
+  Phi/uretim/dongu                             tam: 0.000 (16) | J>=.95 haric: 0.000 (14) | J>=.8 haric: 0.000 (13) | ayni kurallarda tam: 0.000
+  Gemma/gercek_hata/amac                       tam: 0.938 (4) | J>=.95 haric: 0.917 (4) | J>=.8 haric: 0.875 (4) | ayni kurallarda tam: 0.938
+  Gemma/kontrollu_bozma/amac                   tam: 0.240 (11) | J>=.95 haric: 0.249 (10) | J>=.8 haric: 0.240 (10) | ayni kurallarda tam: 0.251
+  Gemma/kontrollu_bozma/geri_bildirim          tam: 0.074 (3) | J>=.95 haric: 0.015 (2) | J>=.8 haric: 0.015 (2) | ayni kurallarda tam: 0.013
+  Gemma/uretim/aciklama                        tam: 0.000 (16) | J>=.95 haric: 0.000 (14) | J>=.8 haric: 0.000 (13) | ayni kurallarda tam: 0.000
+  Gemma/uretim/ornekli                         tam: 0.000 (16) | J>=.95 haric: 0.000 (14) | J>=.8 haric: 0.000 (13) | ayni kurallarda tam: 0.000
+  Gemma/uretim/dongu                           tam: 0.000 (16) | J>=.95 haric: 0.000 (14) | J>=.8 haric: 0.000 (13) | ayni kurallarda tam: 0.000
+  Phi-LoRA/gercek_hata/amac                    tam: 0.789 (6) | J>=.95 haric: 0.799 (6) | J>=.8 haric: 0.730 (5) | ayni kurallarda tam: 0.780
+  Phi-LoRA/gercek_hata/geri_bildirim           tam: 0.644 (6) | J>=.95 haric: 0.659 (6) | J>=.8 haric: 0.574 (5) | ayni kurallarda tam: 0.607
+  Phi-LoRA/kontrollu_bozma/amac                tam: 0.366 (12) | J>=.95 haric: 0.335 (11) | J>=.8 haric: 0.304 (10) | ayni kurallarda tam: 0.324
+  Phi-LoRA/kontrollu_bozma/geri_bildirim       tam: 0.419 (12) | J>=.95 haric: 0.400 (11) | J>=.8 haric: 0.378 (10) | ayni kurallarda tam: 0.398
+  Phi-LoRA/uretim/aciklama                     tam: 0.031 (16) | J>=.95 haric: 0.036 (14) | J>=.8 haric: 0.039 (13) | ayni kurallarda tam: 0.039
+  Phi-LoRA/uretim/ornekli                      tam: 0.399 (16) | J>=.95 haric: 0.401 (14) | J>=.8 haric: 0.369 (13) | ayni kurallarda tam: 0.389
+  Phi-LoRA/uretim/dongu                        tam: 0.516 (16) | J>=.95 haric: 0.493 (14) | J>=.8 haric: 0.468 (13) | ayni kurallarda tam: 0.484
+  Llama-LoRA/gercek_hata/amac                  tam: 0.779 (6) | J>=.95 haric: 0.781 (6) | J>=.8 haric: 0.774 (5) | ayni kurallarda tam: 0.824
+  Llama-LoRA/gercek_hata/geri_bildirim         tam: 0.781 (6) | J>=.95 haric: 0.805 (6) | J>=.8 haric: 0.771 (5) | ayni kurallarda tam: 0.771
+  Llama-LoRA/kontrollu_bozma/amac              tam: 0.670 (12) | J>=.95 haric: 0.638 (11) | J>=.8 haric: 0.650 (10) | ayni kurallarda tam: 0.656
+  Llama-LoRA/kontrollu_bozma/geri_bildirim     tam: 0.708 (12) | J>=.95 haric: 0.678 (11) | J>=.8 haric: 0.680 (10) | ayni kurallarda tam: 0.703
+  Llama-LoRA/uretim/aciklama                   tam: 0.340 (16) | J>=.95 haric: 0.334 (14) | J>=.8 haric: 0.370 (13) | ayni kurallarda tam: 0.360
+  Llama-LoRA/uretim/ornekli                    tam: 0.528 (16) | J>=.95 haric: 0.498 (14) | J>=.8 haric: 0.487 (13) | ayni kurallarda tam: 0.503
+  Llama-LoRA/uretim/dongu                      tam: 0.470 (16) | J>=.95 haric: 0.455 (14) | J>=.8 haric: 0.464 (13) | ayni kurallarda tam: 0.480

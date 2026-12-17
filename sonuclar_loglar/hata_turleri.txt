@@ -1,0 +1,9 @@
+﻿== Llama
+  duzeltme (model cagrisi=970): detection/condition eksik 281 (%29), duzenleme listesi: olmayan secim/alan 243 (%25), gecerli 218 (%22), JSON/duzenleme bicimi 216 (%22), diger 12 (%1)
+  uretim (model cagrisi=568): detection/condition eksik 185 (%33), yinelenen anahtar 143 (%25), gecerli 120 (%21), YAML sozdizimi 113 (%20), pySigma/donusturme 6 (%1), diger 1 (%0)
+== Phi
+  duzeltme (model cagrisi=939): JSON/duzenleme bicimi 433 (%46), duzenleme listesi: olmayan secim/alan 237 (%25), detection/condition eksik 188 (%20), gecerli 77 (%8), diger 4 (%0)
+  uretim (model cagrisi=765): YAML sozdizimi 616 (%81), detection/condition eksik 146 (%19), yinelenen anahtar 2 (%0), diger 1 (%0)
+== Gemma
+  duzeltme (model cagrisi=869): duzenleme listesi: olmayan secim/alan 533 (%61), JSON/duzenleme bicimi 238 (%27), gecerli 63 (%7), detection/condition eksik 31 (%4), diger 4 (%0)
+  uretim (model cagrisi=765): detection/condition eksik 445 (%58), YAML sozdizimi 249 (%33), yinelenen anahtar 71 (%9)

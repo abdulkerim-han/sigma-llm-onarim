@@ -1,0 +1,379 @@
+{
+ "hazir_kurallar_test": {
+  "susp_local_system_owner_account_discovery": {
+   "TP": 3,
+   "FP": 2,
+   "FN": 0,
+   "precision": 0.6,
+   "recall": 1.0,
+   "F1": 0.75
+  },
+  "powershell_download_iex": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "cmd_del_execution": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.75,
+   "F1": 0.8571428571428571
+  },
+  "sc_create_service": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "certutil_download": {
+   "TP": 11,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "bitsadmin_download": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "csc_susp_dynamic_compilation": {
+   "TP": 63,
+   "FP": 0,
+   "FN": 26,
+   "precision": 1.0,
+   "recall": 0.7078651685393258,
+   "F1": 0.8289473684210527
+  },
+  "hostname_execution": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "reg_dumping_sensitive_hives": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  }
+ },
+ "gruplar": {
+  "gercek_hata|amac": {
+   "deneme": 12,
+   "gecerli": 4,
+   "precision": 1.0,
+   "recall": 0.677,
+   "F1": 0.707,
+   "kopya": 0,
+   "ortalama_tur": 1,
+   "baslangic_F1": 0.859,
+   "onarim_kazanci": -0.179,
+   "is_sayisi": 4
+  },
+  "gercek_hata|geri_bildirim": {
+   "deneme": 12,
+   "gecerli": 7,
+   "precision": 0.749,
+   "recall": 0.554,
+   "F1": 0.499,
+   "kopya": 0,
+   "ortalama_tur": 1.917,
+   "baslangic_F1": 0.859,
+   "onarim_kazanci": -0.331,
+   "is_sayisi": 4
+  },
+  "kontrollu_bozma|amac": {
+   "deneme": 63,
+   "gecerli": 35,
+   "precision": 0.453,
+   "recall": 0.657,
+   "F1": 0.383,
+   "kopya": 0,
+   "ortalama_tur": 1,
+   "baslangic_F1": 0.363,
+   "onarim_kazanci": -0.001,
+   "is_sayisi": 21
+  },
+  "kontrollu_bozma|geri_bildirim": {
+   "deneme": 63,
+   "gecerli": 28,
+   "precision": 0.5,
+   "recall": 0.548,
+   "F1": 0.308,
+   "kopya": 2,
+   "ortalama_tur": 1.524,
+   "baslangic_F1": 0.363,
+   "onarim_kazanci": -0.001,
+   "is_sayisi": 21
+  },
+  "duzeltme_kural_bazinda": {
+   "cmd_del_execution|amac": {
+    "deneme": 9,
+    "gecerli": 4,
+    "F1": 0.5,
+    "kazanc": 0.071
+   },
+   "cmd_del_execution|geri_bildirim": {
+    "deneme": 9,
+    "gecerli": 7,
+    "F1": 0.549,
+    "kazanc": 0.177
+   },
+   "csc_susp_dynamic_compilation|amac": {
+    "deneme": 9,
+    "gecerli": 5,
+    "F1": 0.566,
+    "kazanc": -0.2
+   },
+   "csc_susp_dynamic_compilation|geri_bildirim": {
+    "deneme": 9,
+    "gecerli": 6,
+    "F1": 0.471,
+    "kazanc": -0.276
+   },
+   "powershell_download_iex|amac": {
+    "deneme": 12,
+    "gecerli": 9,
+    "F1": 0.402,
+    "kazanc": 0.157
+   },
+   "powershell_download_iex|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 7,
+    "F1": 0.265,
+    "kazanc": 0.094
+   },
+   "sc_create_service|amac": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.003,
+    "kazanc": -0.028
+   },
+   "sc_create_service|geri_bildirim": {
+    "deneme": 3,
+    "gecerli": 2,
+    "F1": 0.016,
+    "kazanc": -0.016
+   },
+   "susp_local_system_owner_account_discovery|amac": {
+    "deneme": 42,
+    "gecerli": 20,
+    "F1": 0.39,
+    "kazanc": -0.071
+   },
+   "susp_local_system_owner_account_discovery|geri_bildirim": {
+    "deneme": 42,
+    "gecerli": 13,
+    "F1": 0.273,
+    "kazanc": -0.195
+   }
+  },
+  "uretim|aciklama": {
+   "deneme": 27,
+   "gecerli": 22,
+   "precision": 0.419,
+   "recall": 0.636,
+   "F1": 0.327,
+   "kopya": 0,
+   "ortalama_tur": 1
+  },
+  "uretim|dongu": {
+   "deneme": 27,
+   "gecerli": 20,
+   "precision": 0.667,
+   "recall": 0.615,
+   "F1": 0.487,
+   "kopya": 3,
+   "ortalama_tur": 2.593
+  },
+  "uretim|ornekli": {
+   "deneme": 27,
+   "gecerli": 9,
+   "precision": 0.653,
+   "recall": 0.519,
+   "F1": 0.464,
+   "kopya": 2,
+   "ortalama_tur": 1
+  },
+  "uretim_kural_bazinda": {
+   "bitsadmin_download|aciklama": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.367,
+    "kazanc": null
+   },
+   "bitsadmin_download|dongu": {
+    "deneme": 3,
+    "gecerli": 2,
+    "F1": 0.9,
+    "kazanc": null
+   },
+   "bitsadmin_download|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 1.0,
+    "kazanc": null
+   },
+   "certutil_download|aciklama": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.483,
+    "kazanc": null
+   },
+   "certutil_download|dongu": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.319,
+    "kazanc": null
+   },
+   "certutil_download|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "cmd_del_execution|aciklama": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.107,
+    "kazanc": null
+   },
+   "cmd_del_execution|dongu": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.037,
+    "kazanc": null
+   },
+   "cmd_del_execution|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "csc_susp_dynamic_compilation|aciklama": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 1.0,
+    "kazanc": null
+   },
+   "csc_susp_dynamic_compilation|dongu": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.618,
+    "kazanc": null
+   },
+   "csc_susp_dynamic_compilation|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "hostname_execution|aciklama": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.667,
+    "kazanc": null
+   },
+   "hostname_execution|dongu": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.889,
+    "kazanc": null
+   },
+   "hostname_execution|ornekli": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.556,
+    "kazanc": null
+   },
+   "powershell_download_iex|aciklama": {
+    "deneme": 3,
+    "gecerli": 2,
+    "F1": 0.052,
+    "kazanc": null
+   },
+   "powershell_download_iex|dongu": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.857,
+    "kazanc": null
+   },
+   "powershell_download_iex|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "reg_dumping_sensitive_hives|aciklama": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.167,
+    "kazanc": null
+   },
+   "reg_dumping_sensitive_hives|dongu": {
+    "deneme": 3,
+    "gecerli": 2,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "reg_dumping_sensitive_hives|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "sc_create_service|aciklama": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.341,
+    "kazanc": null
+   },
+   "sc_create_service|dongu": {
+    "deneme": 3,
+    "gecerli": 2,
+    "F1": 1.0,
+    "kazanc": null
+   },
+   "sc_create_service|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 1.0,
+    "kazanc": null
+   },
+   "susp_local_system_owner_account_discovery|aciklama": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.011,
+    "kazanc": null
+   },
+   "susp_local_system_owner_account_discovery|dongu": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.243,
+    "kazanc": null
+   },
+   "susp_local_system_owner_account_discovery|ornekli": {
+    "deneme": 3,
+    "gecerli": 2,
+    "F1": 0.254,
+    "kazanc": null
+   }
+  }
+ }
+}

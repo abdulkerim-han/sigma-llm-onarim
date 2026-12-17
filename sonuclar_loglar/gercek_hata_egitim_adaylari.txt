@@ -1,0 +1,5 @@
+haric kural 35 | haric imza: bugunku 735 -> tarihi surumlerle 1308
+cikarilan: {'akraba (zincirin bir halkasi)': 1551, 'test/haric kuralin kendisi': 280, 'izinli olmayan alan': 362, 'yalniz yapi': 88, 'ayni cift (baska dal)': 69} 
+kalan cift 1621 | kural zinciri 564
+calistirma: {'ayni eslesme': 1383, 'gelistirmede farkli eslesme': 94, 'calismayan surum': 144} | farkli eslesen kural 65
+mevcut egitimde de gecen kural zinciri: 266

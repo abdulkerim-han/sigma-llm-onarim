@@ -1,0 +1,9 @@
+# sigma-cli 3.1.0 burada yok: pySigma 2 ile calismasi icin ayrica --no-deps ile kurulur (KURULUM.md).
+pySigma==2.0.1
+pySigma-backend-sqlite==2.1.1
+PyYAML==6.0.3
+numpy==2.5.4
+python-docx==1.2.0
+click==8.5.0
+colorama==0.4.6
+prettytable==3.18.0

@@ -1,0 +1,13 @@
+﻿GRUP | gecerli | P R F1 | bas_F1 kazanc | TP FP FN TN (toplam) || ozet.json
+duzeltme/gercek_hata/amac {'gecerli': '4/12', 'P': 1.0, 'R': 0.677, 'F1': 0.707, 'bas': 0.859, 'kazanc': -0.179} {'TP': 70, 'FP': 0, 'FN': 30, 'TN': 2428} || {'gecerli': 4, 'precision': 1.0, 'recall': 0.677, 'F1': 0.707, 'baslangic_F1': 0.859, 'onarim_kazanci': -0.179}
+duzeltme/gercek_hata/geri_bildirim {'gecerli': '7/12', 'P': 0.749, 'R': 0.554, 'F1': 0.499, 'bas': 0.859, 'kazanc': -0.331} {'TP': 75, 'FP': 37, 'FN': 207, 'TN': 4102} || {'gecerli': 7, 'precision': 0.749, 'recall': 0.554, 'F1': 0.499, 'baslangic_F1': 0.859, 'onarim_kazanci': -0.331}
+duzeltme/kontrollu_bozma/amac {'gecerli': '35/63', 'P': 0.453, 'R': 0.657, 'F1': 0.383, 'bas': 0.363, 'kazanc': -0.001} {'TP': 240, 'FP': 1440, 'FN': 209, 'TN': 20171} || {'gecerli': 35, 'precision': 0.453, 'recall': 0.657, 'F1': 0.383, 'baslangic_F1': 0.363, 'onarim_kazanci': -0.001}
+duzeltme/kontrollu_bozma/geri_bildirim {'gecerli': '28/63', 'P': 0.5, 'R': 0.548, 'F1': 0.308, 'bas': 0.363, 'kazanc': -0.001} {'TP': 220, 'FP': 1147, 'FN': 122, 'TN': 16171} || {'gecerli': 28, 'precision': 0.5, 'recall': 0.548, 'F1': 0.308, 'baslangic_F1': 0.363, 'onarim_kazanci': -0.001}
+uretim/uretim/aciklama {'gecerli': '22/27', 'P': 0.419, 'R': 0.636, 'F1': 0.327, 'bas': None, 'kazanc': None} {'TP': 133, 'FP': 993, 'FN': 32, 'TN': 12721} || {'gecerli': 22, 'precision': 0.419, 'recall': 0.636, 'F1': 0.327, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/dongu {'gecerli': '20/27', 'P': 0.667, 'R': 0.615, 'F1': 0.487, 'bas': None, 'kazanc': None} {'TP': 120, 'FP': 694, 'FN': 39, 'TN': 11764} || {'gecerli': 20, 'precision': 0.667, 'recall': 0.615, 'F1': 0.487, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/ornekli {'gecerli': '9/27', 'P': 0.653, 'R': 0.519, 'F1': 0.464, 'bas': None, 'kazanc': None} {'TP': 8, 'FP': 9, 'FN': 10, 'TN': 5651} || {'gecerli': 9, 'precision': 0.653, 'recall': 0.519, 'F1': 0.464, 'baslangic_F1': None, 'onarim_kazanci': None}
+
+Kayit sayisi: 231 | model cagrisi bitis nedenleri: {'stop': 760, 'length': 1}
+TP/FP/FN uyusmazligi: 0
+Sizinti (istemde dogrulama/test komut satiri): 1
+   ('dogrulama', 'susp_local_system_owner_account_discovery__10', '"C:\\WINDOWS\\system32\\cmd.exe" ') 5

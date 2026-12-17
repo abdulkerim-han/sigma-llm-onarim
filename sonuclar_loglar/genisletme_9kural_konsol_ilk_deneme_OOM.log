@@ -1,0 +1,35 @@
+﻿[i] SigmaHQ metni yok, duzeltme ve hazir kural olcumu atlaniyor: certutil_download, bitsadmin_download, hostname_execution, reg_dumping_sensitive_hives
+[+] 34 is (25 duzeltme, 9 uretim), 231 kosu -> .\sonuclar_loglar\yeni_deney_20261113_044152
+py : Traceback (most recent call last):
+At line:1 char:302
++ ... tch {} } }; py -3 kodlar\yeni_deney\deney.py --kurallar "susp_local_s ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\deney.py", line 439, in <module>
+    r = calis_duzeltme(isi, kosul, t, tohum)
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\deney.py", line 295, in calis_duzeltme
+    metin, es, edits = duzelt(mevcut, amac, kosul, fp, fn, tohum + 100 * tur, den)
+                       ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\deney.py", line 226, in duzelt
+    y = model.sor(duzenleme.SISTEM_DUZENLEME_JSON, istem, tohum + d, bicim=duzenleme.SEMA)
+  File "C:\Users\kerim\Desktop\sonadim\PROJE_NIHAI\kodlar\yeni_deney\..\hat\model.py", line 22, in sor
+    with urllib.request.urlopen(req, timeout=600) as r:
+         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 189, in urlopen
+    return opener.open(url, data, timeout)
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 495, in open
+    response = meth(req, response)
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 604, in http_response
+    response = self.parent.error(
+        'http', request, response, code, msg, hdrs)
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 533, in error
+    return self._call_chain(*args)
+           ~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 466, in _call_chain
+    result = func(*args)
+  File "C:\Users\kerim\AppData\Local\Programs\Python\Python313\Lib\urllib\request.py", line 613, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 500: Internal Server Error

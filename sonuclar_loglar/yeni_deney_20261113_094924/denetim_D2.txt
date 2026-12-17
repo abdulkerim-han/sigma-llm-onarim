@@ -1,0 +1,15 @@
+﻿GRUP | gecerli | P R F1 | bas_F1 kazanc | TP FP FN TN (toplam) || ozet.json
+duzeltme/gercek_hata/amac {'gecerli': '5/18', 'P': 1.0, 'R': 0.342, 'F1': 0.366, 'bas': 0.906, 'kazanc': -0.516} {'TP': 79, 'FP': 0, 'FN': 121, 'TN': 2956} || {'gecerli': 5, 'precision': 1.0, 'recall': 0.342, 'F1': 0.366, 'baslangic_F1': 0.906, 'onarim_kazanci': -0.516}
+duzeltme/gercek_hata/geri_bildirim {'gecerli': '0/18', 'P': None, 'R': None, 'F1': None, 'bas': 0.906, 'kazanc': None} {} || {'gecerli': 0, 'precision': None, 'recall': None, 'F1': None, 'baslangic_F1': 0.906, 'onarim_kazanci': None}
+duzeltme/kontrollu_bozma/amac {'gecerli': '35/135', 'P': 0.515, 'R': 0.436, 'F1': 0.264, 'bas': 0.305, 'kazanc': -0.125} {'TP': 92, 'FP': 630, 'FN': 134, 'TN': 21220} || {'gecerli': 35, 'precision': 0.515, 'recall': 0.436, 'F1': 0.264, 'baslangic_F1': 0.305, 'onarim_kazanci': -0.125}
+duzeltme/kontrollu_bozma/geri_bildirim {'gecerli': '31/135', 'P': 0.367, 'R': 0.519, 'F1': 0.255, 'bas': 0.305, 'kazanc': 0.001} {'TP': 277, 'FP': 1714, 'FN': 181, 'TN': 17414} || {'gecerli': 31, 'precision': 0.367, 'recall': 0.519, 'F1': 0.255, 'baslangic_F1': 0.305, 'onarim_kazanci': 0.001}
+uretim/uretim/aciklama {'gecerli': '0/51', 'P': None, 'R': None, 'F1': None, 'bas': None, 'kazanc': None} {} || {'gecerli': 0, 'precision': None, 'recall': None, 'F1': None, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/dongu {'gecerli': '0/51', 'P': None, 'R': None, 'F1': None, 'bas': None, 'kazanc': None} {} || {'gecerli': 0, 'precision': None, 'recall': None, 'F1': None, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/ornekli {'gecerli': '0/51', 'P': None, 'R': None, 'F1': None, 'bas': None, 'kazanc': None} {} || {'gecerli': 0, 'precision': None, 'recall': None, 'F1': None, 'baslangic_F1': None, 'onarim_kazanci': None}
+
+Kayit sayisi: 459 | model cagrisi bitis nedenleri: {'stop': 1637, 'length': 67}
+TP/FP/FN uyusmazligi: 0
+Sizinti (istemde dogrulama/test komut satiri): 3
+   ('dogrulama', 'net_user_add__03', '"C:\\WINDOWS\\system32\\cmd.exe" ') 3
+   ('dogrulama', 'powershell_encode__04', 'C:\\Windows\\system32\\cmd.exe /K "doskey git=^"C:\\Program Files\\Git\\cmd\\git.exe^" ') 11
+   ('dogrulama', 'uretim__regedit_import_keys', '"C:\\WINDOWS\\system32\\cmd.exe" ') 36

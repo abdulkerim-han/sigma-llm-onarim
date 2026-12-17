@@ -1,0 +1,800 @@
+{
+ "kurallar": {
+  "net_user_add": {
+   "tespit": [
+    "net_use_mount_internet_share",
+    0.8544708490371704
+   ],
+   "metin": [
+    "net_use_password_plaintext",
+    0.19473184645175934
+   ],
+   "teknik": [
+    "attack.t1136.001"
+   ],
+   "ayni_teknik": 2
+  },
+  "regedit_import_keys": {
+   "tespit": [
+    "regedit_export_critical_keys",
+    0.3758702874183655
+   ],
+   "metin": [
+    "regedit_export_keys",
+    0.40935221314430237
+   ],
+   "teknik": [
+    "attack.t1112"
+   ],
+   "ayni_teknik": 14
+  },
+  "schtasks_creation": {
+   "tespit": [
+    "appvlp_uncommon_child_process",
+    0.39630773663520813
+   ],
+   "metin": [
+    "schtasks_disable",
+    0.2750282287597656
+   ],
+   "teknik": [
+    "attack.t1053.005"
+   ],
+   "ayni_teknik": 1
+  },
+  "sc_stop_service": {
+   "tespit": [
+    "sc_sdset_modification",
+    0.3817617893218994
+   ],
+   "metin": [
+    "sc_sdset_hide_sevices",
+    0.287790447473526
+   ],
+   "teknik": [
+    "attack.t1489"
+   ],
+   "ayni_teknik": 1
+  },
+  "powershell_encode": {
+   "tespit": [
+    "certutil_encode",
+    0.15841028094291687
+   ],
+   "metin": [
+    "powershell_base64_encoded_cmd",
+    0.33701959252357483
+   ],
+   "teknik": [
+    "attack.t1059.001"
+   ],
+   "ayni_teknik": 43
+  },
+  "powershell_base64_invoke": {
+   "tespit": [
+    "powershell_base64_encoded_obfusc",
+    0.28428539633750916
+   ],
+   "metin": [
+    "powershell_base64_iex",
+    0.481035977602005
+   ],
+   "teknik": [
+    "attack.t1027",
+    "attack.t1059.001"
+   ],
+   "ayni_teknik": 48
+  },
+  "powershell_set_policies_to_unsecure_level": {
+   "tespit": [
+    "tapinstall_execution",
+    0.3802526295185089
+   ],
+   "metin": [
+    "powershell_applocker_policy_discovery_via_get_applockerpolicy",
+    0.21645034849643707
+   ],
+   "teknik": [
+    "attack.t1059.001"
+   ],
+   "ayni_teknik": 43
+  },
+  "sysinternals_sysmon_config_update": {
+   "tespit": [
+    "pktmon_execution",
+    0.18001046776771545
+   ],
+   "metin": [
+    "bcdedit_boot_conf_tamper",
+    0.1495092213153839
+   ],
+   "teknik": [
+    "attack.t1685"
+   ],
+   "ayni_teknik": 40
+  },
+  "susp_local_system_owner_account_discovery": {
+   "tespit": [
+    "whoami_all_execution",
+    0.2389313131570816
+   ],
+   "metin": [
+    "net_groups_and_accounts_recon",
+    0.20318837463855743
+   ],
+   "teknik": [
+    "attack.t1033",
+    "attack.t1087.001"
+   ],
+   "ayni_teknik": 11
+  },
+  "powershell_download_iex": {
+   "tespit": [
+    "powershell_remotefxvgpudisablement_abuse",
+    0.149834543466568
+   ],
+   "metin": [
+    "ieexec_download",
+    0.3530091643333435
+   ],
+   "teknik": [
+    "attack.t1059"
+   ],
+   "ayni_teknik": 33
+  },
+  "cmd_del_execution": {
+   "tespit": [
+    "cmd_ping_del_combined_execution",
+    0.3079599440097809
+   ],
+   "metin": [
+    "rar_compress_data",
+    0.12888720631599426
+   ],
+   "teknik": [
+    "attack.t1070.004"
+   ],
+   "ayni_teknik": 2
+  },
+  "sc_create_service": {
+   "tespit": [
+    "netsh_fw_add_rule",
+    0.4691154360771179
+   ],
+   "metin": [
+    "sc_sdset_hide_sevices",
+    0.3815919756889343
+   ],
+   "teknik": [
+    "attack.t1543.003"
+   ],
+   "ayni_teknik": 7
+  },
+  "certutil_download": {
+   "tespit": [
+    "certutil_encode",
+    0.43700313568115234
+   ],
+   "metin": [
+    "certutil_export_pfx",
+    0.42049527168273926
+   ],
+   "teknik": [
+    "attack.t1027",
+    "attack.t1105"
+   ],
+   "ayni_teknik": 47
+  },
+  "bitsadmin_download": {
+   "tespit": [
+    "baaupdate_susp_child_process",
+    0.20096755027770996
+   ],
+   "metin": [
+    "msohtmed_download",
+    0.2649223208427429
+   ],
+   "teknik": [
+    "attack.t1036.003",
+    "attack.t1105",
+    "attack.t1197"
+   ],
+   "ayni_teknik": 32
+  },
+  "csc_susp_dynamic_compilation": {
+   "tespit": [
+    "powershell_base64_wmi_classes",
+    0.27154403924942017
+   ],
+   "metin": [
+    "jsc_execution",
+    0.30843815207481384
+   ],
+   "teknik": [
+    "attack.t1027.004"
+   ],
+   "ayni_teknik": 2
+  },
+  "hostname_execution": {
+   "tespit": [
+    "webshell_susp_process_spawned_from_webserver",
+    0.15139998495578766
+   ],
+   "metin": [
+    "susp_network_scan_loop",
+    0.1950376033782959
+   ],
+   "teknik": [
+    "attack.t1082"
+   ],
+   "ayni_teknik": 10
+  },
+  "reg_dumping_sensitive_hives": {
+   "tespit": [
+    "regedit_export_critical_keys",
+    0.19672764837741852
+   ],
+   "metin": [
+    "wbadmin_dump_sensitive_files",
+    0.2653876841068268
+   ],
+   "teknik": [
+    "attack.t1003.002",
+    "attack.t1003.004",
+    "attack.t1003.005"
+   ],
+   "ayni_teknik": 7
+  }
+ },
+ "davranis": {
+  "net_user_add": {
+   "n": 2,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "regedit_import_keys": {
+   "n": 1,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "schtasks_creation": {
+   "n": 5,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "sc_stop_service": {
+   "n": 1,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "powershell_encode": {
+   "n": 16,
+   "ayni": 0,
+   "j80": 15.0
+  },
+  "powershell_base64_invoke": {
+   "n": 13,
+   "ayni": 0,
+   "j80": 13.0
+  },
+  "powershell_set_policies_to_unsecure_level": {
+   "n": 10,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "sysinternals_sysmon_config_update": {
+   "n": 0,
+   "ayni": 0,
+   "j80": 0
+  },
+  "susp_local_system_owner_account_discovery": {
+   "n": 3,
+   "ayni": 0,
+   "j80": 2.0
+  },
+  "powershell_download_iex": {
+   "n": 3,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "cmd_del_execution": {
+   "n": 4,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "sc_create_service": {
+   "n": 1,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "certutil_download": {
+   "n": 11,
+   "ayni": 0,
+   "j80": 1.0
+  },
+  "bitsadmin_download": {
+   "n": 3,
+   "ayni": 0,
+   "j80": 0.0
+  },
+  "csc_susp_dynamic_compilation": {
+   "n": 89,
+   "ayni": 52,
+   "j80": 89.0
+  },
+  "hostname_execution": {
+   "n": 1,
+   "ayni": 1,
+   "j80": 1.0
+  },
+  "reg_dumping_sensitive_hives": {
+   "n": 1,
+   "ayni": 0,
+   "j80": 0.0
+  }
+ },
+ "yakin_kopyasiz": {
+  "Llama|gercek_hata|amac": {
+   "tam": [
+    0.8593378607809846,
+    5
+   ],
+   "J>=.95 haric": [
+    0.8544444444444445,
+    5
+   ],
+   "J>=.8 haric": [
+    0.625,
+    4
+   ]
+  },
+  "Llama|gercek_hata|geri_bildirim": {
+   "tam": [
+    0.3295514778738913,
+    5
+   ],
+   "J>=.95 haric": [
+    0.33125999753906726,
+    5
+   ],
+   "J>=.8 haric": [
+    0.41666666666666663,
+    4
+   ]
+  },
+  "Llama|kontrollu_bozma|amac": {
+   "tam": [
+    0.25238114598105293,
+    12
+   ],
+   "J>=.95 haric": [
+    0.23806290165108157,
+    11
+   ],
+   "J>=.8 haric": [
+    0.20681619071130902,
+    10
+   ]
+  },
+  "Llama|kontrollu_bozma|geri_bildirim": {
+   "tam": [
+    0.23870692110354516,
+    12
+   ],
+   "J>=.95 haric": [
+    0.24082126726886435,
+    11
+   ],
+   "J>=.8 haric": [
+    0.20113518557651228,
+    10
+   ]
+  },
+  "Llama|uretim|aciklama": {
+   "tam": [
+    0.18389772799514903,
+    16
+   ],
+   "J>=.95 haric": [
+    0.16319726773223153,
+    14
+   ],
+   "J>=.8 haric": [
+    0.15219157434970582,
+    13
+   ]
+  },
+  "Llama|uretim|ornekli": {
+   "tam": [
+    0.19630389678272742,
+    16
+   ],
+   "J>=.95 haric": [
+    0.18036881419234363,
+    14
+   ],
+   "J>=.8 haric": [
+    0.15693581780538304,
+    13
+   ]
+  },
+  "Llama|uretim|dongu": {
+   "tam": [
+    0.31317843197426853,
+    16
+   ],
+   "J>=.95 haric": [
+    0.25666237594639835,
+    14
+   ],
+   "J>=.8 haric": [
+    0.22373489999074622,
+    13
+   ]
+  },
+  "Phi|gercek_hata|amac": {
+   "tam": [
+    0.3536184210526316,
+    4
+   ],
+   "J>=.95 haric": [
+    0.3715277777777778,
+    4
+   ],
+   "J>=.8 haric": [
+    0.3333333333333333,
+    3
+   ]
+  },
+  "Phi|kontrollu_bozma|amac": {
+   "tam": [
+    0.18718125214648454,
+    8
+   ],
+   "J>=.95 haric": [
+    0.18712028822992693,
+    7
+   ],
+   "J>=.8 haric": [
+    0.17194384154485137,
+    7
+   ]
+  },
+  "Phi|kontrollu_bozma|geri_bildirim": {
+   "tam": [
+    0.2280293243921451,
+    9
+   ],
+   "J>=.95 haric": [
+    0.25519520842597554,
+    8
+   ],
+   "J>=.8 haric": [
+    0.19037441095614924,
+    7
+   ]
+  },
+  "Phi|uretim|aciklama": {
+   "tam": [
+    0.0,
+    16
+   ],
+   "J>=.95 haric": [
+    0.0,
+    14
+   ],
+   "J>=.8 haric": [
+    0.0,
+    13
+   ]
+  },
+  "Phi|uretim|ornekli": {
+   "tam": [
+    0.0,
+    16
+   ],
+   "J>=.95 haric": [
+    0.0,
+    14
+   ],
+   "J>=.8 haric": [
+    0.0,
+    13
+   ]
+  },
+  "Phi|uretim|dongu": {
+   "tam": [
+    0.0,
+    16
+   ],
+   "J>=.95 haric": [
+    0.0,
+    14
+   ],
+   "J>=.8 haric": [
+    0.0,
+    13
+   ]
+  },
+  "Gemma|gercek_hata|amac": {
+   "tam": [
+    0.9375,
+    4
+   ],
+   "J>=.95 haric": [
+    0.9166666666666666,
+    4
+   ],
+   "J>=.8 haric": [
+    0.875,
+    4
+   ]
+  },
+  "Gemma|kontrollu_bozma|amac": {
+   "tam": [
+    0.23979784768848192,
+    11
+   ],
+   "J>=.95 haric": [
+    0.24942742916544608,
+    10
+   ],
+   "J>=.8 haric": [
+    0.23951894394815315,
+    10
+   ]
+  },
+  "Gemma|kontrollu_bozma|geri_bildirim": {
+   "tam": [
+    0.07356550580431177,
+    3
+   ],
+   "J>=.95 haric": [
+    0.014925373134328358,
+    2
+   ],
+   "J>=.8 haric": [
+    0.014925373134328358,
+    2
+   ]
+  },
+  "Gemma|uretim|aciklama": {
+   "tam": [
+    0.0,
+    16
+   ],
+   "J>=.95 haric": [
+    0.0,
+    14
+   ],
+   "J>=.8 haric": [
+    0.0,
+    13
+   ]
+  },
+  "Gemma|uretim|ornekli": {
+   "tam": [
+    0.0,
+    16
+   ],
+   "J>=.95 haric": [
+    0.0,
+    14
+   ],
+   "J>=.8 haric": [
+    0.0,
+    13
+   ]
+  },
+  "Gemma|uretim|dongu": {
+   "tam": [
+    0.0,
+    16
+   ],
+   "J>=.95 haric": [
+    0.0,
+    14
+   ],
+   "J>=.8 haric": [
+    0.0,
+    13
+   ]
+  },
+  "Phi-LoRA|gercek_hata|amac": {
+   "tam": [
+    0.7885547201336675,
+    6
+   ],
+   "J>=.95 haric": [
+    0.7985449735449736,
+    6
+   ],
+   "J>=.8 haric": [
+    0.7304761904761905,
+    5
+   ]
+  },
+  "Phi-LoRA|gercek_hata|geri_bildirim": {
+   "tam": [
+    0.6443318794822553,
+    6
+   ],
+   "J>=.95 haric": [
+    0.6588973491257756,
+    6
+   ],
+   "J>=.8 haric": [
+    0.5737868480725623,
+    5
+   ]
+  },
+  "Phi-LoRA|kontrollu_bozma|amac": {
+   "tam": [
+    0.36590352314001384,
+    12
+   ],
+   "J>=.95 haric": [
+    0.33496752349869435,
+    11
+   ],
+   "J>=.8 haric": [
+    0.30421733261607264,
+    10
+   ]
+  },
+  "Phi-LoRA|kontrollu_bozma|geri_bildirim": {
+   "tam": [
+    0.41893959136284575,
+    12
+   ],
+   "J>=.95 haric": [
+    0.4004630302560132,
+    11
+   ],
+   "J>=.8 haric": [
+    0.3775032675360302,
+    10
+   ]
+  },
+  "Phi-LoRA|uretim|aciklama": {
+   "tam": [
+    0.0314641429523175,
+    16
+   ],
+   "J>=.95 haric": [
+    0.03613715655117582,
+    14
+   ],
+   "J>=.8 haric": [
+    0.03916131038772548,
+    13
+   ]
+  },
+  "Phi-LoRA|uretim|ornekli": {
+   "tam": [
+    0.39906608347048167,
+    16
+   ],
+   "J>=.95 haric": [
+    0.4013326944065248,
+    14
+   ],
+   "J>=.8 haric": [
+    0.3685510366431419,
+    13
+   ]
+  },
+  "Phi-LoRA|uretim|dongu": {
+   "tam": [
+    0.5163651217464318,
+    16
+   ],
+   "J>=.95 haric": [
+    0.4927044179211054,
+    14
+   ],
+   "J>=.8 haric": [
+    0.4679136228478334,
+    13
+   ]
+  },
+  "Llama-LoRA|gercek_hata|amac": {
+   "tam": [
+    0.7790100250626565,
+    6
+   ],
+   "J>=.95 haric": [
+    0.7810405643738977,
+    6
+   ],
+   "J>=.8 haric": [
+    0.7742857142857142,
+    5
+   ]
+  },
+  "Llama-LoRA|gercek_hata|geri_bildirim": {
+   "tam": [
+    0.7810150375939848,
+    6
+   ],
+   "J>=.95 haric": [
+    0.8048941798941799,
+    6
+   ],
+   "J>=.8 haric": [
+    0.7714285714285714,
+    5
+   ]
+  },
+  "Llama-LoRA|kontrollu_bozma|amac": {
+   "tam": [
+    0.6703623947777668,
+    12
+   ],
+   "J>=.95 haric": [
+    0.6382326207465039,
+    11
+   ],
+   "J>=.8 haric": [
+    0.6498460929931513,
+    10
+   ]
+  },
+  "Llama-LoRA|kontrollu_bozma|geri_bildirim": {
+   "tam": [
+    0.7084659679656206,
+    12
+   ],
+   "J>=.95 haric": [
+    0.6777887522885693,
+    11
+   ],
+   "J>=.8 haric": [
+    0.6796079792236625,
+    10
+   ]
+  },
+  "Llama-LoRA|uretim|aciklama": {
+   "tam": [
+    0.3400473880408091,
+    16
+   ],
+   "J>=.95 haric": [
+    0.3344881432414218,
+    14
+   ],
+   "J>=.8 haric": [
+    0.37026996395417455,
+    13
+   ]
+  },
+  "Llama-LoRA|uretim|ornekli": {
+   "tam": [
+    0.5277650799704575,
+    16
+   ],
+   "J>=.95 haric": [
+    0.49781613123718393,
+    14
+   ],
+   "J>=.8 haric": [
+    0.4872272613992768,
+    13
+   ]
+  },
+  "Llama-LoRA|uretim|dongu": {
+   "tam": [
+    0.4703966640856885,
+    16
+   ],
+   "J>=.95 haric": [
+    0.4549744699744699,
+    14
+   ],
+   "J>=.8 haric": [
+    0.46445698445698447,
+    13
+   ]
+  }
+ }
+}

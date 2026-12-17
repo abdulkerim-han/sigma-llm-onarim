@@ -1,0 +1,3 @@
+﻿[i] SigmaHQ metni yok, duzeltme ve hazir kural olcumu atlaniyor: certutil_download, bitsadmin_download, hostname_execution, reg_dumping_sensitive_hives
+[+] 34 is (25 duzeltme, 9 uretim), 231 kosu -> sonuclar_loglar\yeni_deney_20261113_044152
+  [8/231] gercek__powershell_download_iex                amac          t1 gecersiz tur=1 test F1=- | 1 dk

@@ -1,0 +1,34 @@
+GRUP | gecerli | P R F1 | bas_F1 kazanc | TP FP FN TN (toplam) || ozet.json
+duzeltme/gercek_hata/amac {'gecerli': '18/18', 'P': 0.925, 'R': 0.787, 'F1': 0.779, 'bas': 0.906, 'kazanc': -0.127} {'TP': 199, 'FP': 6, 'FN': 149, 'TN': 11010} || {'gecerli': 18, 'precision': 0.925, 'recall': 0.787, 'F1': 0.779, 'baslangic_F1': 0.906, 'onarim_kazanci': -0.127}
+duzeltme/gercek_hata/geri_bildirim {'gecerli': '18/18', 'P': 0.95, 'R': 0.761, 'F1': 0.781, 'bas': 0.906, 'kazanc': -0.125} {'TP': 261, 'FP': 4, 'FN': 87, 'TN': 11012} || {'gecerli': 18, 'precision': 0.95, 'recall': 0.761, 'F1': 0.781, 'baslangic_F1': 0.906, 'onarim_kazanci': -0.125}
+duzeltme/kontrollu_bozma/amac {'gecerli': '135/135', 'P': 0.645, 'R': 0.822, 'F1': 0.59, 'bas': 0.305, 'kazanc': 0.298} {'TP': 822, 'FP': 1364, 'FN': 423, 'TN': 82561} || {'gecerli': 135, 'precision': 0.645, 'recall': 0.822, 'F1': 0.59, 'baslangic_F1': 0.305, 'onarim_kazanci': 0.298}
+duzeltme/kontrollu_bozma/geri_bildirim {'gecerli': '135/135', 'P': 0.697, 'R': 0.783, 'F1': 0.609, 'bas': 0.305, 'kazanc': 0.318} {'TP': 820, 'FP': 1396, 'FN': 425, 'TN': 82529} || {'gecerli': 135, 'precision': 0.697, 'recall': 0.783, 'F1': 0.609, 'baslangic_F1': 0.305, 'onarim_kazanci': 0.318}
+uretim/uretim/aciklama {'gecerli': '51/51', 'P': 0.696, 'R': 0.377, 'F1': 0.34, 'bas': None, 'kazanc': None} {'TP': 61, 'FP': 291, 'FN': 431, 'TN': 31410} || {'gecerli': 51, 'precision': 0.696, 'recall': 0.377, 'F1': 0.34, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/dongu {'gecerli': '51/51', 'P': 0.796, 'R': 0.528, 'F1': 0.47, 'bas': None, 'kazanc': None} {'TP': 217, 'FP': 119, 'FN': 275, 'TN': 31582} || {'gecerli': 51, 'precision': 0.796, 'recall': 0.528, 'F1': 0.47, 'baslangic_F1': None, 'onarim_kazanci': None}
+uretim/uretim/ornekli {'gecerli': '51/51', 'P': 0.761, 'R': 0.585, 'F1': 0.517, 'bas': None, 'kazanc': None} {'TP': 303, 'FP': 273, 'FN': 189, 'TN': 31428} || {'gecerli': 51, 'precision': 0.761, 'recall': 0.585, 'F1': 0.517, 'baslangic_F1': None, 'onarim_kazanci': None}
+
+Kayit sayisi: 459 | model cagrisi bitis nedenleri: {'stop': 764, 'length': 5}
+TP/FP/FN uyusmazligi: 0
+Sizinti (istemde dogrulama/test komut satiri): 3
+   ('dogrulama', 'powershell_encode__04', 'C:\\Windows\\system32\\cmd.exe /K "doskey git=^"C:\\Program Files\\Git\\cmd\\git.exe^" ') 8
+   ('dogrulama', 'susp_local_system_owner_account_discovery__10', '"C:\\WINDOWS\\system32\\cmd.exe" ') 2
+   ('dogrulama', 'uretim__regedit_import_keys', '"C:\\WINDOWS\\system32\\cmd.exe" ') 6
+
+Hazir kurallar (test): kural | bagimsiz TP FP FN TN F1 || ozet.json TP FP FN
+  net_user_add                                   2   2   0  628 0.667 || 2 2 0 AYNI
+  regedit_import_keys                            1   0   0  631 1.0 || 1 0 0 AYNI
+  schtasks_creation                              5   0   0  624 1.0 || 5 0 0 AYNI
+  sc_stop_service                                1   0   0  631 1.0 || 1 0 0 AYNI
+  powershell_encode                             16   0   0  615 1.0 || 16 0 0 AYNI
+  powershell_base64_invoke                      13   0   0  619 1.0 || 13 0 0 AYNI
+  powershell_set_policies_to_unsecure_level     10   0   0  622 1.0 || 10 0 0 AYNI
+  sysinternals_sysmon_config_update              0   1   0  631 0.0 || 0 1 0 AYNI
+  susp_local_system_owner_account_discovery      3   2   0  624 0.75 || 3 2 0 AYNI
+  powershell_download_iex                        3   0   0  629 1.0 || 3 0 0 AYNI
+  cmd_del_execution                              3   0   1  628 0.857 || 3 0 1 AYNI
+  sc_create_service                              1   0   0  631 1.0 || 1 0 0 AYNI
+  certutil_download                             11   0   0  619 1.0 || 11 0 0 AYNI
+  bitsadmin_download                             3   0   0  626 1.0 || 3 0 0 AYNI
+  csc_susp_dynamic_compilation                  63   0  26  543 0.829 || 63 0 26 AYNI
+  hostname_execution                             1   0   0  631 1.0 || 1 0 0 AYNI
+  reg_dumping_sensitive_hives                    1   0   0  630 1.0 || 1 0 0 AYNI

@@ -1,0 +1,4 @@
+HEAD f4a212d3de9f708b25982eac20488578be00dc20 | degisiklik 13094 {'tespit degisti': 3971, 'tespit ayni': 8843, 'okunamadi': 264, 'logsource degisti': 16} | kural 1021
+degisiklik turleri (cakisir): {'deger eklendi': 2625, 'deger silindi': 1590, 'kosul ifadesi degisti': 1192, 'filtre degisti': 856, 'operator degisti': 816, 'yalniz yapi': 280}
+mesajinda FP gecen: 438 | yil: {'2019': 188, '2020': 446, '2021': 523, '2022': 1402, '2023': 796, '2024': 239, '2025': 259, '2026': 118}
+mesaj baslari: [('update', 763), ('merge', 749), ('fix', 731), ('feat', 448), ('merging', 157), ('refactor', 151), ('chore', 118), ('add', 113), ('new', 88), ('rule', 74), ('updated', 57), ('revert', 36)]

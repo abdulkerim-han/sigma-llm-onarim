@@ -1,0 +1,4 @@
+﻿[i] SigmaHQ metni yok, duzeltme ve hazir kural olcumu atlaniyor: local_accounts_discovery, certutil_download, bitsadmin_download, csc_dynamic_compilation, hostname_execution, reg_dumping_sensitive_hives
+[+] 9 is (0 duzeltme, 9 uretim), 81 kosu -> .\sonuclar_loglar\yeni_deney_20261113_043905
+  [1/81] uretim__local_accounts_discovery               aciklama      t0 gecersiz tur=1 test F1=- | 1 dk
+  [2/81] uretim__local_accounts_discovery               aciklama      t1 gecersiz tur=1 test F1=- | 2 dk

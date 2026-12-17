@@ -1,0 +1,61 @@
+kural                                       teknik                               duzeltme  dogrulama       test
+net_user_add                                T1136.001                                   4          4          2
+regedit_import_keys                         T1112                                       0          9          1
+schtasks_creation                           T1053.005                                   3          5          5
+sc_stop_service                             T1489                                       3          1          1
+powershell_encode                           T1059.001                                 102         17         16
+powershell_base64_invoke                    T1059.001,T1027                            66         15         13
+powershell_set_policies_to_unsecure_level   T1059.001                                  54         11         10
+sysinternals_sysmon_config_update           T1685                                       2          1          0
+susp_local_system_owner_account_discovery   T1033,T1087.001                            12          3          3
+powershell_download_iex                     T1059                                       9          2          3
+cmd_del_execution                           T1070.004                                   7         12          4
+sc_create_service                           T1543.003                                  19          1          1
+certutil_download                           T1027,T1105                                 1          0         11
+bitsadmin_download                          T1197,T1036.003,T1105                       2          0          3
+csc_susp_dynamic_compilation                T1027.004                                 422         99         89
+hostname_execution                          T1082                                       2          3          1
+reg_dumping_sensitive_hives                 T1003.002,T1003.004,T1003.005               5          0          1
+
+Teknik basina hedef davranis (bir kuralin birden cok teknigi olabilir)
+T1003.002             5          0          1
+T1003.004             5          0          1
+T1003.005             5          0          1
+T1027                67         15         24
+T1027.004           422         99         89
+T1033                12          3          3
+T1036.003             2          0          3
+T1053.005             3          5          5
+T1059                 9          2          3
+T1059.001           222         43         39
+T1070.004             7         12          4
+T1082                 2          3          1
+T1087.001            12          3          3
+T1105                 3          0         14
+T1112                 0          9          1   gelistirmede yok
+T1136.001             4          4          2
+T1197                 2          0          3
+T1489                 3          1          1
+T1543.003            19          1          1
+T1685                 2          1          0   testte yok
+Testteki teknik: 19 | bunlardan gelistirmede de olan: 18
+
+Varyasyon olaylari: kural (teknik) x alt grup
+                                                                                     temel      sira      harf       yol    bosluk   kodlama    zincir     diger benzer_za
+net_user_add (T1136.001)                                                                 1         3         2         2         2         1         0         0         3
+regedit_import_keys (T1112)                                                              1         1         2         3         2         1         0         1         3
+schtasks_creation (T1053.005)                                                            1         1         2         1         1         1         0         2         3
+sc_stop_service (T1489)                                                                  1         2         2         2         2         1         0         0         3
+powershell_encode (T1059.001)                                                            1         1         1         1         1         4         1         0         3
+powershell_base64_invoke (T1059.001,T1027)                                               1         1         1         1         1         4         1         1         2
+powershell_set_policies_to_unsecure_level (T1059.001)                                    1         1         1         1         1         2         1         2         3
+sysinternals_sysmon_config_update (T1685)                                                1         0         1         1         2         1         0         2         3
+susp_local_system_owner_account_discovery (T1033,T1087.001)                              1         1         1         1         1         1         0         3         3
+powershell_download_iex (T1059)                                                          1         1         2         1         1         2         1         2         3
+cmd_del_execution (T1070.004)                                                            1         1         2         1         1         1         2         1         3
+sc_create_service (T1543.003)                                                            1         3         2         2         1         1         0         0         3
+certutil_download (T1027,T1105)                                                          1         1         2         1         1         2         0         1         3
+bitsadmin_download (T1197,T1036.003,T1105)                                               1         1         2         1         1         1         0         2         3
+csc_susp_dynamic_compilation (T1027.004)                                                 1         1         1         2         1         1         0         2         3
+hostname_execution (T1082)                                                               1         0         2         2         1         1         0         0         3
+reg_dumping_sensitive_hives (T1003.002,T1003.004,T1003.005)                              1         0         2         1         2         1         0         1         3

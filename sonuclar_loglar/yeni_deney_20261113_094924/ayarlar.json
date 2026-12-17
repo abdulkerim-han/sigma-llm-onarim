@@ -1,0 +1,16 @@
+{
+ "kok": ".",
+ "model": "phi4-mini",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "devam": "sonuclar_loglar\\yeni_deney_20261113_094924",
+ "ozet": null
+}

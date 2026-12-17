@@ -1,0 +1,52 @@
+﻿==================== BIRINCIL (gecersiz: duzeltme=baslangic, uretim=0) ====================
+Kosul karsilastirmalari (model ici; fark = ikinci - birinci):
+  Llama: kontrollu  geri_bildirim - amac               n=13 (sifir olmayan 11)  ort1=0.216 ort2=0.234  fark=+0.019  %95GA [-0.019; +0.060]  p=0.765
+  Llama: gercek(betimsel) geri_bildirim - amac         n= 6 (sifir olmayan  5)  ort1=0.865 ort2=0.506  fark=-0.358  %95GA [-0.678; -0.080]  p=0.188
+  Llama: uretim  ornekli - aciklama                    n=17 (sifir olmayan 13)  ort1=0.173 ort2=0.185  fark=+0.012  %95GA [-0.111; +0.152]  p=0.635
+  Llama: uretim  dongu - ornekli                       n=17 (sifir olmayan 13)  ort1=0.185 ort2=0.295  fark=+0.110  %95GA [-0.013; +0.207]  p=0.021
+  Phi: kontrollu  geri_bildirim - amac                 n=13 (sifir olmayan  8)  ort1=0.194 ort2=0.222  fark=+0.028  %95GA [+0.010; +0.048]  p=0.008
+  Phi: gercek(betimsel) geri_bildirim - amac           n= 6 (sifir olmayan  3)  ort1=0.763 ort2=0.906  fark=+0.143  %95GA [+0.042; +0.254]  p=0.250
+  Phi: uretim  ornekli - aciklama                      n=17 (sifir olmayan  0)  ort1=0.000 ort2=0.000  fark=+0.000  %95GA [+0.000; +0.000]  p=-
+  Phi: uretim  dongu - ornekli                         n=17 (sifir olmayan  0)  ort1=0.000 ort2=0.000  fark=+0.000  %95GA [+0.000; +0.000]  p=-
+  Gemma: kontrollu  geri_bildirim - amac               n=13 (sifir olmayan  4)  ort1=0.235 ort2=0.214  fark=-0.020  %95GA [-0.061; +0.000]  p=0.375
+  Gemma: gercek(betimsel) geri_bildirim - amac         n= 6 (sifir olmayan  0)  ort1=0.906 ort2=0.906  fark=+0.000  %95GA [+0.000; +0.000]  p=-
+  Gemma: uretim  ornekli - aciklama                    n=17 (sifir olmayan  0)  ort1=0.000 ort2=0.000  fark=+0.000  %95GA [+0.000; +0.000]  p=-
+  Gemma: uretim  dongu - ornekli                       n=17 (sifir olmayan  0)  ort1=0.000 ort2=0.000  fark=+0.000  %95GA [+0.000; +0.000]  p=-
+Model karsilastirmalari (fark = ikinci model - Llama):
+  Phi - Llama: kontrollu_bozma/amac                    n=13 (sifir olmayan 10)  ort1=0.216 ort2=0.194  fark=-0.022  %95GA [-0.080; +0.032]  p=0.576
+  Phi - Llama: kontrollu_bozma/geri_bildirim           n=13 (sifir olmayan  8)  ort1=0.234 ort2=0.222  fark=-0.013  %95GA [-0.069; +0.038]  p=0.844
+  Phi - Llama: uretim/aciklama                         n=17 (sifir olmayan 11)  ort1=0.173 ort2=0.000  fark=-0.173  %95GA [-0.276; -0.081]  p=0.001
+  Phi - Llama: uretim/ornekli                          n=17 (sifir olmayan  7)  ort1=0.185 ort2=0.000  fark=-0.185  %95GA [-0.334; -0.061]  p=0.016
+  Phi - Llama: uretim/dongu                            n=17 (sifir olmayan 13)  ort1=0.295 ort2=0.000  fark=-0.295  %95GA [-0.447; -0.161]  p=0.000
+  Gemma - Llama: kontrollu_bozma/amac                  n=13 (sifir olmayan 10)  ort1=0.216 ort2=0.235  fark=+0.019  %95GA [-0.031; +0.068]  p=0.492
+  Gemma - Llama: kontrollu_bozma/geri_bildirim         n=13 (sifir olmayan 10)  ort1=0.234 ort2=0.214  fark=-0.020  %95GA [-0.084; +0.034]  p=0.846
+  Gemma - Llama: uretim/aciklama                       n=17 (sifir olmayan 11)  ort1=0.173 ort2=0.000  fark=-0.173  %95GA [-0.276; -0.081]  p=0.001
+  Gemma - Llama: uretim/ornekli                        n=17 (sifir olmayan  7)  ort1=0.185 ort2=0.000  fark=-0.185  %95GA [-0.334; -0.061]  p=0.016
+  Gemma - Llama: uretim/dongu                          n=17 (sifir olmayan 13)  ort1=0.295 ort2=0.000  fark=-0.295  %95GA [-0.447; -0.161]  p=0.000
+
+==================== IKINCIL (yalniz gecerli ciktilar) ====================
+Kosul karsilastirmalari (model ici; fark = ikinci - birinci):
+  Llama: kontrollu  geri_bildirim - amac               n=13 (sifir olmayan 11)  ort1=0.231 ort2=0.201  fark=-0.031  %95GA [-0.107; +0.056]  p=0.278
+  Llama: gercek(betimsel) geri_bildirim - amac         n= 4 (sifir olmayan  4)  ort1=0.824 ort2=0.245  fark=-0.579  %95GA [-0.964; -0.108]  p=0.250
+  Llama: uretim  ornekli - aciklama                    n=11 (sifir olmayan  9)  ort1=0.210 ort2=0.361  fark=+0.151  %95GA [-0.035; +0.358]  p=0.301
+  Llama: uretim  dongu - ornekli                       n=13 (sifir olmayan  9)  ort1=0.380 ort2=0.372  fark=-0.008  %95GA [-0.141; +0.094]  p=0.652
+  Phi: kontrollu  geri_bildirim - amac                 n= 6 (sifir olmayan  6)  ort1=0.118 ort2=0.199  fark=+0.082  %95GA [-0.053; +0.216]  p=0.438
+  Phi: gercek(betimsel) geri_bildirim - amac           ortak kural yok
+  Phi: uretim  ornekli - aciklama                      ortak kural yok
+  Phi: uretim  dongu - ornekli                         ortak kural yok
+  Gemma: kontrollu  geri_bildirim - amac               n= 4 (sifir olmayan  3)  ort1=0.044 ort2=0.055  fark=+0.011  %95GA [-0.024; +0.051]  p=0.750
+  Gemma: gercek(betimsel) geri_bildirim - amac         ortak kural yok
+  Gemma: uretim  ornekli - aciklama                    ortak kural yok
+  Gemma: uretim  dongu - ornekli                       ortak kural yok
+Model karsilastirmalari (fark = ikinci model - Llama):
+  Phi - Llama: kontrollu_bozma/amac                    n= 8 (sifir olmayan  7)  ort1=0.330 ort2=0.183  fark=-0.146  %95GA [-0.299; +0.006]  p=0.156
+  Phi - Llama: kontrollu_bozma/geri_bildirim           n=10 (sifir olmayan  8)  ort1=0.209 ort2=0.194  fark=-0.016  %95GA [-0.073; +0.046]  p=0.547
+  Phi - Llama: uretim/aciklama                         ortak kural yok
+  Phi - Llama: uretim/ornekli                          ortak kural yok
+  Phi - Llama: uretim/dongu                            ortak kural yok
+  Gemma - Llama: kontrollu_bozma/amac                  n=12 (sifir olmayan 10)  ort1=0.223 ort2=0.222  fark=-0.001  %95GA [-0.109; +0.109]  p=1.000
+  Gemma - Llama: kontrollu_bozma/geri_bildirim         n= 4 (sifir olmayan  3)  ort1=0.054 ort2=0.055  fark=+0.001  %95GA [-0.011; +0.011]  p=1.000
+  Gemma - Llama: uretim/aciklama                       ortak kural yok
+  Gemma - Llama: uretim/ornekli                        ortak kural yok
+  Gemma - Llama: uretim/dongu                          ortak kural yok
+

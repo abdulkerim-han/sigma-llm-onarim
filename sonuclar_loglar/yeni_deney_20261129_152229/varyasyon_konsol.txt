@@ -1,0 +1,31 @@
+101 sentetik olay; niyet ile olcut uyusmazligi: 0
+Baska kuralin da hedefi olan olay: 3 [('powershell_encode', 'v031', 'powershell_base64_invoke'), ('powershell_encode', 'v032', 'powershell_base64_invoke'), ('powershell_encode', 'v033', 'powershell_base64_invoke')]
+
+Hazir SigmaHQ kurallari (varyasyon seti):
+  net_user_add                                 hedef=3 P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  regedit_import_keys                          hedef=3 P=0.75 R=1.00 F1=0.86 (FP=1 FN=0)
+  schtasks_creation                            hedef=3 P=1.00 R=0.67 F1=0.80 (FP=0 FN=1)
+  sc_stop_service                              hedef=3 P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  powershell_encode                            hedef=6 P=1.00 R=0.83 F1=0.91 (FP=0 FN=1)
+  powershell_base64_invoke                     hedef=3 P=1.00 R=0.67 F1=0.80 (FP=0 FN=1)
+  powershell_set_policies_to_unsecure_level    hedef=3 P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  sysinternals_sysmon_config_update            hedef=3 P=0.75 R=1.00 F1=0.86 (FP=1 FN=0)
+  susp_local_system_owner_account_discovery    hedef=3 P=0.75 R=1.00 F1=0.86 (FP=1 FN=0)
+  powershell_download_iex                      hedef=3 P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  cmd_del_execution                            hedef=3 P=1.00 R=0.67 F1=0.80 (FP=0 FN=1)
+  sc_create_service                            hedef=3 P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  certutil_download                            hedef=3 P=1.00 R=0.67 F1=0.80 (FP=0 FN=1)
+  bitsadmin_download                           hedef=3 P=1.00 R=0.67 F1=0.80 (FP=0 FN=1)
+  csc_susp_dynamic_compilation                 hedef=3 P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  hostname_execution                           hedef=2 P=1.00 R=1.00 F1=1.00 (FP=0 FN=0)
+  reg_dumping_sensitive_hives                  hedef=3 P=0.75 R=1.00 F1=0.86 (FP=1 FN=0)
+
+Model kurallari (varyasyon seti; gecerli ciktilar, ortalama):
+  duzeltme|gercek_hata|amac                    n= 18 P=0.91 R=0.81 F1=0.80
+  duzeltme|gercek_hata|geri_bildirim           n= 18 P=0.95 R=0.77 F1=0.79
+  duzeltme|kontrollu_bozma|amac                n=135 P=0.79 R=0.86 F1=0.76
+  duzeltme|kontrollu_bozma|geri_bildirim       n=135 P=0.82 R=0.78 F1=0.73
+  uretim|uretim|aciklama                       n= 51 P=0.81 R=0.36 F1=0.36
+  uretim|uretim|dongu                          n= 51 P=0.81 R=0.42 F1=0.42
+  uretim|uretim|ornekli                        n= 51 P=0.79 R=0.45 F1=0.45
+-> sonuclar_loglar/yeni_deney_20261129_152229\varyasyon_ozet.json

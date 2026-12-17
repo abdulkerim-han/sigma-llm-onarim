@@ -1,0 +1,50 @@
+Registry: 40764 tekil olay
+Network: 16653 tekil olay
+File: 35818 tekil olay
+Service: 80 tekil olay
+Registry {'kural': 249, 'eslesen': 78, '>=3 klasor': 19}
+Network {'kural': 51, 'eslesen': 13, '>=3 klasor': 4, 'calismayan': 5}
+File {'kural': 167, 'eslesen': 36, '>=3 klasor': 18, 'calismayan': 6}
+Service {'kural': 41, 'eslesen': 13, '>=3 klasor': 1, 'calismayan': 1}
+File     klasor  70 olay   752 low      file_event_win_csharp_compile_artefact | Dynamic CSharp Compile Artefact
+File     klasor  65 olay   800 medium   file_event_win_powershell_drop_binary_or_script | Potential Binary Or Script Dropper Via PowerShell
+File     klasor  53 olay    11 high     file_event_win_susp_public_folder_extension | Suspicious Binaries and Scripts in Public Folder
+File     klasor  52 olay     7 high     file_event_win_shell_write_susp_directory | Windows Shell/Scripting Application File Write to Suspicious Folder
+File     klasor  49 olay    64 medium   file_event_win_ps_script_policy_test_creation_by_uncommon_process | PSScriptPolicyTest Creation By Uncommon Process
+File     klasor  42 olay   363 low      file_event_win_powershell_drop_powershell | PowerShell Script Dropped Via PowerShell.EXE
+File     klasor  41 olay    40 high     file_event_win_powershell_exploit_scripts | Malicious PowerShell Scripts - FileCreation
+File     klasor  37 olay   160 high     file_event_win_hktl_powerup_dllhijacking | HackTool - Powerup Write Hijack DLL
+File     klasor  37 olay    51 low      file_event_win_powershell_module_creation | PowerShell Module File Created
+File     klasor  37 olay    15 low      file_event_win_office_macro_files_created | Office Macro File Creation
+File     klasor  29 olay    27 medium   file_event_win_startup_folder_file_write | Startup Folder File Write
+File     klasor  27 olay    17 high     file_event_win_susp_startup_folder_persistence | Suspicious Startup Folder Persistence
+File     klasor   6 olay    10 medium   file_event_win_creation_system_file | Files With System Process Name In Unsuspected Locations
+File     klasor   4 olay    10 high     file_event_win_susp_legitimate_app_dropping_in_uncommon_location | Legitimate Application Writing Files In Uncommon Location
+File     klasor   4 olay     6 high     file_event_win_cscript_wscript_dropper | WScript or CScript Dropper - File
+File     klasor   4 olay     5 medium   file_event_win_iso_file_recent | ISO or Image Mount Indicator in Recent Files
+File     klasor   3 olay     6 high     file_event_win_office_susp_file_extension | File With Uncommon Extension Created By An Office Application
+File     klasor   3 olay     4 high     file_event_win_shell_write_susp_files_extensions | Windows Binaries Write Suspicious Extensions
+Network  klasor  59 olay    34 high     net_connection_win_susp_initiated_uncommon_or_suspicious_locations | Network Connection Initiated From Process Located In Potentially Suspicious Or Uncommon Location
+Network  klasor   6 olay    37 medium   net_connection_win_office_outbound_non_local_ip | Office Application Initiated Network Connection To Non-Local IP
+Network  klasor   6 olay     6 medium   net_connection_win_adws_unusual_connection | Uncommon Connection to Active Directory Web Services
+Network  klasor   3 olay     8 high     net_connection_win_wscript_cscript_outbound_connection | Outbound Network Connection Initiated By Script Interpreter
+Registry klasor  62 olay   105 informational registry_set_new_application_appcompat | New Application in AppCompat
+Registry klasor   9 olay    17 low      registry_set_pua_sysinternals_execution_via_eula | PUA - Sysinternal Tool Execution - Registry
+Registry klasor   9 olay    17 medium   registry_set_pua_sysinternals_susp_execution_via_eula | PUA - Sysinternals Tools Execution - Registry
+Registry klasor   9 olay    11 medium   registry_set_hide_file | Displaying Hidden Files Feature Disabled
+Registry klasor   7 olay    21 medium   registry_set_asep_reg_keys_modification_currentversion_nt | CurrentVersion NT Autorun Keys Modification
+Registry klasor   7 olay    14 medium   registry_set_hidden_extention | Registry Modification to Hidden File Extension
+Registry klasor   6 olay    10 medium   registry_set_asep_reg_keys_modification_currentversion | CurrentVersion Autorun Keys Modification
+Registry klasor   5 olay    22 high     registry_set_windows_defender_tamper | Disable Windows Defender Functionalities Via Registry Keys
+Registry klasor   4 olay    17 medium   registry_event_susp_process_registry_modification | Registry Tampering by Potentially Suspicious Processes
+Registry klasor   4 olay     5 high     registry_set_pua_sysinternals_renamed_execution_via_eula | Suspicious Execution Of Renamed Sysinternals Tools - Registry
+Registry klasor   4 olay     4 high     registry_set_creation_service_susp_folder | Service Binary in Suspicious Folder
+Registry klasor   3 olay    27 medium   registry_set_disable_function_user | Disable Internal Tools or Feature in Registry
+Registry klasor   3 olay    13 medium   registry_set_hide_function_user | Registry Hide Function from User
+Registry klasor   3 olay     6 medium   registry_event_office_trust_record_modification | Windows Registry Trust Record Modification
+Registry klasor   3 olay     6 high     registry_set_bypass_uac_using_delegateexecute | Bypass UAC Using DelegateExecute
+Registry klasor   3 olay     4 medium   registry_delete_removal_com_hijacking_registry_key | Removal of Potential COM Hijacking Registry Keys
+Registry klasor   3 olay     4 high     registry_set_renamed_sysinternals_eula_accepted | Usage of Renamed Sysinternals Tools - RegistrySet
+Registry klasor   3 olay     2 medium   registry_set_disable_defender_firewall | Disable Microsoft Defender Firewall via Registry
+Registry klasor   3 olay     1 medium   registry_set_desktop_background_change | Potentially Suspicious Desktop Background Change Via Registry
+Service  klasor   3 olay     5 medium   win_system_susp_service_installation_folder | Service Installation in Suspicious Folder

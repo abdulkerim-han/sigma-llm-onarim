@@ -1,0 +1,2272 @@
+{
+ "haric": [
+  "bitsadmin_download",
+  "certutil_download",
+  "cmd_del_execution",
+  "csc_susp_dynamic_compilation",
+  "hktl_sharpview",
+  "hostname_execution",
+  "net_use_network_connections_discovery",
+  "net_user_add",
+  "powershell_base64_invoke",
+  "powershell_download_iex",
+  "powershell_download_patterns",
+  "powershell_encode",
+  "powershell_invocation_specific",
+  "powershell_malicious_cmdlets",
+  "powershell_non_interactive_execution",
+  "powershell_set_policies_to_unsecure_level",
+  "powershell_susp_download_patterns",
+  "reg_dumping_sensitive_hives",
+  "regedit_import_keys",
+  "renamed_binary",
+  "renamed_binary_highly_relevant",
+  "sc_create_service",
+  "sc_stop_service",
+  "schtasks_creation",
+  "susp_copy_system_dir",
+  "susp_elevated_system_shell_uncommon_parent",
+  "susp_execution_from_public_folder_as_parent",
+  "susp_local_system_owner_account_discovery",
+  "susp_progname",
+  "susp_service_tamper",
+  "susp_shell_spawn_susp_program",
+  "susp_system_exe_anomaly",
+  "susp_system_user_anomaly",
+  "susp_web_request_cmd_and_cmdlets",
+  "sysinternals_sysmon_config_update"
+ ],
+ "haric_bulunamayan": [],
+ "akraba": {
+  "addinutil_suspicious_cmdline": [
+   "\\appdata\\local\\temp\\",
+   "\\windows\\temp\\"
+  ],
+  "aspnet_compiler_susp_paths": [
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "attrib_system_susp_paths": [
+   "\\windows\\temp\\"
+  ],
+  "autorun_registry_modified_via_wmic": [
+   ":\\users\\",
+   "\\wmiprvse.exe"
+  ],
+  "bcdedit_susp_execution": [
+   "delete"
+  ],
+  "bitsadmin_download_direct_ip": [
+   "/addfile",
+   "/create",
+   "/transfer"
+  ],
+  "bitsadmin_download_file_sharing_domains": [
+   "/addfile",
+   "/create",
+   "/transfer"
+  ],
+  "bitsadmin_download_susp_extensions": [
+   "/addfile",
+   "/create",
+   "/transfer"
+  ],
+  "bitsadmin_download_susp_targetfolder": [
+   "/addfile",
+   "/create",
+   "/transfer",
+   ":\\programdata\\",
+   ":\\users\\public\\"
+  ],
+  "bitsadmin_potential_persistence": [
+   "/addfile"
+  ],
+  "browsers_chromium_susp_load_extension": [
+   "\\cscript.exe",
+   "\\mshta.exe",
+   "\\powershell.exe",
+   "\\pwsh.exe",
+   "\\regsvr32.exe"
+  ],
+  "certoc_load_dll_susp_locations": [
+   "\\appdata\\local\\temp\\"
+  ],
+  "certutil_decode": [
+   "-decode"
+  ],
+  "certutil_download_direct_ip": [
+   "urlcache",
+   "verifyctl",
+   "related-id"
+  ],
+  "certutil_download_file_sharing_domains": [
+   "urlcache",
+   "verifyctl",
+   "related-id"
+  ],
+  "certutil_encode_susp_location": [
+   "\\windows\\temp\\"
+  ],
+  "cmd_del_greedy_deletion": [
+   "erase"
+  ],
+  "cmd_dir_execution": [
+   "rmdir"
+  ],
+  "cmd_launched_with_hidden_start_flag": [
+   "-noni",
+   "-w hidden",
+   ".downloadfile(",
+   ".downloadstring(",
+   ":\\perflogs\\"
+  ],
+  "cmd_rmdir_execution": [
+   "rmdir"
+  ],
+  "cmd_unusual_parent": [
+   "\\regsvr32.exe"
+  ],
+  "comodo_ssh_shellhost_cmd_spawn": [
+   "powershell"
+  ],
+  "conhost_headless_powershell": [
+   "powershell"
+  ],
+  "conhost_uncommon_parent": [
+   "\\regsvr32.exe",
+   "\\rundll32.exe",
+   "c:\\program files (x86)\\dropbox\\client\\",
+   "c:\\program files\\dropbox\\client\\"
+  ],
+  "control_panel_item": [
+   "regsvr32"
+  ],
+  "credential_guard_registry_tampering": [
+   "delete"
+  ],
+  "csc_susp_parent": [
+   "(?:[pp]rogram[dd]ata|%(?:[ll]ocal)?[aa]pp[dd]ata%|\\\\[aa]pp[dd]ata\\\\(?:[ll]ocal(?:[ll]ow)?|[rr]oaming))\\\\[^\\\\]{1,256}$",
+   ":\\perflogs\\",
+   ":\\users\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\"
+  ],
+  "csi_use_of_csharp_console": [
+   "\\powershell.exe",
+   "\\pwsh.exe"
+  ],
+  "curl_susp_download": [
+   "\\temp\\"
+  ],
+  "diskshadow_script_mode_susp_location": [
+   ":\\windows\\temp\\"
+  ],
+  "driverquery_recon": [
+   "\\cscript.exe",
+   "\\mshta.exe",
+   "\\regsvr32.exe",
+   "\\rundll32.exe",
+   "\\windows\\temp\\"
+  ],
+  "driverquery_usage": [
+   "\\cscript.exe",
+   "\\mshta.exe",
+   "\\regsvr32.exe",
+   "\\rundll32.exe",
+   "\\windows\\temp\\"
+  ],
+  "expand_cabinet_files": [
+   ":\\perflogs\\",
+   ":\\users\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "explorer_folder_shortcut_via_shell_binary": [
+   "\\powershell.exe",
+   "\\pwsh.exe"
+  ],
+  "findstr_security_keyword_lookup": [
+   "mbamservice",
+   "mcshield",
+   "mfemms",
+   "savservice",
+   "sentinelagent"
+  ],
+  "fltmc_unload_driver": [
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "fltmc_unload_driver_sysmon": [
+   "sysmon"
+  ],
+  "forfiles_child_process_masquerading": [
+   ":\\windows\\system32\\",
+   ":\\windows\\syswow64\\"
+  ],
+  "gpg4win_susp_location": [
+   ":\\perflogs\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "gup_susp_child_process": [
+   "bitsadmin",
+   "certutil",
+   "regsvr32",
+   "rundll32"
+  ],
+  "hh_susp_execution": [
+   "\\appdata\\local\\temp\\",
+   "\\windows\\temp\\"
+  ],
+  "hktl_cobaltstrike_bloopers_modules": [
+   "invoke-kerberoast",
+   "invoke-nightmare",
+   "invoke-sharefinder",
+   "invoke-userhunter"
+  ],
+  "hktl_cobaltstrike_load_by_rundll32": [
+   "rundll32"
+  ],
+  "hktl_covenant": [
+   "hidden"
+  ],
+  "hktl_crackmapexec_execution": [
+   "mssql"
+  ],
+  "hktl_crackmapexec_patterns": [
+   "\\windows\\temp\\",
+   "authori",
+   "autori"
+  ],
+  "hktl_impacket_lateral_movement": [
+   "\\wmiprvse.exe"
+  ],
+  "hktl_invoke_obfuscation_via_compress": [
+   "new-object"
+  ],
+  "hktl_invoke_obfuscation_via_use_mhsta": [
+   "mshta"
+  ],
+  "hktl_meterpreter_getsystem": [
+   "rundll32"
+  ],
+  "hktl_mimikatz_command_line": [
+   "dpapi::",
+   "kerberos::",
+   "lsadump::",
+   "privilege::",
+   "rpc::"
+  ],
+  "hktl_netexec": [
+   "mssql"
+  ],
+  "hktl_powersploit_empire_default_schtasks": [
+   "/create",
+   "\\powershell.exe",
+   "\\pwsh.exe"
+  ],
+  "hktl_relay_attacks_tools": [
+   "invoke-tater"
+  ],
+  "hktl_sharpwsus_wsuspendu_execution": [
+   "create",
+   "delete"
+  ],
+  "hktl_zipexec": [
+   "/delete"
+  ],
+  "iexpress_susp_execution": [
+   ":\\programdata\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "iis_appcmd_http_logging": [
+   "config"
+  ],
+  "iis_appcmd_susp_rewrite_rule": [
+   "config"
+  ],
+  "iis_logs_deletion": [
+   "erase",
+   "rmdir"
+  ],
+  "imagingdevices_unusual_parents": [
+   "\\wmiprvse.exe"
+  ],
+  "logman_disable_eventlog": [
+   "delete"
+  ],
+  "lolbin_manage_bde": [
+   "\\cscript.exe",
+   "\\wscript.exe"
+  ],
+  "lolbin_pester": [
+   "\\powershell.exe",
+   "\\pwsh.exe"
+  ],
+  "mofcomp_execution": [
+   "\\contacts\\",
+   "\\cscript.exe",
+   "\\favorites\\",
+   "\\favourites\\",
+   "\\pictures\\"
+  ],
+  "msdt_susp_parent": [
+   "\\cscript.exe",
+   "\\mshta.exe",
+   "\\powershell.exe",
+   "\\pwsh.exe",
+   "\\regsvr32.exe"
+  ],
+  "mshta_susp_child_processes": [
+   "\\mshta.exe"
+  ],
+  "mshta_susp_pattern": [
+   "\\cscript.exe",
+   "\\powershell.exe",
+   "\\pwsh.exe",
+   "\\regsvr32.exe",
+   "\\rundll32.exe"
+  ],
+  "msiexec_embedding": [
+   "\\dismfodinstall.cmd"
+  ],
+  "msiexec_install_quiet": [
+   "\\appdata\\local\\temp\\",
+   "s-1-16-16384",
+   "system"
+  ],
+  "mssql_veaam_susp_child_processes": [
+   "bypass",
+   "cscript",
+   "mshta",
+   "regsvr32",
+   "rundll32"
+  ],
+  "mstsc_run_local_rdp_file_susp_location": [
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "net_share_unmount": [
+   "/delete"
+  ],
+  "net_stop_service": [
+   "related-id"
+  ],
+  "net_user_add_never_expire": [
+   "related-id"
+  ],
+  "netsh_fw_allow_program_in_susp_location": [
+   ":\\users\\public\\",
+   ":\\windows\\temp\\"
+  ],
+  "netsh_fw_delete_rule": [
+   "\\dropbox.exe",
+   "\\instup.exe",
+   "delete"
+  ],
+  "netsh_fw_rules_discovery": [
+   "config"
+  ],
+  "nslookup_poweshell_download": [
+   "\\powershell.exe",
+   "\\pwsh.exe"
+  ],
+  "odbcconf_exec_susp_locations": [
+   ":\\perflogs\\",
+   ":\\programdata\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "pdqdeploy_runner_susp_children": [
+   "-decode",
+   "-w hidden"
+  ],
+  "powershell_base64_encoded_cmd_patterns": [
+   "-enco",
+   "\\gc_worker.exe",
+   "c:\\packages\\plugins\\microsoft.guestconfiguration.configurationforwindows\\"
+  ],
+  "powershell_base64_hidden_flag": [
+   "hidden"
+  ],
+  "powershell_cl_mutexverifiers": [
+   "\\appdata\\local\\temp\\",
+   "\\powershell.exe",
+   "\\pwsh.exe",
+   "\\windows\\temp\\"
+  ],
+  "powershell_create_service": [
+   "related-id"
+  ],
+  "powershell_disable_defender_av_security_monitoring": [
+   "config",
+   "delete",
+   "start=disabled",
+   "windefend"
+  ],
+  "powershell_download_dll": [
+   "invoke-restmethod",
+   "invoke-webrequest"
+  ],
+  "powershell_download_susp_file_sharing_domains": [
+   ".downloadfile(",
+   ".downloadstring(",
+   "invoke-webrequest"
+  ],
+  "powershell_exec_data_file": [
+   "invoke-expression"
+  ],
+  "powershell_iex_patterns": [
+   "| iex"
+  ],
+  "powershell_import_cert_susp_locations": [
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "powershell_invoke_webrequest_direct_ip": [
+   "invoke-restmethod",
+   "invoke-webrequest"
+  ],
+  "powershell_invoke_webrequest_download": [
+   "\\temp\\",
+   "invoke-webrequest"
+  ],
+  "powershell_run_script_from_ads": [
+   "\\powershell.exe",
+   "\\pwsh.exe"
+  ],
+  "powershell_sam_access": [
+   "copy-item"
+  ],
+  "powershell_script_engine_parent": [
+   "\\cscript.exe",
+   "\\wscript.exe"
+  ],
+  "powershell_script_exec_from_temp_folder": [
+   "\\temporary internet",
+   "c:\\windows\\system32\\msiexec.exe",
+   "c:\\windows\\syswow64\\msiexec.exe"
+  ],
+  "powershell_shadowcopy_deletion": [
+   ".delete()"
+  ],
+  "powershell_snapins_hafnium": [
+   "c:\\windows\\system32\\msiexec.exe"
+  ],
+  "powershell_stop_service": [
+   "stop-service",
+   "related-id"
+  ],
+  "powershell_susp_parameter_variation": [
+   "-enco"
+  ],
+  "powershell_susp_parent_process": [
+   "\\mshta.exe",
+   "\\regsvr32.exe",
+   "\\rundll32.exe",
+   "tomcat",
+   "windows powershell"
+  ],
+  "powershell_xor_commandline": [
+   "windows powershell"
+  ],
+  "pua_pingcastle_script_parent": [
+   ":\\perflogs\\",
+   ":\\users\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\contacts\\"
+  ],
+  "pua_rclone_execution": [
+   "config"
+  ],
+  "python_inline_command_execution": [
+   "\\appdata\\local\\programs\\microsoft vs code\\code.exe"
+  ],
+  "reg_delete_safeboot": [
+   "delete"
+  ],
+  "reg_delete_services": [
+   "delete"
+  ],
+  "reg_enable_windows_recall": [
+   "delete"
+  ],
+  "reg_import_from_suspicious_paths": [
+   "\\appdata\\local\\temp\\",
+   "related-id"
+  ],
+  "reg_software_discovery": [
+   "\\software\\"
+  ],
+  "regasm_regsvcs_uncommon_location_execution": [
+   "\\appdata\\local\\temp\\",
+   "\\windows\\temp\\"
+  ],
+  "regedit_import_keys_ads": [
+   ":[^ \\\\]",
+   "related-id"
+  ],
+  "regini_ads": [
+   ":[^ \\\\]"
+  ],
+  "regini_execution": [
+   ":[^ \\\\]"
+  ],
+  "registry_enumeration_for_credentials_cli": [
+   "export"
+  ],
+  "registry_export_of_thirdparty_creds": [
+   "export"
+  ],
+  "registry_set_unsecure_powershell_policy": [
+   "bypass",
+   "unrestricted",
+   "related-id"
+  ],
+  "regsvr32_susp_child_process": [
+   "\\regsvr32.exe"
+  ],
+  "regsvr32_susp_exec_path_1": [
+   ":\\programdata\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "regsvr32_susp_exec_path_2": [
+   ":\\perflogs\\",
+   "c:\\program files (x86)\\",
+   "c:\\program files\\"
+  ],
+  "regsvr32_susp_parent": [
+   "\\cscript.exe",
+   "\\mshta.exe",
+   "\\powershell.exe",
+   "\\pwsh.exe",
+   "\\wscript.exe"
+  ],
+  "renamed_rundll32_dllregisterserver": [
+   "related-id"
+  ],
+  "renamed_schtasks_execution": [
+   "/create",
+   "/delete"
+  ],
+  "rundll32_advpack_obfuscated_ordinal_call": [
+   "rundll32"
+  ],
+  "rundll32_no_params": [
+   "\\rundll32.exe"
+  ],
+  "rundll32_obfuscated_ordinal_call": [
+   "rundll32"
+  ],
+  "rundll32_process_dump_via_comsvcs": [
+   "minidump",
+   "rundll32"
+  ],
+  "rundll32_setupapi_installhinfsection": [
+   "\\rundll32.exe"
+  ],
+  "rundll32_shell32_susp_execution": [
+   "\\temp\\"
+  ],
+  "rundll32_spawn_explorer": [
+   "\\rundll32.exe"
+  ],
+  "rundll32_susp_activity": [
+   "minidump"
+  ],
+  "rundll32_susp_shellexec_execution": [
+   "\\temp\\",
+   "regsvr32"
+  ],
+  "rundll32_susp_shellexec_ordinal_execution": [
+   "\\temp\\",
+   "regsvr32"
+  ],
+  "rundll32_susp_shimcache_flush": [
+   "rundll32"
+  ],
+  "rundll32_unc_path": [
+   "rundll32"
+  ],
+  "rundll32_uncommon_dll_extension": [
+   ":\\users\\"
+  ],
+  "rundll32_without_parameters": [
+   "rundll32"
+  ],
+  "sc_change_sevice_image_path_by_non_admin": [
+   "binpath",
+   "config"
+  ],
+  "sc_disable_service": [
+   "config"
+  ],
+  "sc_new_kernel_driver": [
+   "binpath",
+   "config",
+   "create"
+  ],
+  "sc_service_path_modification": [
+   "binpath",
+   "config",
+   "cscript",
+   "mshta",
+   "powershell"
+  ],
+  "sc_service_tamper_for_persistence": [
+   "config"
+  ],
+  "schtasks_appdata_local_system": [
+   "/create",
+   "\\appdata\\local\\temp\\",
+   "system"
+  ],
+  "schtasks_change": [
+   "\\temporary internet",
+   "\\windows\\temp\\",
+   "bitsadmin",
+   "certutil",
+   "cscript"
+  ],
+  "schtasks_creation_temp_folder": [
+   "/create",
+   "\\temp\\"
+  ],
+  "schtasks_curl_and_powershell_combo": [
+   "/create",
+   "powershell"
+  ],
+  "schtasks_delete": [
+   "/delete"
+  ],
+  "schtasks_delete_all": [
+   "/delete"
+  ],
+  "schtasks_env_folder": [
+   "/create",
+   "\\temp\\"
+  ],
+  "schtasks_folder_combos": [
+   "/create",
+   "powershell"
+  ],
+  "schtasks_guid_task_name": [
+   "/create"
+  ],
+  "schtasks_one_time_only_midnight_task": [
+   "cscript",
+   "powershell",
+   "wscript"
+  ],
+  "schtasks_openssh_tunnelling": [
+   "/create"
+  ],
+  "schtasks_powershell_persistence": [
+   "-noni",
+   "-w hidden"
+  ],
+  "schtasks_reg_loader": [
+   "/create"
+  ],
+  "schtasks_reg_loader_encoded": [
+   "/create"
+  ],
+  "schtasks_schedule_type": [
+   "system"
+  ],
+  "schtasks_schedule_type_system": [
+   "system"
+  ],
+  "schtasks_schedule_via_masqueraded_xml_file": [
+   "/create",
+   "\\rundll32.exe",
+   "s-1-16-16384",
+   "system"
+  ],
+  "schtasks_susp_pattern": [
+   "-decode",
+   "-w hidden",
+   "/create",
+   ":\\programdata\\",
+   ":\\users\\public\\"
+  ],
+  "schtasks_system": [
+   "/create",
+   "system"
+  ],
+  "schtasks_system_process": [
+   "/create",
+   "regsvr32",
+   "rundll32"
+  ],
+  "sdiagnhost_susp_child": [
+   "-noprofile"
+  ],
+  "spoolsv_susp_child_processes": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "squirrel_proxy_execution": [
+   ":\\users\\"
+  ],
+  "susp_abusing_debug_privilege": [
+   "authori",
+   "autori"
+  ],
+  "susp_alternate_data_streams": [
+   "export"
+  ],
+  "susp_always_install_elevated_windows_installer": [
+   "authori",
+   "autori",
+   "s-1-16-16384",
+   "system"
+  ],
+  "susp_appx_execution": [
+   "\\windowsterminal.exe"
+  ],
+  "susp_child_process_as_system_": [
+   "authori",
+   "autori",
+   "s-1-16-16384",
+   "system"
+  ],
+  "susp_copy_browser_data": [
+   "copy-item"
+  ],
+  "susp_copy_lateral_movement": [
+   "copy-item",
+   "related-id"
+  ],
+  "susp_copy_system_dir_lolbin": [
+   "\\cscript.exe",
+   "\\mshta.exe",
+   "\\rundll32.exe",
+   "\\wscript.exe",
+   "copy-item",
+   "related-id"
+  ],
+  "susp_data_exfiltration_via_cli": [
+   "invoke-restmethod",
+   "invoke-webrequest"
+  ],
+  "susp_disable_raccine": [
+   "/delete",
+   "delete"
+  ],
+  "susp_download_office_domain": [
+   ".downloadfile(",
+   ".downloadstring(",
+   "invoke-webrequest",
+   "start-bitstransfer"
+  ],
+  "susp_embed_exe_lnk": [
+   "powershell"
+  ],
+  "susp_eventlog_clear": [
+   "c:\\windows\\system32\\msiexec.exe",
+   "c:\\windows\\syswow64\\msiexec.exe"
+  ],
+  "susp_eventlog_content_recon": [
+   "windows powershell"
+  ],
+  "susp_filefix_execution_pattern": [
+   "bitsadmin",
+   "certutil",
+   "cscript",
+   "mshta",
+   "powershell"
+  ],
+  "susp_non_exe_image": [
+   ":\\windows\\temp\\"
+  ],
+  "susp_non_priv_reg_or_ps": [
+   "powershell"
+  ],
+  "susp_ntds": [
+   "/c copy",
+   "\\temp\\",
+   "powershell"
+  ],
+  "susp_obfuscated_ip_download": [
+   "invoke-restmethod",
+   "invoke-webrequest"
+  ],
+  "susp_powershell_execution_via_dll": [
+   "invoke-expression"
+  ],
+  "susp_script_exec_from_env_folder": [
+   "-w hidden",
+   ":\\perflogs\\",
+   ":\\users\\",
+   ":\\users\\public\\",
+   "\\contacts\\"
+  ],
+  "susp_service_creation": [
+   "create",
+   "cscript",
+   "mshta",
+   "powershell",
+   "rundll32"
+  ],
+  "susp_shadow_copies_creation": [
+   "create"
+  ],
+  "susp_shadow_copies_deletion": [
+   "delete"
+  ],
+  "susp_velociraptor_child_process": [
+   "invoke-webrequest"
+  ],
+  "svchost_masqueraded_execution": [
+   "related-id"
+  ],
+  "sysinternals_adexplorer_susp_execution": [
+   "\\windows\\temp\\"
+  ],
+  "sysinternals_procdump_lsass": [
+   "keyiso",
+   "samss"
+  ],
+  "sysinternals_psexesvc_as_system": [
+   "authori",
+   "autori"
+  ],
+  "sysinternals_psloglist": [
+   "system"
+  ],
+  "sysinternals_sysmon_uninstall": [
+   "system activity monitor"
+  ],
+  "taskmgr_localsystem": [
+   "authori",
+   "autori"
+  ],
+  "tpmvscmgr_add_virtual_smartcard": [
+   "create"
+  ],
+  "tscon_localsystem": [
+   "authori",
+   "autori"
+  ],
+  "tscon_rdp_session_hijacking": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_changepk_slui": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_cleanmgr": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_cmstp_com_object_access": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_computerdefaults": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_consent_comctl32": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_dismhost": [
+   "\\appdata\\local\\temp\\",
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_idiagnostic_profile": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_ieinstal": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_msconfig_gui": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_ntfs_reparse_point": [
+   "\\appdata\\local\\temp\\",
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_pkgmgr_dism": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_winsat": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_wmp": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "uac_bypass_wsreset_integrity_level": [
+   "s-1-16-16384",
+   "system"
+  ],
+  "vmware_toolbox_cmd_persistence_susp": [
+   ":\\perflogs\\",
+   ":\\windows\\temp\\"
+  ],
+  "vscode_child_processes_anomalies": [
+   "cscript",
+   "regsvr32",
+   "rundll32",
+   "wscript"
+  ],
+  "vshadow_exec": [
+   "-exec"
+  ],
+  "wab_unusual_parents": [
+   "\\wmiprvse.exe"
+  ],
+  "wbadmin_delete_all_backups": [
+   "delete"
+  ],
+  "wbadmin_delete_backups": [
+   "delete"
+  ],
+  "webshell_hacking": [
+   "-decode",
+   "-w hidden",
+   ".downloadfile(",
+   ".downloadstring(",
+   "/decode"
+  ],
+  "webshell_recon_commands_and_processes": [
+   "-w hidden"
+  ],
+  "werfault_lsass_shtinkering": [
+   "authori",
+   "autori"
+  ],
+  "wget_download_susp_locations": [
+   ":\\perflogs\\",
+   ":\\users\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\contacts\\"
+  ],
+  "whoami_execution_from_high_priv_process": [
+   "authori",
+   "autori"
+  ],
+  "whoami_parent_anomaly": [
+   "\\powershell.exe",
+   "\\pwsh.exe"
+  ],
+  "windows_terminal_susp_children": [
+   "\\windowsterminal.exe"
+  ],
+  "wmi_password_never_expire": [
+   "useraccount"
+  ],
+  "wmic_eventconsumer_creation": [
+   "create"
+  ],
+  "wmic_process_creation": [
+   "create"
+  ],
+  "wmic_recon_process": [
+   "create"
+  ],
+  "wmic_recon_service": [
+   "create",
+   "delete"
+  ],
+  "wmic_remote_execution": [
+   "127.0.0.1"
+  ],
+  "wmic_susp_execution_via_office_process": [
+   "create",
+   "cscript",
+   "mshta",
+   "regsvr32",
+   "rundll32"
+  ],
+  "wmic_susp_process_creation": [
+   "\\windows\\temp\\",
+   "bitsadmin",
+   "certutil",
+   "create",
+   "cscript"
+  ],
+  "wmic_uninstall_security_products": [
+   "antivirus",
+   "delete"
+  ],
+  "wmiprvse_spawning_process": [
+   "0x3e7",
+   "\\wmiprvse.exe",
+   "authori",
+   "autori"
+  ],
+  "wmiprvse_spawns_powershell": [
+   "\\wmiprvse.exe"
+  ],
+  "wmiprvse_susp_child_processes": [
+   "cscript",
+   "mshta",
+   "powershell",
+   "regsvr32",
+   "rundll32"
+  ],
+  "wscript_cscript_mshta_dropper": [
+   ":\\perflogs\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\",
+   "\\temporary internet"
+  ],
+  "wscript_cscript_susp_child_processes": [
+   "\\cscript.exe",
+   "\\wscript.exe",
+   "mshta",
+   "regsvr32",
+   "rundll32"
+  ],
+  "wuauclt_dll_loading": [
+   ":\\windows\\winsxs\\"
+  ],
+  "wusa_cab_files_extraction_from_susp_paths": [
+   ":\\perflogs\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ],
+  "wusa_susp_parent_execution": [
+   ":\\perflogs\\",
+   ":\\users\\",
+   ":\\users\\public\\",
+   ":\\windows\\temp\\",
+   "\\appdata\\local\\temp\\"
+  ]
+ },
+ "alan_disi": {
+  "7zip_exfil_dmp_files": [
+   "Description"
+  ],
+  "7zip_password_compression": [
+   "Description"
+  ],
+  "browsers_tor_execution": [
+   "Description",
+   "Product"
+  ],
+  "cloudflared_quicktunnel_execution": [
+   "Hashes"
+  ],
+  "conhost_legacy_option": [
+   "IntegrityLevel"
+  ],
+  "conhost_susp_child_process": [
+   "Provider_Name"
+  ],
+  "csi_execution": [
+   "Company"
+  ],
+  "dctask64_arbitrary_command_and_dll_execution": [
+   "Hashes"
+  ],
+  "gpg4win_decryption": [
+   "Description"
+  ],
+  "gpg4win_encryption": [
+   "Description"
+  ],
+  "gpg4win_portable_execution": [
+   "Description"
+  ],
+  "hktl_bloodhound_sharphound": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "hktl_certify": [
+   "Description"
+  ],
+  "hktl_certipy": [
+   "Description"
+  ],
+  "hktl_coercedpotato": [
+   "Hashes"
+  ],
+  "hktl_createminidump": [
+   "Hashes"
+  ],
+  "hktl_defendnot_execution": [
+   "Hashes"
+  ],
+  "hktl_doppelganger": [
+   "Hashes"
+  ],
+  "hktl_dumpert": [
+   "Hashes"
+  ],
+  "hktl_edr_freeze": [
+   "Hashes"
+  ],
+  "hktl_edrsilencer": [
+   "Description"
+  ],
+  "hktl_execution_via_imphashes": [
+   "Hashes"
+  ],
+  "hktl_execution_via_pe_metadata": [
+   "Company"
+  ],
+  "hktl_gmer": [
+   "Hashes"
+  ],
+  "hktl_handlekatz": [
+   "Hashes"
+  ],
+  "hktl_impersonate": [
+   "Hashes"
+  ],
+  "hktl_inveigh": [
+   "Description"
+  ],
+  "hktl_localpotato": [
+   "Hashes"
+  ],
+  "hktl_pchunter": [
+   "Description",
+   "Hashes"
+  ],
+  "hktl_rubeus": [
+   "Description"
+  ],
+  "hktl_safetykatz": [
+   "Description"
+  ],
+  "hktl_secutyxploded": [
+   "Company"
+  ],
+  "hktl_selectmyparent": [
+   "Description",
+   "Hashes"
+  ],
+  "hktl_sharp_chisel": [
+   "Product"
+  ],
+  "hktl_sharpersist": [
+   "Product"
+  ],
+  "hktl_sharpevtmute": [
+   "Description"
+  ],
+  "hktl_sharpldapwhoami": [
+   "Product"
+  ],
+  "hktl_sharpup": [
+   "Description"
+  ],
+  "hktl_silenttrinity_stager": [
+   "Description"
+  ],
+  "hktl_stracciatella_execution": [
+   "Description",
+   "Hashes"
+  ],
+  "hktl_sysmoneop": [
+   "Hashes"
+  ],
+  "hktl_uacme": [
+   "Company",
+   "Description",
+   "Hashes",
+   "Product"
+  ],
+  "hktl_wce": [
+   "Hashes"
+  ],
+  "hktl_wsass": [
+   "Hashes"
+  ],
+  "lolbin_ie4uinit": [
+   "CurrentDirectory"
+  ],
+  "lolbin_mpiexec": [
+   "Hashes"
+  ],
+  "lolbin_tracker": [
+   "Description"
+  ],
+  "mpcmdrun_download_arbitrary_file": [
+   "Description"
+  ],
+  "offlinescannershell_mpclient_sideloading": [
+   "CurrentDirectory"
+  ],
+  "pdqdeploy_execution": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "plink_port_forwarding": [
+   "Description"
+  ],
+  "pua_3proxy_execution": [
+   "Description"
+  ],
+  "pua_adfind_execution": [
+   "Hashes"
+  ],
+  "pua_advanced_ip_scanner": [
+   "Description"
+  ],
+  "pua_advanced_port_scanner": [
+   "Description"
+  ],
+  "pua_crassus": [
+   "Description"
+  ],
+  "pua_csexec": [
+   "Description"
+  ],
+  "pua_defendercheck": [
+   "Description"
+  ],
+  "pua_frp": [
+   "Hashes"
+  ],
+  "pua_iox": [
+   "Hashes"
+  ],
+  "pua_memprocfs": [
+   "Description"
+  ],
+  "pua_mouselock_execution": [
+   "Company",
+   "Product"
+  ],
+  "pua_netscan": [
+   "Description",
+   "Product"
+  ],
+  "pua_nimgrab": [
+   "Hashes"
+  ],
+  "pua_nimscan": [
+   "Hashes"
+  ],
+  "pua_nps": [
+   "Hashes"
+  ],
+  "pua_pingcastle": [
+   "Hashes",
+   "Product"
+  ],
+  "pua_process_hacker": [
+   "Description",
+   "Hashes",
+   "Product"
+  ],
+  "pua_radmin": [
+   "Description",
+   "Product"
+  ],
+  "pua_rcedit_execution": [
+   "Description",
+   "Product"
+  ],
+  "pua_seatbelt": [
+   "Description"
+  ],
+  "pua_system_informer": [
+   "Description",
+   "Hashes",
+   "Product"
+  ],
+  "pua_webbrowserpassview": [
+   "Description"
+  ],
+  "pua_wsudo_susp_execution": [
+   "Description"
+  ],
+  "rar_susp_greedy_compression": [
+   "Description"
+  ],
+  "registry_privilege_escalation_via_service_key": [
+   "IntegrityLevel"
+  ],
+  "remote_access_tools_anydesk": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "remote_access_tools_anydesk_revoked_cert": [
+   "Company",
+   "Description",
+   "FileVersion",
+   "Product"
+  ],
+  "remote_access_tools_anydesk_susp_exec": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "remote_access_tools_gotoopener": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "remote_access_tools_logmein": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "remote_access_tools_netsupport": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "remote_access_tools_netsupport_susp_exec": [
+   "Hashes",
+   "Product"
+  ],
+  "remote_access_tools_rurat_non_default_location": [
+   "Product"
+  ],
+  "remote_access_tools_screenconnect": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "remote_access_tools_ultraviewer": [
+   "Company",
+   "Product"
+  ],
+  "renamed_adfind": [
+   "Hashes"
+  ],
+  "renamed_autohotkey": [
+   "Description",
+   "Product"
+  ],
+  "renamed_autoit": [
+   "Hashes"
+  ],
+  "renamed_cloudflared": [
+   "Hashes"
+  ],
+  "renamed_curl": [
+   "Description"
+  ],
+  "renamed_dctask64": [
+   "Hashes"
+  ],
+  "renamed_jusched": [
+   "Description"
+  ],
+  "renamed_netsupport_rat": [
+   "Hashes",
+   "Product"
+  ],
+  "renamed_office_processes": [
+   "Description"
+  ],
+  "renamed_paexec": [
+   "Description",
+   "Hashes",
+   "Product"
+  ],
+  "renamed_rurat": [
+   "Product"
+  ],
+  "renamed_sysinternals_debugview": [
+   "Product"
+  ],
+  "runonce_execution": [
+   "Description"
+  ],
+  "security_susp_node_js_execution": [
+   "Product"
+  ],
+  "setspn_spn_enumeration": [
+   "Description"
+  ],
+  "sqlite_chromium_profile_data": [
+   "Product"
+  ],
+  "sqlite_firefox_gecko_profile_data": [
+   "Product"
+  ],
+  "ssh_proxy_execution": [
+   "Hashes",
+   "Product"
+  ],
+  "susp_cross_user_process_spawn": [
+   "ParentUser"
+  ],
+  "susp_file_characteristics": [
+   "Company",
+   "Description",
+   "FileVersion",
+   "Product"
+  ],
+  "susp_inline_node_js_execution": [
+   "Product"
+  ],
+  "susp_lolbin_exec_from_non_c_drive": [
+   "CurrentDirectory"
+  ],
+  "susp_ntfs_short_name_path_use_image": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "sysinternals_accesschk_check_permissions": [
+   "Description",
+   "Product"
+  ],
+  "sysinternals_adexplorer_execution": [
+   "Description",
+   "Product"
+  ],
+  "sysinternals_tools_masquerading": [
+   "Company",
+   "Product"
+  ],
+  "uac_bypass_sdclt": [
+   "IntegrityLevel"
+  ],
+  "ultravnc": [
+   "Company",
+   "Description",
+   "Product"
+  ],
+  "winrar_exfil_dmp_files": [
+   "Description"
+  ],
+  "winrar_uncommon_folder_execution": [
+   "Description"
+  ],
+  "wmic_recon_system_info_uncommon": [
+   "Description"
+  ],
+  "wmic_squiblytwo_bypass": [
+   "Hashes"
+  ],
+  "wmic_xsl_script_processing": [
+   "Hashes"
+  ],
+  "wsl_windows_binaries_execution": [
+   "CurrentDirectory"
+  ]
+ },
+ "egitim_kurallari": [
+  "acccheckconsole_execution",
+  "addinutil_uncommon_child_process",
+  "addinutil_uncommon_cmdline",
+  "addinutil_uncommon_dir_exec",
+  "adplus_memory_dump",
+  "agentexecutor_potential_abuse",
+  "agentexecutor_susp_usage",
+  "amsi_registry_tampering",
+  "appvlp_uncommon_child_process",
+  "arcsoc_susp_child_process",
+  "aspnet_compiler_exectuion",
+  "aspnet_compiler_susp_child_process",
+  "at_interactive_execution",
+  "atbroker_uncommon_ats_execution",
+  "attrib_hiding_files",
+  "auditpol_nt_resource_kit_usage",
+  "auditpol_susp_execution",
+  "autologger_session_registry_modification",
+  "baaupdate_susp_child_process",
+  "bash_command_execution",
+  "bash_file_execution",
+  "bcdedit_boot_conf_tamper",
+  "bginfo_suspicious_child_process",
+  "bginfo_uncommon_child_process",
+  "bitlockertogo_execution",
+  "browsers_chromium_headless_debugging",
+  "browsers_chromium_headless_file_download",
+  "browsers_chromium_load_extension",
+  "browsers_chromium_mockbin_abuse",
+  "browsers_inline_file_download",
+  "browsers_remote_debugging",
+  "calc_uncommon_exec",
+  "cdb_arbitrary_command_execution",
+  "certmgr_certificate_installation",
+  "certoc_download",
+  "certoc_download_direct_ip",
+  "certoc_load_dll",
+  "certreq_download",
+  "certutil_certificate_installation",
+  "certutil_encode",
+  "certutil_encode_susp_extensions",
+  "certutil_export_pfx",
+  "certutil_ntlm_coercion",
+  "chcp_codepage_lookup",
+  "chcp_codepage_switch",
+  "cipher_overwrite_deleted_data",
+  "citrix_trolleyexpress_procdump",
+  "clip_execution",
+  "cloudflared_portable_execution",
+  "cloudflared_tunnel_cleanup",
+  "cloudflared_tunnel_run",
+  "cmd_assoc_execution",
+  "cmd_assoc_tamper_exe_file_association",
+  "cmd_copy_dmp_from_share",
+  "cmd_curl_download_exec_combo",
+  "cmd_dosfuscation",
+  "cmd_http_appdata",
+  "cmd_mklink_osk_cmd",
+  "cmd_mklink_shadow_copies_access_symlink",
+  "cmd_net_use_and_exec_combo",
+  "cmd_no_space_execution",
+  "cmd_ntdllpipe_redirect",
+  "cmd_path_traversal",
+  "cmd_ping_del_combined_execution",
+  "cmd_redirection_susp_folder",
+  "cmd_shadowcopy_access",
+  "cmd_stdin_redirect",
+  "cmd_sticky_key_like_backdoor_execution",
+  "cmd_sticky_keys_replace",
+  "cmd_type_arbitrary_file_download",
+  "cmdkey_adding_generic_creds",
+  "cmdkey_recon",
+  "cmdl32_arbitrary_file_download",
+  "cmstp_execution_by_creation",
+  "configsecuritypolicy_download_file",
+  "conhost_path_traversal",
+  "conhost_susp_winshell_child_process",
+  "create_new_dmsasvc_account",
+  "createdump_lolbin_execution",
+  "csvde_export",
+  "curl_cookie_hijacking",
+  "curl_custom_user_agent",
+  "curl_download_direct_ip_exec",
+  "curl_download_direct_ip_susp_extensions",
+  "curl_download_susp_file_sharing_domains",
+  "curl_insecure_connection",
+  "curl_local_file_read",
+  "curl_ntlm_hash_leak_attempt",
+  "curl_upload_file_sharing_websites",
+  "customshellhost_susp_exec",
+  "defaultpack_uncommon_child_process",
+  "defender_default_action_modified",
+  "defender_remove_context_menu",
+  "desktopimgdownldr_remote_file_download",
+  "desktopimgdownldr_susp_execution",
+  "devcon_disable_vmci_driver",
+  "device_credential_deployment",
+  "deviceenroller_dll_sideloading",
+  "devinit_lolbin_usage",
+  "dfsvc_suspicious_child_processes",
+  "dirlister_execution",
+  "discovery_via_reg_queries",
+  "diskshadow_child_process_susp",
+  "diskshadow_script_mode_susp_ext",
+  "dism_enable_powershell_web_access_feature",
+  "dism_remove",
+  "dll_sideload_vmware_xfer",
+  "dllhost_no_cli_execution",
+  "dns_exfiltration_tools_execution",
+  "dns_susp_child_process",
+  "dnscmd_discovery",
+  "dnscmd_install_new_server_level_plugin_dll",
+  "dnx_execute_csharp_code",
+  "dotnet_arbitrary_dll_csproj_execution",
+  "dotnet_trace_lolbin_execution",
+  "dotnetdump_memory_dump",
+  "dsacls_abuse_permissions",
+  "dsacls_password_spray",
+  "dsquery_domain_trust_discovery",
+  "dtrace_kernel_dump",
+  "dump64_defender_av_bypass_rename",
+  "dumpminitool_execution",
+  "dumpminitool_susp_execution",
+  "dxcap_arbitrary_binary_execution",
+  "esentutl_params",
+  "esentutl_sensitive_file_copy",
+  "esentutl_webcache",
+  "event_logging_disable_via_key_minint",
+  "eventvwr_susp_child_process",
+  "explorer_break_process_tree",
+  "explorer_nouaccheck",
+  "findstr_download",
+  "findstr_gpp_passwords",
+  "findstr_recon_everyone",
+  "findstr_recon_pipe_output",
+  "findstr_subfolder_search",
+  "finger_execution",
+  "format_uncommon_filesystem_load",
+  "fsi_fsharp_code_execution",
+  "fsutil_drive_enumeration",
+  "fsutil_symlinkevaluation",
+  "fsutil_usage",
+  "ftp_arbitrary_command_execution",
+  "gfxdownloadwrapper_arbitrary_file_download",
+  "git_susp_clone",
+  "github_self_hosted_runner",
+  "googleupdate_susp_child_process",
+  "gpresult_execution",
+  "gup_download",
+  "gup_suspicious_execution",
+  "hh_chm_execution",
+  "hh_chm_remote_download_or_execution",
+  "hh_html_help_susp_child_process",
+  "hktl_adcspwn",
+  "hktl_c3_rundll32_pattern",
+  "hktl_cobaltstrike_bloopers_cmd",
+  "hktl_cobaltstrike_process_patterns",
+  "hktl_crackmapexec_execution_patterns",
+  "hktl_crackmapexec_powershell_obfuscation",
+  "hktl_dinjector",
+  "hktl_empire_powershell_launch",
+  "hktl_empire_powershell_uac_bypass",
+  "hktl_evil_winrm",
+  "hktl_goldendmsa",
+  "hktl_hashcat",
+  "hktl_htran_or_natbypass",
+  "hktl_hydra",
+  "hktl_impacket_tools",
+  "hktl_invoke_obfuscation_obfuscated_iex_commandline",
+  "hktl_invoke_obfuscation_stdin",
+  "hktl_invoke_obfuscation_var",
+  "hktl_invoke_obfuscation_via_stdin",
+  "hktl_invoke_obfuscation_via_use_clip",
+  "hktl_invoke_obfuscation_via_var",
+  "hktl_jlaive_batch_execution",
+  "hktl_koadic",
+  "hktl_krbrelay",
+  "hktl_krbrelay_remote",
+  "hktl_krbrelayup",
+  "hktl_lazagne",
+  "hktl_powertool",
+  "hktl_purplesharp_indicators",
+  "hktl_pypykatz",
+  "hktl_quarks_pwdump",
+  "hktl_redmimicry_winnti_playbook",
+  "hktl_sharp_dpapi_execution",
+  "hktl_sharp_impersonation",
+  "hktl_sharp_ldap_monitor",
+  "hktl_sharpmove",
+  "hktl_sharpsuccessor_execution",
+  "hktl_sliver_c2_execution_pattern",
+  "hktl_soaphound_execution",
+  "hktl_trufflesnout",
+  "hktl_winpeas",
+  "hktl_wmiexec_default_powershell",
+  "hktl_xordump",
+  "hvci_registry_tampering",
+  "hwp_exploits",
+  "hxtsr_masquerading",
+  "icacls_deny",
+  "ieexec_download",
+  "iis_appcmd_service_account_password_dumped",
+  "iis_appcmd_susp_module_install",
+  "iis_connection_strings_decryption",
+  "iis_susp_module_registration",
+  "ilasm_il_code_compilation",
+  "imewbdld_download",
+  "infdefaultinstall_execute_sct_scripts",
+  "installutil_download",
+  "instalutil_no_log_execution",
+  "java_keytool_susp_child_process",
+  "java_manageengine_susp_child_process",
+  "java_remote_debugging",
+  "java_susp_child_process",
+  "java_sysaidserver_susp_child_process",
+  "jsc_execution",
+  "kavremover_uncommon_execution",
+  "kd_execution",
+  "kerberos_coercion_via_dns_spn_spoofing",
+  "keyscrambler_susp_child_process",
+  "ksetup_password_change_computer",
+  "ksetup_password_change_user",
+  "ldifde_export",
+  "ldifde_file_load",
+  "link_uncommon_parent_process",
+  "lodctr_performance_counter_tampering",
+  "lolbin_data_exfiltration_by_using_datasvcutil",
+  "lolbin_diantz_ads",
+  "lolbin_diantz_remote_cab",
+  "lolbin_extrac32",
+  "lolbin_extrac32_ads",
+  "lolbin_gather_network_info",
+  "lolbin_gpscript",
+  "lolbin_launch_vsdevshell",
+  "lolbin_mavinject_process_injection",
+  "lolbin_openconsole",
+  "lolbin_openwith",
+  "lolbin_pcalua",
+  "lolbin_pcwrun_follina",
+  "lolbin_pcwutl",
+  "lolbin_pester_1",
+  "lolbin_printbrm",
+  "lolbin_pubprn",
+  "lolbin_rasautou_dll_execution",
+  "lolbin_register_app",
+  "lolbin_remote",
+  "lolbin_replace",
+  "lolbin_runexehelper",
+  "lolbin_runscripthelper",
+  "lolbin_scriptrunner",
+  "lolbin_settingsynchost",
+  "lolbin_sftp",
+  "lolbin_susp_driver_installed_by_pnputil",
+  "lolbin_susp_grpconv",
+  "lolbin_susp_sqldumper_activity",
+  "lolbin_syncappvpublishingserver_execute_psh",
+  "lolbin_syncappvpublishingserver_vbs_execute_psh",
+  "lolbin_ttdinject",
+  "lolbin_tttracer_mod_load",
+  "lolbin_unregmp2",
+  "lolbin_utilityfunctions",
+  "lolbin_visual_basic_compiler",
+  "lolbin_visualuiaverifynative",
+  "lolbin_vsiisexelauncher",
+  "lolbin_wfc",
+  "lolscript_register_app",
+  "lsa_ppl_protection_setting_modification_via_cli",
+  "lsass_process_clone",
+  "mftrace_child_process",
+  "mmc_default_domain_gpo_modification_via_gpme",
+  "mmc_rlo_abuse_pattern",
+  "mmc_susp_child_process",
+  "mode_codepage_russian",
+  "mpcmdrun_dll_sideload_defender",
+  "mpcmdrun_remove_windows_defender_definition",
+  "msbuild_susp_parent_process",
+  "msdt_answer_file_exec",
+  "msdt_arbitrary_command_execution",
+  "msdt_susp_cab_options",
+  "msedge_proxy_download",
+  "mshta_http",
+  "mshta_inline_vbscript",
+  "mshta_lethalhta_technique",
+  "mshta_susp_execution",
+  "msiexec_dll",
+  "msiexec_execute_dll",
+  "msiexec_install_remote",
+  "msiexec_masquerading",
+  "msiexec_web_install",
+  "msix_ai_stub_execution",
+  "msohtmed_download",
+  "msra_process_injection",
+  "mssql_sqlps_susp_execution",
+  "mssql_sqltoolsps_susp_execution",
+  "mssql_susp_child_process",
+  "mstsc_remote_connection",
+  "mstsc_run_local_rdp_file",
+  "mstsc_run_local_rpd_file_susp_parent",
+  "msxsl_execution",
+  "msxsl_remote_execution",
+  "net_groups_and_accounts_recon",
+  "net_use_mount_admin_share",
+  "net_use_mount_internet_share",
+  "net_use_mount_share",
+  "net_use_password_plaintext",
+  "net_user_default_accounts_manipulation",
+  "net_view_share_and_sessions_enum",
+  "netsh_fw_add_rule",
+  "netsh_fw_allow_rdp",
+  "netsh_fw_disable",
+  "netsh_fw_enable_group_rule",
+  "netsh_fw_set_rule",
+  "netsh_helper_dll_persistence",
+  "netsh_packet_capture",
+  "netsh_port_forwarding",
+  "netsh_port_forwarding_3389",
+  "netsh_wifi_credential_harvesting",
+  "nltest_execution",
+  "nltest_recon",
+  "node_abuse",
+  "node_adobe_creative_cloud_abuse",
+  "node_new_agent_skills_installed",
+  "notepad_local_passwd_discovery",
+  "nslookup_domain_discovery",
+  "ntdsutil_susp_usage",
+  "ntdsutil_usage",
+  "odbcconf_driver_install",
+  "odbcconf_driver_install_susp",
+  "odbcconf_register_dll_regsvr",
+  "odbcconf_register_dll_regsvr_susp",
+  "odbcconf_response_file",
+  "odbcconf_response_file_susp",
+  "odbcconf_uncommon_child_process",
+  "office_arbitrary_cli_download",
+  "office_excel_dcom_lateral_movement",
+  "office_exec_from_trusted_locations",
+  "office_onenote_embedded_script_execution",
+  "office_onenote_susp_child_processes",
+  "office_outlook_enable_unsafe_client_mail_rules",
+  "office_outlook_execution_from_temp",
+  "office_outlook_susp_child_processes",
+  "office_outlook_susp_child_processes_remote",
+  "office_spawn_exe_from_users_directory",
+  "office_susp_child_processes",
+  "office_winword_dll_load",
+  "perl_inline_command_execution",
+  "php_inline_command_execution",
+  "ping_hex_ip",
+  "pktmon_execution",
+  "plink_susp_tunneling",
+  "powercfg_execution",
+  "powershell_aadinternals_cmdlets_execution",
+  "powershell_active_directory_module_dll_import",
+  "powershell_add_windows_capability",
+  "powershell_adsi_create_user",
+  "powershell_amsi_null_bits_bypass",
+  "powershell_applocker_policy_discovery_via_get_applockerpolicy",
+  "powershell_audio_capture",
+  "powershell_base64_encoded_cmd",
+  "powershell_base64_encoded_obfusc",
+  "powershell_base64_frombase64string",
+  "powershell_base64_iex",
+  "powershell_base64_mppreference",
+  "powershell_base64_reflection_assembly_load",
+  "powershell_base64_reflection_assembly_load_obfusc",
+  "powershell_base64_wmi_classes",
+  "powershell_cl_loadassembly",
+  "powershell_cmdlet_invocation_via_exported_commands_array_index",
+  "powershell_cmdline_reversed_strings",
+  "powershell_cmdline_special_characters",
+  "powershell_comobject_msi",
+  "powershell_comobject_msi_remote",
+  "powershell_computer_discovery_get_adcomputer",
+  "powershell_console_history_file_access",
+  "powershell_decode_gzip",
+  "powershell_decrypt_pattern",
+  "powershell_defender_disable_feature",
+  "powershell_defender_exclusion",
+  "powershell_disable_firewall",
+  "powershell_disable_ie_features",
+  "powershell_downgrade_attack",
+  "powershell_download_com_cradles",
+  "powershell_download_cradle_obfuscated",
+  "powershell_dsinternals_cmdlets",
+  "powershell_email_exfil",
+  "powershell_enable_susp_windows_optional_feature",
+  "powershell_encoding_patterns",
+  "powershell_export_certificate",
+  "powershell_frombase64string",
+  "powershell_frombase64string_archive",
+  "powershell_get_clipboard",
+  "powershell_get_localgroup_member_recon",
+  "powershell_getprocess_lsass",
+  "powershell_hide_services_via_set_service",
+  "powershell_import_module_susp_dirs",
+  "powershell_install_unsigned_appx_packages",
+  "powershell_kerberos_kerberos_ticket_request_via_cli",
+  "powershell_mailboxexport_share",
+  "powershell_msexchange_transport_agent",
+  "powershell_obfuscation_via_utf8",
+  "powershell_public_folder",
+  "powershell_remotefxvgpudisablement_abuse",
+  "powershell_remove_mppreference",
+  "powershell_reverse_shell_connection",
+  "powershell_run_script_from_input_stream",
+  "powershell_service_dacl_modification_set_service",
+  "powershell_set_acl",
+  "powershell_set_acl_susp_location",
+  "powershell_set_service_disabled",
+  "powershell_susp_ps_appdata",
+  "powershell_token_obfuscation",
+  "powershell_uninstall_defender_feature",
+  "powershell_user_discovery_get_aduser",
+  "powershell_webclient_casing",
+  "powershell_x509enrollment",
+  "powershell_zip_compress",
+  "presentationhost_download",
+  "presentationhost_uncommon_location_exec",
+  "pressanykey_lolbin_execution",
+  "print_dump_sensitive_files",
+  "print_remote_file_copy",
+  "protocolhandler_download",
+  "provlaunch_potential_abuse",
+  "provlaunch_susp_child_process",
+  "psr_capture_screenshots",
+  "pua_adfind_enumeration",
+  "pua_adfind_susp_usage",
+  "pua_advancedrun",
+  "pua_advancedrun_priv_user",
+  "pua_chisel",
+  "pua_cleanwipe",
+  "pua_ditsnap",
+  "pua_kdu_driver_tool",
+  "pua_netcat",
+  "pua_ngrok",
+  "pua_nircmd_as_system",
+  "pua_nmap_zenmap",
+  "pua_nsudo",
+  "pua_runxcmd",
+  "pua_trufflehog",
+  "python_adidnsdump",
+  "python_base64_encoded_execution",
+  "python_pty_spawn",
+  "qemu_suspicious_execution",
+  "query_session_exfil",
+  "quickassist_execution",
+  "rar_compress_data",
+  "rar_compression_with_password",
+  "rasdial_execution",
+  "rdp_enable_or_disable_via_win32_terminalservicesetting_wmi_class",
+  "rdrleakdiag_process_dumping",
+  "reagentc_disable_windows_recovery_environment",
+  "reg_add_run_key",
+  "reg_add_safeboot",
+  "reg_bitlocker",
+  "reg_credential_access_via_password_filter",
+  "reg_defender_exclusion",
+  "reg_delete_runmru",
+  "reg_desktop_background_change",
+  "reg_direct_asep_registry_keys_modification",
+  "reg_disable_defender_wmi_autologger",
+  "reg_disable_sec_services",
+  "reg_enumeration_for_credentials_in_registry",
+  "reg_internal_tools_setting_tampering",
+  "reg_lsa_disable_restricted_admin",
+  "reg_machineguid",
+  "reg_modify_group_policy_settings",
+  "reg_nolmhash",
+  "reg_query_registry",
+  "reg_rdp_keys_tamper",
+  "reg_screensaver",
+  "reg_service_imagepath_change",
+  "reg_susp_paths",
+  "reg_system_language_discovery",
+  "reg_system_restore_modification",
+  "reg_volsnap_disable",
+  "reg_windows_defender_tamper",
+  "reg_write_protect_for_storage_disabled",
+  "regasm_no_flag_or_dll_execution",
+  "regasm_regsvcs_uncommon_extension_execution",
+  "regedit_export_critical_keys",
+  "regedit_export_keys",
+  "regedit_trustedinstaller",
+  "registry_cimprovider_dll_load",
+  "registry_ie_security_zone_protocol_defaults_downgrade",
+  "registry_install_reg_debugger_backdoor",
+  "registry_logon_script",
+  "registry_new_network_provider",
+  "registry_office_disable_python_security_warnings",
+  "registry_provlaunch_provisioning_command",
+  "registry_special_accounts_hide_user",
+  "registry_typed_paths_persistence",
+  "regsvr32_flags_anomaly",
+  "regsvr32_http_ip_pattern",
+  "regsvr32_network_pattern",
+  "regsvr32_remote_share",
+  "regsvr32_susp_extensions",
+  "regsvr32_uncommon_extension",
+  "remote_access_tools_anydesk_piped_password_via_cli",
+  "remote_access_tools_anydesk_silent_install",
+  "remote_access_tools_meshagent_arguments",
+  "remote_access_tools_meshagent_exec",
+  "remote_access_tools_renamed_meshagent_execution",
+  "remote_access_tools_screenconnect_installation_cli_param",
+  "remote_access_tools_screenconnect_remote_execution",
+  "remote_access_tools_screenconnect_remote_execution_susp",
+  "remote_access_tools_screenconnect_webshell",
+  "remote_access_tools_simple_help",
+  "remote_access_tools_tacticalrmm_agent_registration_via_cli",
+  "remote_access_tools_teamviewer_incoming_connection",
+  "remote_time_discovery",
+  "renamed_boinc",
+  "renamed_browsercore",
+  "renamed_createdump",
+  "renamed_ftp",
+  "renamed_gpg4win",
+  "renamed_mavinject",
+  "renamed_megasync",
+  "renamed_msdt",
+  "renamed_msteams",
+  "renamed_nircmd",
+  "renamed_pingcastle",
+  "renamed_plink",
+  "renamed_pressanykey",
+  "renamed_sysinternals_psexec_service",
+  "renamed_sysinternals_sdelete",
+  "renamed_vmnat",
+  "renamed_whoami",
+  "rpcping_credential_capture",
+  "ruby_inline_command_execution",
+  "rundll32_ads_stored_dll_execution",
+  "rundll32_inline_vbs",
+  "rundll32_installscreensaver",
+  "rundll32_keymgr",
+  "rundll32_mshtml_runhtmlapplication",
+  "rundll32_ntlmrelay",
+  "rundll32_parent_explorer",
+  "rundll32_registered_com_objects",
+  "rundll32_run_locations",
+  "rundll32_shelldispatch_potential_abuse",
+  "rundll32_susp_execution_with_image_extension",
+  "rundll32_sys",
+  "rundll32_udl_exec",
+  "rundll32_user32_dll",
+  "rundll32_webdav_client_execution",
+  "rundll32_webdav_client_susp_execution",
+  "sc_sdset_allow_service_changes",
+  "sc_sdset_deny_service_access",
+  "sc_sdset_hide_sevices",
+  "sc_sdset_modification",
+  "schtasks_disable",
+  "schtasks_persistence_windows_telemetry",
+  "scrcons_susp_child_process",
+  "sdbinst_shim_persistence",
+  "sdbinst_susp_extension",
+  "sdclt_child_process",
+  "secedit_execution",
+  "servu_susp_child_process",
+  "setres_uncommon_child_process",
+  "setup16_custom_lst_execution",
+  "sftp_proxy_command_execution",
+  "shutdown_execution",
+  "shutdown_logoff",
+  "sigverif_uncommon_child_process",
+  "sndvol_susp_child_processes",
+  "soundrecorder_audio_capture",
+  "speechruntime_child_process",
+  "splwow64_cli_anomaly",
+  "sqlcmd_veeam_dump",
+  "squirrel_download",
+  "ssh_port_forward",
+  "ssh_rdp_tunneling",
+  "ssm_agent_abuse",
+  "stordiag_susp_child_process",
+  "susp_16bit_application",
+  "susp_add_user_local_admin_group",
+  "susp_add_user_privileged_group",
+  "susp_add_user_remote_desktop_group",
+  "susp_arbitrary_shell_execution_via_settingcontent",
+  "susp_archiver_iso_phishing",
+  "susp_automated_collection",
+  "susp_bad_opsec_sacrificial_processes",
+  "susp_cli_obfuscation_escape_char",
+  "susp_cli_obfuscation_unicode_img",
+  "susp_clickfix_filefix_execution",
+  "susp_clickfix_filefix_whitespace_padding",
+  "susp_cmd_for_loop_execution_with_recursive_directory_search",
+  "susp_commandline_path_traversal_evasion",
+  "susp_crypto_mining_monero",
+  "susp_double_extension",
+  "susp_double_extension_parent",
+  "susp_dumpstack_log_evasion",
+  "susp_elavated_msi_spawned_shell",
+  "susp_electron_app_children",
+  "susp_electron_execution_proxy",
+  "susp_emoji_usage_in_cli_1",
+  "susp_emoji_usage_in_cli_2",
+  "susp_emoji_usage_in_cli_3",
+  "susp_emoji_usage_in_cli_4",
+  "susp_etw_trace_evasion",
+  "susp_execution_path",
+  "susp_gather_network_info_execution",
+  "susp_hidden_dir_index_allocation",
+  "susp_hiding_malware_in_fonts_folder",
+  "susp_homoglyph_cyrillic_lookalikes",
+  "susp_image_missing",
+  "susp_inline_base64_mz_header",
+  "susp_inline_win_api_access",
+  "susp_jwt_token_search",
+  "susp_lnk_exec_hidden_cmd",
+  "susp_lsass_dmp_cli_keywords",
+  "susp_ms_appinstaller_download",
+  "susp_network_command",
+  "susp_network_scan_loop",
+  "susp_network_sniffing",
+  "susp_no_image_name",
+  "susp_nteventlogfile_usage",
+  "susp_ntfs_short_name_use_cli",
+  "susp_ntfs_short_name_use_image",
+  "susp_obfuscated_ip_via_cli",
+  "susp_parents",
+  "susp_priv_escalation_via_named_pipe",
+  "susp_private_keys_recon",
+  "susp_privilege_escalation_cli_patterns",
+  "susp_proc_wrong_parent",
+  "susp_recon",
+  "susp_recycle_bin_fake_execution",
+  "susp_redirect_local_admin_share",
+  "susp_registry_modification_of_ms_setting_protocol_handler",
+  "susp_remote_desktop_tunneling",
+  "susp_right_to_left_override",
+  "susp_script_interpretor_spawn_credential_scanner",
+  "susp_sensitive_file_access_shadowcopy",
+  "susp_service_dir",
+  "susp_sysnative",
+  "susp_sysvol_access",
+  "susp_task_folder_evasion",
+  "susp_use_of_te_bin",
+  "susp_use_of_vsjitdebugger_bin",
+  "susp_userinit_child",
+  "susp_whoami_as_param",
+  "susp_workfolders",
+  "svchost_execution_with_no_cli_flags",
+  "svchost_termserv_proc_spawn",
+  "svchost_uncommon_command_line_flags",
+  "svchost_uncommon_parent_process",
+  "sysinternals_eula_accepted",
+  "sysinternals_livekd_execution",
+  "sysinternals_livekd_kernel_memory_dump",
+  "sysinternals_procdump",
+  "sysinternals_procdump_evasion",
+  "sysinternals_psexec_execution",
+  "sysinternals_psexec_paexec_escalate_system",
+  "sysinternals_psexec_remote_execution",
+  "sysinternals_psexesvc",
+  "sysinternals_psservice",
+  "sysinternals_pssuspend_execution",
+  "sysinternals_pssuspend_susp_execution",
+  "sysinternals_sdelete",
+  "sysinternals_susp_psexec_paexec_flags",
+  "sysprep_appdata",
+  "systeminfo_execution",
+  "systemsettingsadminflows_defender_disable",
+  "systemsettingsadminflows_turn_on_dev_features",
+  "takeown_recursive_own",
+  "tapinstall_execution",
+  "tar_extraction",
+  "taskkill_sep",
+  "tasklist_module_enumeration",
+  "taskmgr_susp_child_process",
+  "teams_suspicious_command_line_cred_access",
+  "tscon_rdp_redirect",
+  "uac_bypass_cmstp",
+  "uac_bypass_eventvwr_recentviews",
+  "uac_bypass_fodhelper",
+  "uac_bypass_hijacking_firwall_snap_in",
+  "uac_bypass_icmluautil",
+  "uac_bypass_trustedpath",
+  "uac_bypass_wsreset",
+  "ultravnc_susp_execution",
+  "uninstall_crowdstrike_falcon",
+  "user_shell_folders_registry_modification",
+  "userinit_uncommon_child_processes",
+  "vaultcmd_list_creds",
+  "vbscript_registry_modification",
+  "verclsid_runs_com",
+  "virtualbox_execution",
+  "virtualbox_vboxdrvinst_execution",
+  "vmware_toolbox_cmd_persistence",
+  "vmware_vmtoolsd_susp_child_process",
+  "vscode_tunnel_execution",
+  "vscode_tunnel_remote_shell_",
+  "vscode_tunnel_renamed_execution",
+  "vscode_tunnel_service_install",
+  "vsdiagnostics_execution_proxy",
+  "vslsagent_agentextensionpath_load",
+  "vulnerable_driver_blocklist_registry_tampering",
+  "w32tm",
+  "wab_execution_from_non_default_location",
+  "wbadmin_dump_sensitive_files",
+  "wbadmin_restore_file",
+  "webdav_lnk_execution",
+  "webshell_chopper",
+  "webshell_susp_process_spawned_from_webserver",
+  "werfault_reflect_debugger_exec",
+  "werfaultsecure_abuse",
+  "wermgr_susp_child_process",
+  "wget_download_susp_file_sharing_domains",
+  "where_browser_data_recon",
+  "whoami_all_execution",
+  "whoami_groups_discovery",
+  "whoami_output",
+  "whoami_priv_discovery",
+  "winget_add_custom_source",
+  "winget_add_insecure_custom_source",
+  "winget_add_susp_custom_source",
+  "winget_local_install_via_manifest",
+  "winrar_susp_child_process",
+  "winrm_awl_bypass",
+  "winrm_execution_via_scripting_api_winrm_vbs",
+  "winrm_remote_powershell_session_process",
+  "winrm_susp_child_process",
+  "winrs_local_command_execution",
+  "winrshost_command_execution",
+  "winzip_password_compression",
+  "wlrmdr_uncommon_child_process",
+  "wmi_backdoor_exchange_transport_agent",
+  "wmi_persistence_script_event_consumer",
+  "wmic_namespace_defender",
+  "wmic_recon_computersystem",
+  "wmic_recon_csproduct",
+  "wmic_recon_group",
+  "wmic_recon_hotfix",
+  "wmic_recon_product",
+  "wmic_recon_product_class",
+  "wmic_recon_unquoted_service_search",
+  "wmic_recon_volume",
+  "wmic_service_manipulation",
+  "wmic_service_startup_change",
+  "wmic_stdregprov_reg_enumeration",
+  "wmic_stdregprov_reg_modification",
+  "wmic_terminate_application",
+  "wmic_uninstall_application",
+  "wpbbin_potential_persistence",
+  "wscript_cscript_uncommon_extension_exec",
+  "wsl_binary_hijack_execution",
+  "wsl_child_processes_anomalies",
+  "wsl_installlocation_modification_via_cmdline",
+  "wsl_kali_linux_installation",
+  "wsl_masquerading",
+  "wuauclt_no_cli_flags_execution",
+  "xbootmgrsleep_uncommon_child_process",
+  "xwizard_execution_non_default_location",
+  "xwizard_runwizard_com_object_exec"
+ ],
+ "dogrulama_kurallari": [
+  "bcp_export_data",
+  "browsers_chromium_headless_exec",
+  "cmd_ping_copy_combined_execution",
+  "curl_insecure_proxy_or_doh",
+  "findstr_lnk",
+  "findstr_lsass",
+  "findstr_sysmon_discovery_via_default_altitude",
+  "forfiles_proxy_execution_",
+  "gup_arbitrary_binary_execution",
+  "hktl_hollowreaper",
+  "hktl_invoke_obfuscation_clip",
+  "hktl_winpwn",
+  "java_susp_child_process_2",
+  "lolbin_devtoolslauncher",
+  "lolbin_msdeploy",
+  "lolbin_pcwrun",
+  "mmc_mmc20_lateral_movement",
+  "mshta_javascript",
+  "mspub_download",
+  "mstsc_rdp_hijack_shadowing",
+  "net_start_service",
+  "powershell_amsi_init_failed_bypass",
+  "powershell_cl_invocation",
+  "powershell_cmdline_convertto_securestring",
+  "pua_nircmd",
+  "pua_restic",
+  "renamed_sysinternals_procdump",
+  "rundll32_susp_control_dll_load",
+  "sc_query_interesting_services",
+  "sqlcmd_veeam_db_recon",
+  "susp_browser_launch_from_document_reader_process",
+  "susp_etw_modification_cmdline",
+  "susp_weak_or_abused_passwords",
+  "tar_compression",
+  "wbadmin_restore_sensitive_files",
+  "webshell_tool_recon",
+  "wermgr_susp_exec_location",
+  "wget_download_direct_ip",
+  "wsl_kali_linux_usage"
+ ]
+}

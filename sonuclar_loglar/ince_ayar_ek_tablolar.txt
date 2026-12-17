@@ -1,0 +1,51 @@
+============================== fp_fn_tablosu.py ==============================
+GRUP TABLOSU: grup | kosul | model | gecerli/deneme | baslangic TP FP FN -> duzeltilmis TP FP FN (gecerli ciktilarin toplami)
+  gercek_hata      amac           Phi-LoRA  18/18    267    6   81  ->   261    9   87
+  gercek_hata      geri_bildirim  Phi-LoRA  17/18    251    6   81  ->   241  540   91
+  kontrollu_bozma  amac           Phi-LoRA 134/135   681 3403  561  ->   668 1635  574
+  kontrollu_bozma  geri_bildirim  Phi-LoRA 132/135   671 3086  556  ->   683 1905  544
+  gercek_hata      amac           Llama-LoRA  18/18    267    6   81  ->   199    6  149
+  gercek_hata      geri_bildirim  Llama-LoRA  18/18    267    6   81  ->   261    4   87
+  kontrollu_bozma  amac           Llama-LoRA 135/135   684 3408  561  ->   822 1364  423
+  kontrollu_bozma  geri_bildirim  Llama-LoRA 135/135   684 3408  561  ->   820 1396  425
+
+GERCEK HATA, KURAL BAZINDA: kural | baslangic TP/FP/FN | model kosul: her tekrarin TP/FP/FN (x = gecersiz)
+  cmd_del_execution  baslangic (3, 0, 1)
+    Llama-LoRA amac           3/0/1  1/0/3  3/0/1
+    Llama-LoRA geri_bildirim  3/0/1  3/0/1  3/0/1
+    Phi-LoRA amac           3/0/1  3/3/1  0/0/4
+    Phi-LoRA geri_bildirim  0/0/4  0/0/4  3/3/1
+  csc_susp_dynamic_compilation  baslangic (63, 0, 26)
+    Llama-LoRA amac           0/0/89  63/0/26  63/0/26
+    Llama-LoRA geri_bildirim  63/0/26  63/0/26  63/0/26
+    Phi-LoRA amac           63/0/26  63/0/26  63/0/26
+    Phi-LoRA geri_bildirim  63/0/26  63/0/26  63/0/26
+  powershell_download_iex  baslangic (3, 0, 0)
+    Llama-LoRA amac           3/0/0  3/0/0  0/0/3
+    Llama-LoRA geri_bildirim  3/0/0  0/0/3  3/0/0
+    Phi-LoRA amac           0/0/3  3/0/0  3/0/0
+    Phi-LoRA geri_bildirim  0/0/3  3/0/0  3/0/0
+  powershell_encode  baslangic (16, 0, 0)
+    Llama-LoRA amac           16/0/0  16/0/0  16/0/0
+    Llama-LoRA geri_bildirim  16/0/0  16/0/0  16/0/0
+    Phi-LoRA amac           16/0/0  16/0/0  16/0/0
+    Phi-LoRA geri_bildirim  x  16/0/0  16/0/0
+  regedit_import_keys  baslangic (1, 0, 0)
+    Llama-LoRA amac           1/0/0  1/0/0  1/0/0
+    Llama-LoRA geri_bildirim  1/0/0  1/0/0  0/0/1
+    Phi-LoRA amac           1/0/0  1/0/0  1/0/0
+    Phi-LoRA geri_bildirim  1/0/0  0/0/1  1/0/0
+  susp_local_system_owner_account_discovery  baslangic (3, 2, 0)
+    Llama-LoRA amac           3/2/0  3/2/0  3/2/0
+    Llama-LoRA geri_bildirim  3/2/0  3/2/0  1/0/2
+    Phi-LoRA amac           3/2/0  3/2/0  3/2/0
+    Phi-LoRA geri_bildirim  3/2/0  3/2/0  3/533/0
+
+============================== hata_turleri.py ==============================
+== Phi-LoRA
+  duzeltme (model cagrisi=629): gecerli 541 (%86), detection/condition eksik 36 (%6), JSON/duzenleme bicimi 25 (%4), duzenleme listesi: olmayan secim/alan 25 (%4), diger 2 (%0)
+  uretim (model cagrisi=399): gecerli 173 (%43), diger 117 (%29), YAML sozdizimi 70 (%18), detection/condition eksik 20 (%5), yinelenen anahtar 18 (%5), pySigma/donusturme 1 (%0)
+== Llama-LoRA
+  duzeltme (model cagrisi=536): gecerli 513 (%96), duzenleme listesi: olmayan secim/alan 15 (%3), detection/condition eksik 7 (%1), JSON/duzenleme bicimi 1 (%0)
+  uretim (model cagrisi=233): gecerli 221 (%95), YAML sozdizimi 6 (%3), detection/condition eksik 3 (%1), yinelenen anahtar 3 (%1)
+

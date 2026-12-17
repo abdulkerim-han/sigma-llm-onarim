@@ -1,0 +1,115 @@
+
+net_user_add: 1 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=0.67
+   2023-02-21 duze=1.00(4, 0, 0) dogr=1.00(4, 0, 0) test=0.67(2, 2, 0) | feat: multiple fixes and updates
+
+regedit_import_keys: 7 eski surum | bugunku F1 duzeltme=0.00 dogrulama=1.00 test=1.00
+   2021-09-07 duze=nan(0, 0, 0) dogr=1.00(9, 0, 0) test=1.00(1, 0, 0) | Various fixes
+   2022-02-15 duze=nan(0, 0, 0) dogr=1.00(9, 0, 0) test=1.00(1, 0, 0) | fix: several FPs against a fresh installed Windows
+   2022-07-07 duze=nan(0, 0, 0) dogr=1.00(9, 0, 0) test=1.00(1, 0, 0) | Reference Update [Batch 1]
+   2022-12-31 duze=0.00(0, 6, 0) dogr=1.00(9, 0, 0) test=1.00(1, 0, 0) | fix: remove unneeded backslash escape in character
+   2023-02-03 duze=0.00(0, 6, 0) dogr=1.00(9, 0, 0) test=1.00(1, 0, 0) | Update proc_creation_win_regedit_import_keys.yml
+   2024-03-15 duze=0.00(0, 6, 0) dogr=1.00(9, 0, 0) test=1.00(1, 0, 0) | Merge PR #4767 from @frack113 - Update additional 
+   2025-08-28 duze=0.00(0, 6, 0) dogr=1.00(9, 0, 0) test=1.00(1, 0, 0) | Merge PR #5630 from @phantinuss - Revert "chore: i
+
+schtasks_creation: 5 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=1.00
+   2021-07-01 duze=1.00(3, 0, 0) dogr=1.00(5, 0, 0) test=1.00(5, 0, 0) | Merging upstream updates
+   2021-08-26 duze=1.00(3, 0, 0) dogr=1.00(5, 0, 0) test=1.00(5, 0, 0) | Update win_susp_schtask_creation.yml
+   2022-05-27 duze=1.00(3, 0, 0) dogr=1.00(5, 0, 0) test=1.00(5, 0, 0) | chore: harmonization of generic 'nt system' user c
+   2024-01-29 duze=1.00(3, 0, 0) dogr=1.00(5, 0, 0) test=1.00(5, 0, 0) | Merge PR #4681 from @nasbench - Add Missing Ref & 
+   2025-11-10 duze=1.00(3, 0, 0) dogr=1.00(5, 0, 0) test=1.00(5, 0, 0) | Merge PR #5598 from @swachchhanda000 - filter FPs 
+
+sc_stop_service: 0 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=1.00
+
+powershell_encode: 7 eski surum | bugunku F1 duzeltme=0.99 dogrulama=1.00 test=1.00
+   2022-01-02 duze=0.02(1, 0, 101) dogr=0.00(0, 0, 17) test=0.00(0, 0, 16) | Update win_pc_susp_powershell_encode.yml
+   2022-01-02 duze=0.58(42, 2, 60) dogr=0.52(6, 0, 11) test=0.61(7, 0, 9) | fix detection
+   2022-02-10 duze=0.98(101, 3, 1) dogr=1.00(17, 0, 0) test=1.00(16, 0, 0) | fix: several FPs against a fresh installed Windows
+   2022-05-10 duze=0.99(102, 3, 0) dogr=1.00(17, 0, 0) test=1.00(16, 0, 0) | chore: test rules: reactivate single value list ch
+   2022-07-14 duze=0.99(102, 3, 0) dogr=1.00(17, 0, 0) test=1.00(16, 0, 0) | New Rules + Update
+   2022-09-26 duze=0.99(102, 3, 0) dogr=1.00(17, 0, 0) test=1.00(16, 0, 0) | fix: FPs with Azure hosts
+   2023-01-06 duze=0.99(102, 3, 0) dogr=1.00(17, 0, 0) test=1.00(16, 0, 0) | feat: updates and enhancements
+
+powershell_base64_invoke: 0 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=1.00
+
+powershell_set_policies_to_unsecure_level: 4 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=1.00
+   2022-02-23 duze=0.94(51, 3, 3) dogr=1.00(11, 0, 0) test=1.00(10, 0, 0) | fix: reduce level, many legitimate usages expected
+   2022-09-10 duze=0.96(54, 4, 0) dogr=1.00(11, 0, 0) test=0.95(9, 0, 1) | fix: fixing multiple FPs with the use of VSCode
+   2023-12-21 duze=0.95(52, 4, 2) dogr=0.90(9, 0, 2) test=0.95(9, 0, 1) | Merge PR #4577 from @nasbench - Multiple Fixes & U
+   2025-10-09 duze=1.00(54, 0, 0) dogr=1.00(11, 0, 0) test=1.00(10, 0, 0) | Merge PR #5679 from @swachchhanda000 - chore: upda
+
+sysinternals_sysmon_config_update: 3 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=0.00
+   2024-03-15 duze=1.00(2, 0, 0) dogr=1.00(1, 0, 0) test=0.00(0, 1, 0) | Merge PR #4767 from @frack113 - Update additional 
+   2025-08-28 duze=1.00(2, 0, 0) dogr=1.00(1, 0, 0) test=0.00(0, 1, 0) | Merge PR #5630 from @phantinuss - Revert "chore: i
+   2026-07-01 duze=1.00(2, 0, 0) dogr=1.00(1, 0, 0) test=0.00(0, 1, 0) | Merge PR #6090 from @einlamye - Add ARM64 variants
+
+susp_local_system_owner_account_discovery: 9 eski surum | bugunku F1 duzeltme=0.86 dogrulama=0.36 test=0.75
+   2020-02-24 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | fix FP on rmdir matching dir
+   2020-03-01 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | Fixed rules that likely will cause false negatives
+   2021-07-06 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | Updated ART reference links from .yaml to .md and 
+   2022-05-10 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | chore: test rules: reactivate single value list ch
+   2022-06-12 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | refactor: one more space char
+   2022-06-12 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | Update proc_creation_win_local_system_owner_accoun
+   2022-06-12 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | Update Cmdkey
+   2023-01-04 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | feat: updates and enhancements
+   2025-10-20 duze=0.86(12, 4, 0) dogr=0.36(2, 6, 1) test=0.75(3, 2, 0) | Merge PR #5622 from @swachchhanda000 - fix duplica
+
+powershell_download_iex: 6 eski surum | bugunku F1 duzeltme=0.78 dogrulama=1.00 test=1.00
+   2022-03-24 duze=0.62(4, 0, 5) dogr=1.00(2, 0, 0) test=1.00(3, 0, 0) | refactor: more powershell loader rules
+   2022-09-02 duze=0.62(5, 2, 4) dogr=1.00(2, 0, 0) test=1.00(3, 0, 0) | Update proc_creation_win_susp_powershell_download_
+   2022-09-02 duze=0.62(5, 2, 4) dogr=1.00(2, 0, 0) test=1.00(3, 0, 0) | Update proc_creation_win_susp_powershell_download_
+   2023-01-06 duze=0.62(5, 2, 4) dogr=1.00(2, 0, 0) test=1.00(3, 0, 0) | feat: updates and enhancements
+   2023-05-05 duze=0.71(6, 2, 3) dogr=1.00(2, 0, 0) test=1.00(3, 0, 0) | feat: updates and new rules related to fin7
+   2025-07-28 duze=0.71(6, 2, 3) dogr=1.00(2, 0, 0) test=1.00(3, 0, 0) | Merge PR #5534 from @swachchhanda000 - update Powe
+
+cmd_del_execution: 8 eski surum | bugunku F1 duzeltme=0.73 dogrulama=0.67 test=0.86
+   2022-01-16 duze=0.00(0, 0, 7) dogr=0.00(0, 0, 12) test=0.00(0, 0, 4) | Fix CommandLine
+   2022-08-20 duze=0.60(3, 0, 4) dogr=0.67(6, 0, 6) test=0.33(1, 1, 3) | update 20220820
+   2023-02-27 duze=0.44(2, 0, 5) dogr=0.29(2, 0, 10) test=0.33(1, 1, 3) | feat: update del related detection (#4046)
+   2023-02-27 duze=0.60(3, 0, 4) dogr=0.29(2, 0, 10) test=0.33(1, 1, 3) | feat: update del related detection (#4046)
+   2023-03-07 duze=0.25(1, 0, 6) dogr=0.15(1, 0, 11) test=0.00(0, 0, 4) | fix: add missing modified date
+   2024-02-26 duze=0.73(4, 0, 3) dogr=0.67(6, 0, 6) test=0.86(3, 0, 1) | Merge PR #4728 from @qasimqlf - Update multiple ru
+   2024-03-11 duze=0.73(4, 0, 3) dogr=0.67(6, 0, 6) test=0.86(3, 0, 1) | Merge PR #4752 from @frack113 - Update rules to us
+   2025-08-28 duze=0.73(4, 0, 3) dogr=0.67(6, 0, 6) test=0.86(3, 0, 1) | Merge PR #5630 from @phantinuss - Revert "chore: i
+
+sc_create_service: 2 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=1.00
+   2023-02-21 duze=1.00(19, 0, 0) dogr=1.00(1, 0, 0) test=1.00(1, 0, 0) | feat: multiple fixes and updates
+   2025-09-22 duze=1.00(19, 0, 0) dogr=1.00(1, 0, 0) test=1.00(1, 0, 0) | Merge PR #5639 from @swachchhanda000 - Fix some mo
+
+certutil_download: 1 eski surum | bugunku F1 duzeltme=1.00 dogrulama=nan test=1.00
+   2025-12-03 duze=1.00(1, 0, 0) dogr=nan(0, 0, 0) test=0.95(10, 0, 1) | Merge PR #5785 from @RiqTam - Update Certutil down
+
+bitsadmin_download: 8 eski surum | bugunku F1 duzeltme=1.00 dogrulama=nan test=1.00
+   2019-12-06 duze=0.00(0, 0, 2) dogr=nan(0, 0, 0) test=0.00(0, 0, 3) | rule: fixed and extended bitsadmin rule
+   2021-07-01 duze=1.00(2, 0, 0) dogr=nan(0, 0, 0) test=0.80(2, 0, 1) | Merging upstream updates
+   2021-07-16 duze=1.00(2, 0, 0) dogr=nan(0, 0, 0) test=0.80(2, 0, 1) | More suspicious flag fot bitsadmin execution
+   2022-05-10 duze=1.00(2, 0, 0) dogr=nan(0, 0, 0) test=1.00(3, 0, 0) | chore: test rules: reactivate single value list ch
+   2022-11-14 duze=1.00(2, 0, 0) dogr=nan(0, 0, 0) test=1.00(3, 0, 0) | feat: add missing `OriginalFileName` field
+   2023-02-07 duze=1.00(2, 0, 0) dogr=nan(0, 0, 0) test=1.00(3, 0, 0) | chore: minor stylistic changes to `selection` name
+   2023-02-15 duze=1.00(2, 0, 0) dogr=nan(0, 0, 0) test=1.00(3, 0, 0) | fix: remove unrelated bitsadmin selection
+   2023-02-15 duze=1.00(2, 0, 0) dogr=nan(0, 0, 0) test=1.00(3, 0, 0) | feat: update bitsadmin rules and other
+
+csc_susp_dynamic_compilation: 12 eski surum | bugunku F1 duzeltme=0.93 dogrulama=1.00 test=0.83
+   2019-12-17 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | rule: updating csc.exe rule
+   2019-12-17 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | rule: improved csc.exe rule
+   2020-11-28 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | Update win_susp_csc_folder.yml
+   2021-02-01 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | fix: FPs
+   2021-07-01 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | Merging upstream updates
+   2021-11-26 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | fix: FPs
+   2022-10-28 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | order yaml
+   2022-10-28 duze=1.00(422, 0, 0) dogr=1.00(99, 0, 0) test=1.00(89, 0, 0) | order yaml
+   2023-11-06 duze=0.93(365, 0, 57) dogr=1.00(99, 0, 0) test=0.83(63, 0, 26) | Merge PR #4522 from @X-Junior - updating multiple 
+   2024-04-09 duze=0.93(365, 0, 57) dogr=1.00(99, 0, 0) test=0.83(63, 0, 26) | Merge PR #4805 from @phantinuss - fix: FP with cho
+   2024-05-27 duze=0.93(365, 0, 57) dogr=1.00(99, 0, 0) test=0.83(63, 0, 26) | Merge PR #4860 from @CR-OfirTal - Fix a typo in th
+   2026-04-28 duze=0.93(365, 0, 57) dogr=1.00(99, 0, 0) test=0.83(63, 0, 26) | Merge PR #5898 from @FlorianBracq - Set groups in 
+
+hostname_execution: 0 eski surum | bugunku F1 duzeltme=1.00 dogrulama=1.00 test=1.00
+
+reg_dumping_sensitive_hives: 6 eski surum | bugunku F1 duzeltme=1.00 dogrulama=nan test=1.00
+   2021-07-01 duze=0.00(0, 0, 5) dogr=nan(0, 0, 0) test=0.00(0, 0, 1) | Merging upstream updates
+   2021-07-24 duze=0.00(0, 0, 5) dogr=nan(0, 0, 0) test=0.00(0, 0, 1) | Update win_grabbing_sensitive_hives_via_reg.yml
+   2021-07-24 duze=0.00(0, 0, 5) dogr=nan(0, 0, 0) test=0.00(0, 0, 1) | cover evasions from unicode substitutions
+   2022-07-11 duze=0.00(0, 0, 5) dogr=nan(0, 0, 0) test=0.00(0, 0, 1) | Update Ref+Selection 2
+   2023-02-04 duze=0.00(0, 0, 5) dogr=nan(0, 0, 0) test=0.00(0, 0, 1) | feat: additional updates and fixes
+   2026-11-13 duze=1.00(5, 0, 0) dogr=nan(0, 0, 0) test=1.00(1, 0, 0) | Merge PR #6509 from @redsand - Fix mismatching log
+
+TOPLAM {'farkli surum': 79, 'testte dusuk F1': 18, 'herhangi bolumde dusuk F1': 26, 'en az bir uygun surumu olan kural': 7, 'calismayan surum': 7}

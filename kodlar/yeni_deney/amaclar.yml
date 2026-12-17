@@ -1,0 +1,54 @@
+# BENIOKU: Modele verilen tespit amaclari (Ingilizce, K-05). kodlar/yeniden_olcum/hedef_tanimlari.yml'deki
+# hedef ve kapsam disi tanimlarinin ozeti; kuralin tespit degerlerini (bayrak, dizgi listesi) saymaz.
+net_user_add: >-
+  Detect creation of a new user account with the Windows net utility (net.exe or net1.exe).
+  Adding an existing account to a group, listing, changing or deleting accounts is out of scope.
+regedit_import_keys: >-
+  Detect the registry editor (regedit.exe) importing registry keys from a file into the registry.
+  Exporting the registry to a file, or opening the editor without arguments, is out of scope.
+schtasks_creation: >-
+  Detect creation of a scheduled task with schtasks.exe by a user account. Deleting, running, changing or
+  querying tasks, and tasks created by system accounts (NT AUTHORITY), are out of scope.
+sc_stop_service: >-
+  Detect a Windows service being stopped with the service control utility (sc.exe).
+  Other sc.exe subcommands are out of scope.
+powershell_encode: >-
+  Detect PowerShell (powershell.exe or pwsh.exe) being launched with an encoded command parameter that carries
+  a Base64 payload. PowerShell runs without an encoded command, and other programs, are out of scope.
+powershell_base64_invoke: >-
+  Detect PowerShell command lines that contain a Base64-encoded payload which decodes to a call of an Invoke-
+  cmdlet. Base64 payloads without an Invoke- call are out of scope.
+powershell_set_policies_to_unsecure_level: >-
+  Detect PowerShell setting its script execution policy to Bypass or Unrestricted, either with the
+  -ExecutionPolicy parameter or with Set-ExecutionPolicy in the command line. Other policy levels are out of scope.
+sysinternals_sysmon_config_update: >-
+  Detect the Sysmon configuration being updated with Sysmon.exe or Sysmon64.exe and a configuration file
+  argument. Running Sysmon with -c and no argument (which only prints the current configuration), installing or
+  uninstalling Sysmon are out of scope.
+# ---- K-30: kapsam genisletme (13.11.2026)
+susp_local_system_owner_account_discovery: >-
+  Detect operating system utilities being used to list or view local user accounts, the current user or logged-on
+  sessions. Commands that create, delete or modify accounts, and domain queries, are out of scope.
+powershell_download_iex: >-
+  Detect PowerShell download-and-execute cradles: a PowerShell command line that downloads remote content and runs
+  it in memory with Invoke-Expression (IEX). Only downloading to a file, or only running IEX, is out of scope.
+cmd_del_execution: >-
+  Detect files being deleted with the built-in del or erase command of the Windows command shell (cmd.exe).
+  Other deletion methods (rmdir, PowerShell Remove-Item) are out of scope.
+sc_create_service: >-
+  Detect a new Windows service being created with the service control utility (sc.exe), locally or on a remote
+  host. Other sc.exe subcommands (config, start, stop, delete, query) are out of scope.
+certutil_download: >-
+  Detect certutil.exe being used to download a file from a remote URL. Other certutil uses such as encoding,
+  decoding, certificate store or database operations are out of scope.
+bitsadmin_download: >-
+  Detect bitsadmin.exe being used to download a file from a remote URL. BITS job management commands that do not
+  download anything are out of scope.
+csc_susp_dynamic_compilation: >-
+  Detect the C# compiler (csc.exe) compiling code on the fly from a temporary or user-writable folder.
+  Ordinary software builds from other folders are out of scope.
+hostname_execution: >-
+  Detect the hostname utility being executed to obtain the computer name. Other programs are out of scope.
+reg_dumping_sensitive_hives: >-
+  Detect reg.exe saving or exporting the sensitive SAM, SYSTEM or SECURITY registry hives to a file.
+  Querying, adding or deleting registry values, and exporting other keys, are out of scope.

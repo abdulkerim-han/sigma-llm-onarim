@@ -1,0 +1,16 @@
+{
+ "kok": ".",
+ "model": "phi4-mini-sigma",
+ "tekrar": 1,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 1,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "devam": null,
+ "ozet": null
+}

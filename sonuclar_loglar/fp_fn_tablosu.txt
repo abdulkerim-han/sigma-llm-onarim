@@ -1,0 +1,57 @@
+﻿GRUP TABLOSU: grup | kosul | model | gecerli/deneme | baslangic TP FP FN -> duzeltilmis TP FP FN (gecerli ciktilarin toplami)
+  gercek_hata      amac           Llama    6/18     89    0   28  ->    86    0   31
+  gercek_hata      geri_bildirim  Llama   12/18    251    2   81  ->    76  643  256
+  kontrollu_bozma  amac           Llama   73/135   497 1434  242  ->   358 1965  381
+  kontrollu_bozma  geri_bildirim  Llama   69/135   349 1971  216  ->   310 1808  255
+  gercek_hata      amac           Phi      5/18    148    2   52  ->    79    0  121
+  gercek_hata      geri_bildirim  Phi      0/18      0    0    0  ->     0    0    0
+  kontrollu_bozma  amac           Phi     35/135   146  325   80  ->    92  630  134
+  kontrollu_bozma  geri_bildirim  Phi     31/135   280  636  178  ->   277 1714  181
+  gercek_hata      amac           Gemma    6/18     42    2    0  ->    42    2    0
+  gercek_hata      geri_bildirim  Gemma    0/18      0    0    0  ->     0    0    0
+  kontrollu_bozma  amac           Gemma   49/135   145 1385  122  ->   135 1122  132
+  kontrollu_bozma  geri_bildirim  Gemma    5/135    26  107    2  ->    14  114   14
+
+GERCEK HATA, KURAL BAZINDA: kural | baslangic TP/FP/FN | model kosul: her tekrarin TP/FP/FN (x = gecersiz)
+  cmd_del_execution  baslangic (3, 0, 1)
+    Gemma  amac           x  x  x
+    Gemma  geri_bildirim  x  x  x
+    Llama  amac           4/0/0  0/0/4  x
+    Llama  geri_bildirim  3/0/1  4/0/0  3/36/1
+    Phi    amac           x  x  x
+    Phi    geri_bildirim  x  x  x
+  csc_susp_dynamic_compilation  baslangic (63, 0, 26)
+    Gemma  amac           x  x  x
+    Gemma  geri_bildirim  x  x  x
+    Llama  amac           x  63/0/26  x
+    Llama  geri_bildirim  63/0/26  0/0/89  0/0/89
+    Phi    amac           0/0/89  63/0/26  x
+    Phi    geri_bildirim  x  x  x
+  powershell_download_iex  baslangic (3, 0, 0)
+    Gemma  amac           x  3/0/0  3/0/0
+    Gemma  geri_bildirim  x  x  x
+    Llama  amac           3/0/0  x  x
+    Llama  geri_bildirim  x  x  x
+    Phi    amac           x  x  0/0/3
+    Phi    geri_bildirim  x  x  x
+  powershell_encode  baslangic (16, 0, 0)
+    Gemma  amac           16/0/0  x  16/0/0
+    Gemma  geri_bildirim  x  x  x
+    Llama  amac           x  x  15/0/1
+    Llama  geri_bildirim  1/0/15  0/0/16  0/0/16
+    Phi    amac           16/0/0  x  x
+    Phi    geri_bildirim  x  x  x
+  regedit_import_keys  baslangic (1, 0, 0)
+    Gemma  amac           1/0/0  x  x
+    Gemma  geri_bildirim  x  x  x
+    Llama  amac           x  x  1/0/0
+    Llama  geri_bildirim  0/0/1  0/606/1  x
+    Phi    amac           x  x  x
+    Phi    geri_bildirim  x  x  x
+  susp_local_system_owner_account_discovery  baslangic (3, 2, 0)
+    Gemma  amac           x  3/2/0  x
+    Gemma  geri_bildirim  x  x  x
+    Llama  amac           x  x  x
+    Llama  geri_bildirim  x  2/1/1  x
+    Phi    amac           x  x  0/0/3
+    Phi    geri_bildirim  x  x  x
