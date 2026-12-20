@@ -1,0 +1,17 @@
+{
+ "kok": ".",
+ "model": "gemma3:1b",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "gorevler": "veriler/kahin/gorevler_gercek_gecmis.json",
+ "devam": "/kaggle/working/olcum/yeni_deney_k53_gemma3_1b_g3",
+ "ozet": null
+}

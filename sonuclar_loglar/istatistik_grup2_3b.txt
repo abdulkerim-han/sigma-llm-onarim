@@ -1,0 +1,160 @@
+####################################################################################################
+# 2. TEST GRUBU: egitimde gorulmeyen kontrollu bozmalar (82 gorev, 16 kural, 3 tekrar; K-46)
+####################################################################################################
+Test destegi 0 olan kural (F1 ortalamalarina girmez, K-44 madde 2): yok
+
+model      kosul            gecerlilik  basl.  makroA  kazancA  makroB   makroG(n)  mikroA  kopya
+Llama      amac                130/246  0.207   0.239   +0.032   0.148   0.269(16)   0.155      0
+Llama      geri_bildirim       135/246  0.207   0.228   +0.021   0.128   0.198(16)   0.175     14
+Phi        amac                 72/246  0.207   0.184   -0.023   0.042   0.146(16)   0.115      0
+Phi        geri_bildirim        66/246  0.207   0.193   -0.014   0.028   0.114(16)   0.125     12
+Gemma      amac                117/246  0.207   0.193   -0.014   0.100   0.185(16)   0.139      0
+Gemma      geri_bildirim        26/246  0.207   0.206   -0.001   0.018   0.234(10)   0.142      2
+Llama-LoRA amac                246/246  0.207   0.232   +0.025   0.232   0.232(16)   0.161      0
+Llama-LoRA geri_bildirim       246/246  0.207   0.259   +0.052   0.259   0.259(16)   0.193      2
+Phi-LoRA   amac                245/246  0.207   0.202   -0.005   0.202   0.202(16)   0.164      0
+Phi-LoRA   geri_bildirim       243/246  0.207   0.220   +0.013   0.214   0.218(16)   0.162      3
+basl. = baslangic (bozuk) kuralin makro-F1; kazancA = makroA - basl. (ayni kurallar). kopya = gecerli ciktilarda ornek kopyalama sayisi.
+
+=== BIRINCIL (A: gecersiz duzeltme = baslangic kurali) ===
+-- ANA AILE (K-46 madde 6): LoRA - taban (4 test, Holm aile icinde)
+  Llama-LoRA - Llama: amac                       n=16 0.239->0.232 fark=-0.008 [-0.054; +0.039] (0 olmayan 16) r=-0.10 pW=0.7436 pIsaret=0.7581 Holm=0.9648
+  Llama-LoRA - Llama: geri_bildirim              n=16 0.228->0.259 fark=+0.031 [-0.022; +0.092] (0 olmayan 16) r=+0.26 pW=0.3755 pIsaret=0.3317 Holm=0.9648
+  Phi-LoRA - Phi: amac                           n=16 0.184->0.202 fark=+0.019 [-0.012; +0.049] (0 olmayan 14) r=+0.37 pW=0.2412 pIsaret=0.2715 Holm=0.9648
+  Phi-LoRA - Phi: geri_bildirim                  n=16 0.193->0.220 fark=+0.027 [-0.017; +0.070] (0 olmayan 16) r=+0.32 pW=0.2744 pIsaret=0.2516 Holm=0.9648
+-- ek a) taban modellerde kosul (geri_bildirim - amac) (3 test, Holm aile icinde)
+  Llama: geri_bildirim - amac                    n=16 0.239->0.228 fark=-0.012 [-0.052; +0.028] (0 olmayan 15) r=-0.13 pW=0.6788 pIsaret=0.5940 Holm=1.0000
+  Phi: geri_bildirim - amac                      n=16 0.184->0.193 fark=+0.009 [-0.017; +0.037] (0 olmayan 12) r=+0.21 pW=0.5693 pIsaret=0.5576 Holm=1.0000
+  Gemma: geri_bildirim - amac                    n=16 0.193->0.206 fark=+0.013 [-0.001; +0.032] (0 olmayan  6) r=+0.62 pW=0.2188 pIsaret=0.1875 Holm=0.6562
+-- ek b) taban modeller arasi (4 test, Holm aile icinde)
+  Phi - Llama: amac                              n=16 0.239->0.184 fark=-0.055 [-0.103; -0.008] (0 olmayan 16) r=-0.56 pW=0.0507 pIsaret=0.0432 Holm=0.2026
+  Phi - Llama: geri_bildirim                     n=16 0.228->0.193 fark=-0.035 [-0.068; +0.002] (0 olmayan 16) r=-0.50 pW=0.0833 pIsaret=0.0753 Holm=0.2498
+  Gemma - Llama: amac                            n=16 0.239->0.193 fark=-0.046 [-0.094; +0.002] (0 olmayan 16) r=-0.43 pW=0.1439 pIsaret=0.0892 Holm=0.2877
+  Gemma - Llama: geri_bildirim                   n=16 0.228->0.206 fark=-0.021 [-0.054; +0.011] (0 olmayan 16) r=-0.35 pW=0.2312 pIsaret=0.2341 Holm=0.2877
+-- ek d) LoRA modellerinde kosul (2 test, Holm aile icinde)
+  Llama-LoRA: geri_bildirim - amac               n=16 0.232->0.259 fark=+0.027 [-0.024; +0.078] (0 olmayan 15) r=+0.28 pW=0.3591 pIsaret=0.3234 Holm=0.7183
+  Phi-LoRA: geri_bildirim - amac                 n=16 0.202->0.220 fark=+0.017 [-0.023; +0.055] (0 olmayan 14) r=+0.26 pW=0.4263 pIsaret=0.4224 Holm=0.7183
+
+=== UCTAN UCA (B: gecersiz = 0) ===
+-- ANA AILE (K-46 madde 6): LoRA - taban (4 test, Holm aile icinde)
+  Llama-LoRA - Llama: amac                       n=16 0.148->0.232 fark=+0.084 [+0.031; +0.140] (0 olmayan 15) r=+0.73 pW=0.0103 pIsaret=0.0086 Holm=0.0103
+  Llama-LoRA - Llama: geri_bildirim              n=16 0.128->0.259 fark=+0.131 [+0.061; +0.204] (0 olmayan 16) r=+0.80 pW=0.0028 pIsaret=0.0029 Holm=0.0056
+  Phi-LoRA - Phi: amac                           n=16 0.042->0.202 fark=+0.160 [+0.100; +0.219] (0 olmayan 15) r=+0.95 pW=0.0003 pIsaret=0.0003 Holm=0.0009
+  Phi-LoRA - Phi: geri_bildirim                  n=16 0.028->0.214 fark=+0.185 [+0.125; +0.246] (0 olmayan 16) r=+1.00 pW=0.0000 pIsaret=0.0000 Holm=0.0001
+-- ek a) taban modellerde kosul (geri_bildirim - amac) (3 test, Holm aile icinde)
+  Llama: geri_bildirim - amac                    n=16 0.148->0.128 fark=-0.020 [-0.061; +0.022] (0 olmayan 15) r=-0.32 pW=0.3028 pIsaret=0.3737 Holm=0.6056
+  Phi: geri_bildirim - amac                      n=16 0.042->0.028 fark=-0.014 [-0.040; +0.013] (0 olmayan 14) r=-0.30 pW=0.3575 pIsaret=0.3346 Holm=0.6056
+  Gemma: geri_bildirim - amac                    n=16 0.100->0.018 fark=-0.082 [-0.144; -0.035] (0 olmayan 13) r=-1.00 pW=0.0002 pIsaret=0.0002 Holm=0.0007
+-- ek b) taban modeller arasi (4 test, Holm aile icinde)
+  Phi - Llama: amac                              n=16 0.148->0.042 fark=-0.106 [-0.141; -0.073] (0 olmayan 15) r=-1.00 pW=0.0001 pIsaret=0.0001 Holm=0.0002
+  Phi - Llama: geri_bildirim                     n=16 0.128->0.028 fark=-0.100 [-0.154; -0.047] (0 olmayan 16) r=-0.79 pW=0.0034 pIsaret=0.0030 Holm=0.0067
+  Gemma - Llama: amac                            n=16 0.148->0.100 fark=-0.048 [-0.102; +0.013] (0 olmayan 16) r=-0.49 pW=0.0934 pIsaret=0.1412 Holm=0.0934
+  Gemma - Llama: geri_bildirim                   n=16 0.128->0.018 fark=-0.110 [-0.144; -0.075] (0 olmayan 14) r=-1.00 pW=0.0001 pIsaret=0.0001 Holm=0.0004
+-- ek d) LoRA modellerinde kosul (2 test, Holm aile icinde)
+  Llama-LoRA: geri_bildirim - amac               n=16 0.232->0.259 fark=+0.027 [-0.024; +0.078] (0 olmayan 15) r=+0.28 pW=0.3591 pIsaret=0.3234 Holm=0.7183
+  Phi-LoRA: geri_bildirim - amac                 n=16 0.202->0.214 fark=+0.011 [-0.030; +0.051] (0 olmayan 14) r=+0.07 pW=0.8552 pIsaret=0.6079 Holm=0.8552
+
+=== IKINCIL (G: yalniz gecerli ciktilar; modeller farkli alt kumelerde olculur) ===
+-- ANA AILE (K-46 madde 6): LoRA - taban (4 test, Holm aile icinde)
+  Llama-LoRA - Llama: amac                       n=16 0.269->0.232 fark=-0.037 [-0.129; +0.045] (0 olmayan 16) r=-0.03 pW=0.9399 pIsaret=0.4411 Holm=0.9399
+  Llama-LoRA - Llama: geri_bildirim              n=16 0.198->0.259 fark=+0.061 [-0.022; +0.146] (0 olmayan 16) r=+0.44 pW=0.1297 pIsaret=0.1884 Holm=0.3892
+  Phi-LoRA - Phi: amac                           n=16 0.146->0.202 fark=+0.056 [-0.017; +0.128] (0 olmayan 16) r=+0.41 pW=0.1591 pIsaret=0.1690 Holm=0.3892
+  Phi-LoRA - Phi: geri_bildirim                  n=16 0.114->0.218 fark=+0.104 [+0.026; +0.184] (0 olmayan 16) r=+0.53 pW=0.0654 pIsaret=0.0269 Holm=0.2616
+-- ek a) taban modellerde kosul (geri_bildirim - amac) (3 test, Holm aile icinde)
+  Llama: geri_bildirim - amac                    n=16 0.269->0.198 fark=-0.071 [-0.160; +0.010] (0 olmayan 15) r=-0.40 pW=0.1876 pIsaret=0.1381 Holm=0.5629
+  Phi: geri_bildirim - amac                      n=16 0.146->0.114 fark=-0.032 [-0.141; +0.079] (0 olmayan 15) r=-0.22 pW=0.4887 pIsaret=0.5895 Holm=0.8516
+  Gemma: geri_bildirim - amac                    n=10 0.121->0.234 fark=+0.113 [-0.001; +0.250] (0 olmayan  9) r=+0.33 pW=0.4258 pIsaret=0.2109 Holm=0.8516
+-- ek b) taban modeller arasi (4 test, Holm aile icinde)
+  Phi - Llama: amac                              n=16 0.269->0.146 fark=-0.122 [-0.233; -0.005] (0 olmayan 16) r=-0.57 pW=0.0443 pIsaret=0.0575 Holm=0.1772
+  Phi - Llama: geri_bildirim                     n=16 0.198->0.114 fark=-0.084 [-0.196; +0.040] (0 olmayan 16) r=-0.43 pW=0.1439 pIsaret=0.1924 Holm=0.3892
+  Gemma - Llama: amac                            n=16 0.269->0.185 fark=-0.084 [-0.203; +0.041] (0 olmayan 16) r=-0.44 pW=0.1297 pIsaret=0.2129 Holm=0.3892
+  Gemma - Llama: geri_bildirim                   n=10 0.219->0.234 fark=+0.015 [-0.122; +0.156] (0 olmayan  9) r=-0.02 pW=1.0000 pIsaret=0.8477 Holm=1.0000
+-- ek d) LoRA modellerinde kosul (2 test, Holm aile icinde)
+  Llama-LoRA: geri_bildirim - amac               n=16 0.232->0.259 fark=+0.027 [-0.024; +0.078] (0 olmayan 15) r=+0.28 pW=0.3591 pIsaret=0.3234 Holm=0.7183
+  Phi-LoRA: geri_bildirim - amac                 n=16 0.202->0.218 fark=+0.016 [-0.025; +0.054] (0 olmayan 14) r=+0.22 pW=0.5016 pIsaret=0.4683 Holm=0.7183
+
+=== ONARIM KAZANCI, kural duzeyinde (A - baslangic; betimsel, %95 bootstrap GA; test yok) ===
+  Llama: amac                                    n=16 0.207->0.239 fark=+0.032 [-0.018; +0.084]
+  Llama: geri_bildirim                           n=16 0.207->0.228 fark=+0.021 [-0.010; +0.052]
+  Phi: amac                                      n=16 0.207->0.184 fark=-0.023 [-0.046; -0.001]
+  Phi: geri_bildirim                             n=16 0.207->0.193 fark=-0.014 [-0.037; +0.007]
+  Gemma: amac                                    n=16 0.207->0.193 fark=-0.014 [-0.029; -0.001]
+  Gemma: geri_bildirim                           n=16 0.207->0.206 fark=-0.001 [-0.009; +0.007]
+  Llama-LoRA: amac                               n=16 0.207->0.232 fark=+0.025 [-0.021; +0.075]
+  Llama-LoRA: geri_bildirim                      n=16 0.207->0.259 fark=+0.052 [-0.009; +0.121]
+  Phi-LoRA: amac                                 n=16 0.207->0.202 fark=-0.005 [-0.030; +0.023]
+  Phi-LoRA: geri_bildirim                        n=16 0.207->0.220 fark=+0.013 [-0.037; +0.058]
+
+=== TUR BAZINDA (betimsel; yalniz test F1i bozmayla dusen gorevler, K-46 eki; gorev duzeyi ortalama, A) ===
+olculebilir gorev: 80 / 82
+tur               gorev  basl. |      Llama a/gb |        Phi a/gb |      Gemma a/gb | Llama-LoRA a/gb |   Phi-LoRA a/gb
+baglac_degisimi       8   0.04 |     +0.23/+0.08 |     -0.01/+0.00 |     +0.00/+0.00 |     +0.00/+0.15 |     +0.08/+0.23
+deger_kisaltma       12   0.41 |     -0.06/-0.05 |     -0.10/-0.05 |     -0.02/+0.00 |     +0.02/-0.06 |     -0.07/-0.12
+fazladan_kosul       16   0.14 |     +0.07/+0.03 |     -0.05/+0.00 |     -0.02/+0.00 |     -0.04/+0.01 |     +0.00/-0.03
+yanlis_alan          14   0.22 |     -0.02/+0.08 |     +0.05/+0.01 |     -0.03/+0.00 |     -0.01/-0.01 |     +0.01/-0.04
+yanlis_operator      15   0.05 |     +0.02/+0.05 |     -0.01/-0.02 |     -0.01/-0.00 |     -0.02/+0.06 |     +0.02/+0.06
+yazim_hatasi         15   0.25 |     +0.07/-0.02 |     -0.01/-0.02 |     +0.00/-0.00 |     +0.21/+0.21 |     -0.02/+0.07
+Hucre: ortalama onarim kazanci (A), amac / geri_bildirim. Gorev sayilari kucuk; anlamlilik iddiasi kurulmaz.
+
+=== ORTAM ESITLIGI (K-47 eki): yerel RTX 3050 kosusu -> Kaggle T4, kural duzeyi makro-F1 (A) ===
+  Llama-LoRA: yerel kayit 492, gecerli 492; Kaggle gecerli 492
+  Llama-LoRA: amac (Kaggle - yerel)              n=16 0.233->0.232 fark=-0.001 [-0.015; +0.011]
+  Llama-LoRA: geri_bildirim (Kaggle - yerel)     n=16 0.263->0.259 fark=-0.004 [-0.034; +0.025]
+  Phi-LoRA: yerel kayit 492, gecerli 489; Kaggle gecerli 488
+  Phi-LoRA: amac (Kaggle - yerel)                n=16 0.188->0.202 fark=+0.015 [-0.004; +0.040]
+  Phi-LoRA: geri_bildirim (Kaggle - yerel)       n=16 0.198->0.220 fark=+0.022 [+0.000; +0.043]
+
+####################################################################################################
+# 3b: SigmaHQ gecmisinden dogal hatalar (18 gorev, 7 kural; K-50 eki: betimsel, anlamlilik iddiasi yok)
+####################################################################################################
+testte olculebilen gorev 13 (kural 6); bunlardan gelistirmede FP/FN olan (geri bildirim karsilastirmasina giren) 11; testte olculemeyen 5 gorev ayri sayilir.
+
+model      kosul           gecerlilik  basl.  makroA  kazancA  makroB  makroG(n) kopya   (gecerlilik 18 gorevin hepsinden; F1 sutunlari testte olculebilen 13 gorevden)
+Llama      amac              20/54     0.467   0.466   -0.002   0.198   0.408(5)     0
+Llama      geri_bildirim     23/54     0.467   0.489   +0.021   0.162   0.558(5)     4
+Phi        amac               6/54     0.467   0.401   -0.067   0.053   0.476(2)     0
+Phi        geri_bildirim     16/54     0.467   0.423   -0.044   0.026   0.189(5)     3
+Gemma      amac              32/54     0.467   0.467   +0.000   0.306   0.561(5)     0
+Gemma      geri_bildirim      7/54     0.467   0.467   +0.000   0.038   0.157(3)     2
+Llama-LoRA amac              54/54     0.467   0.361   -0.107   0.361   0.361(6)     0
+Llama-LoRA geri_bildirim     52/54     0.467   0.453   -0.015   0.400   0.400(6)     1
+Phi-LoRA   amac              54/54     0.467   0.421   -0.047   0.421   0.421(6)     0
+Phi-LoRA   geri_bildirim     53/54     0.467   0.529   +0.062   0.529   0.529(6)     0
+
+-- 3b betimsel karsilastirmalar (A; %95 bootstrap GA; kural sayisi kucuk, test verilmez)
+  Llama-LoRA - Llama: amac                       n= 6 0.466->0.361 fark=-0.105 [-0.422; +0.162]
+  Llama-LoRA - Llama: geri_bildirim              n= 6 0.489->0.453 fark=-0.036 [-0.190; +0.108]
+  Phi-LoRA - Phi: amac                           n= 6 0.401->0.421 fark=+0.020 [-0.106; +0.183]
+  Phi-LoRA - Phi: geri_bildirim                  n= 6 0.423->0.529 fark=+0.106 [+0.003; +0.221]
+  Llama: geri_bildirim - amac (11 gorev)         n= 5 0.285->0.343 fark=+0.058 [-0.010; +0.164]
+  Phi: geri_bildirim - amac (11 gorev)           n= 5 0.290->0.290 fark=+0.000 [+0.000; +0.000]
+  Gemma: geri_bildirim - amac (11 gorev)         n= 5 0.290->0.290 fark=+0.000 [+0.000; +0.000]
+  Llama-LoRA: geri_bildirim - amac (11 gorev)    n= 5 0.399->0.353 fark=-0.047 [-0.118; +0.017]
+  Phi-LoRA: geri_bildirim - amac (11 gorev)      n= 5 0.234->0.365 fark=+0.130 [+0.031; +0.232]
+
+=== EZBER OLCUSU (K-50 eki): gecerli ciktinin tespit bolumu ile bugunku SigmaHQ surumu ===
+  baslangic kurali (modele verilen eski surum) birebir ayni 0/18  Jaccard 0.304
+  Llama amac                                 birebir ayni  0/20  ( 0.0%)  Jaccard 0.266
+  Llama geri_bildirim                        birebir ayni  0/23  ( 0.0%)  Jaccard 0.205
+  Phi amac                                   birebir ayni  0/6   ( 0.0%)  Jaccard 0.231
+  Phi geri_bildirim                          birebir ayni  0/16  ( 0.0%)  Jaccard 0.279
+  Gemma amac                                 birebir ayni  0/32  ( 0.0%)  Jaccard 0.185
+  Gemma geri_bildirim                        birebir ayni  0/7   ( 0.0%)  Jaccard 0.051
+  Llama-LoRA amac                            birebir ayni  0/54  ( 0.0%)  Jaccard 0.294
+  Llama-LoRA geri_bildirim                   birebir ayni  0/52  ( 0.0%)  Jaccard 0.294
+  Phi-LoRA amac                              birebir ayni  0/54  ( 0.0%)  Jaccard 0.291
+  Phi-LoRA geri_bildirim                     birebir ayni  0/53  ( 0.0%)  Jaccard 0.283
+Birebir: anahtar ve liste sirasi yok sayilarak tespit bolumu ayni. Jaccard: condition disindaki tespit degerleri kumesi.
+
+=== 3b HATA KATEGORISI (betimsel; testte olculebilen gorevler; gorev duzeyi ortalama kazanc A, amac/geri_bildirim) ===
+  eksik deger                        gorev=3 |      Llama +0.01/-0.02 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA -0.30/-0.12 |   Phi-LoRA -0.07/+0.04
+  eksik filtre + fazla deger         gorev=1 |      Llama +0.04/+0.02 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA -0.32/-0.32 |   Phi-LoRA +0.00/+0.00
+  eksik secim                        gorev=1 |      Llama +0.00/+0.00 |        Phi -0.80/-0.53 |      Gemma +0.00/+0.00 | Llama-LoRA +0.00/+0.00 |   Phi-LoRA +0.00/+0.00
+  fazla genis filtre + fazla deger   gorev=1 |      Llama +0.00/+0.02 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA +0.00/-0.32 |   Phi-LoRA +0.00/+0.00
+  fazla secim + eksik deger          gorev=3 |      Llama -0.07/-0.02 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA -0.07/+0.01 |   Phi-LoRA -0.30/-0.04
+  yanlis alan                        gorev=1 |      Llama +0.00/+0.03 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA +0.06/+0.02 |   Phi-LoRA +0.00/+0.00
+  yanlis operator (all)              gorev=1 |      Llama +0.00/+0.03 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA +0.00/+0.00 |   Phi-LoRA +0.00/+0.00
+  yanlis operator (contains yok)     gorev=1 |      Llama +0.00/+0.27 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA +0.80/+0.80 |   Phi-LoRA +0.00/+0.00
+  yanlis operator (endswith)         gorev=1 |      Llama +0.00/+0.00 |        Phi +0.00/+0.00 |      Gemma +0.00/+0.00 | Llama-LoRA +0.00/+0.00 |   Phi-LoRA +0.00/+0.33
+
+-> sonuclar_loglar/istatistik_grup2_3b.json

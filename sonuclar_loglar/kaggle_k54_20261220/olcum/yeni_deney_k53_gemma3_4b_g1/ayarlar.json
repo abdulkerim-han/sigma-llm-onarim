@@ -1,0 +1,17 @@
+{
+ "kok": ".",
+ "model": "gemma3:4b",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "gorevler": "",
+ "devam": "/kaggle/working/olcum/yeni_deney_k53_gemma3_4b_g1",
+ "ozet": null
+}

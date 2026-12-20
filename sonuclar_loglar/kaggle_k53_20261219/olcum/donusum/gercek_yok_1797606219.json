@@ -1,0 +1,21 @@
+{
+ "adaptor": "/kaggle/input/notebooks/kerimhan/notebook13bc8a432c/lora/gercek_yok/adaptor",
+ "adaptor_ozet": {
+  "adapter_config.json": "c835e341018ac42bd26ab347f58bb62df98385321999028a513438d562730004",
+  "adapter_model.safetensors": "ca2db5213e39866738f1dd1c5f575a29f37e2a329c217fcf585a52beeadee77e"
+ },
+ "llama_cpp": {
+  "/root/.unsloth/llama.cpp": ""
+ },
+ "r": 16,
+ "alpha": 16,
+ "taban": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
+ "boyut": 4920739008,
+ "sha256": "9ff1cd3b3f96ba4c72d9d6e42a46c9f0f766ca2c5719c775523ba716e6f538a5",
+ "sure_sn": 869,
+ "surum": {
+  "unsloth": "2026.12.10",
+  "transformers": "5.17.0",
+  "peft": "0.21.2"
+ }
+}

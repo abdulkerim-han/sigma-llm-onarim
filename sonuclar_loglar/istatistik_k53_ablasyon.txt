@@ -1,0 +1,216 @@
+####################################################################################################
+# K-53 ABLASYON (Llama 3.1 8B LoRA, Kaggle T4; 3 tekrar). Her set - tam. r8, r32 kosulamadi (K-55, K-53 besinci eki)
+####################################################################################################
+
+set               grup                                        kosul           gecerlilik  basl.  makroA  kazancA  makroB  makroG(n) kotulesen
+tam               1. grup (kontrollu bozma)                   amac             132/135    0.241   0.578   +0.337   0.560  0.573(12)      2/12
+tam               1. grup (kontrollu bozma)                   geri_bildirim    135/135    0.241   0.610   +0.369   0.610  0.610(12)      0/12
+yalniz_uretim     1. grup (kontrollu bozma)                   amac             103/135    0.241   0.245   +0.004   0.207  0.248(12)      7/12
+yalniz_uretim     1. grup (kontrollu bozma)                   geri_bildirim    111/135    0.241   0.242   +0.001   0.199  0.240(12)      6/12
+yalniz_duzeltme   1. grup (kontrollu bozma)                   amac             135/135    0.241   0.599   +0.358   0.599  0.599(12)      1/12
+yalniz_duzeltme   1. grup (kontrollu bozma)                   geri_bildirim    135/135    0.241   0.617   +0.376   0.617  0.617(12)      1/12
+geri_bildirimsiz  1. grup (kontrollu bozma)                   amac             135/135    0.241   0.533   +0.292   0.533  0.533(12)      1/12
+geri_bildirimsiz  1. grup (kontrollu bozma)                   geri_bildirim    135/135    0.241   0.391   +0.150   0.391  0.391(12)      1/12
+bozmasiz          1. grup (kontrollu bozma)                   amac             130/135    0.241   0.303   +0.062   0.291  0.303(12)      1/12
+bozmasiz          1. grup (kontrollu bozma)                   geri_bildirim    127/135    0.241   0.396   +0.155   0.390  0.399(12)      3/12
+veri_50           1. grup (kontrollu bozma)                   amac             133/135    0.241   0.483   +0.242   0.468  0.483(12)      2/12
+veri_50           1. grup (kontrollu bozma)                   geri_bildirim    134/135    0.241   0.592   +0.351   0.592  0.592(12)      1/12
+veri_25           1. grup (kontrollu bozma)                   amac             133/135    0.241   0.369   +0.128   0.359  0.359(12)      2/12
+veri_25           1. grup (kontrollu bozma)                   geri_bildirim    134/135    0.241   0.460   +0.219   0.447  0.460(12)      1/12
+tam               2. grup (gorulmeyen bozma)                  amac             244/246    0.207   0.280   +0.073   0.280  0.280(16)      2/16
+tam               2. grup (gorulmeyen bozma)                  geri_bildirim    240/246    0.207   0.350   +0.143   0.341  0.354(16)      4/16
+yalniz_uretim     2. grup (gorulmeyen bozma)                  amac             199/246    0.207   0.230   +0.023   0.190  0.233(16)      6/16
+yalniz_uretim     2. grup (gorulmeyen bozma)                  geri_bildirim    195/246    0.207   0.266   +0.059   0.226  0.267(16)      4/16
+yalniz_duzeltme   2. grup (gorulmeyen bozma)                  amac             245/246    0.207   0.249   +0.042   0.249  0.249(16)      5/16
+yalniz_duzeltme   2. grup (gorulmeyen bozma)                  geri_bildirim    243/246    0.207   0.308   +0.101   0.308  0.315(16)      2/16
+geri_bildirimsiz  2. grup (gorulmeyen bozma)                  amac             242/246    0.207   0.268   +0.061   0.265  0.272(16)      3/16
+geri_bildirimsiz  2. grup (gorulmeyen bozma)                  geri_bildirim    246/246    0.207   0.296   +0.089   0.296  0.296(16)      1/16
+bozmasiz          2. grup (gorulmeyen bozma)                  amac             237/246    0.207   0.291   +0.084   0.289  0.298(16)      5/16
+bozmasiz          2. grup (gorulmeyen bozma)                  geri_bildirim    237/246    0.207   0.386   +0.179   0.384  0.397(16)      3/16
+veri_50           2. grup (gorulmeyen bozma)                  amac             244/246    0.207   0.230   +0.023   0.230  0.230(16)      8/16
+veri_50           2. grup (gorulmeyen bozma)                  geri_bildirim    240/246    0.207   0.302   +0.095   0.300  0.306(16)      6/16
+veri_25           2. grup (gorulmeyen bozma)                  amac             240/246    0.207   0.273   +0.066   0.272  0.274(16)      5/16
+veri_25           2. grup (gorulmeyen bozma)                  geri_bildirim    241/246    0.207   0.301   +0.094   0.298  0.306(16)      5/16
+tam               3a (1. grubun gercek hata gorevleri)        amac              18/18     0.906   0.906   +0.000   0.906   0.906(6)       0/6
+tam               3a (1. grubun gercek hata gorevleri)        geri_bildirim     17/18     0.906   0.844   -0.062   0.798   0.844(6)       2/6
+yalniz_uretim     3a (1. grubun gercek hata gorevleri)        amac              12/18     0.906   0.587   -0.319   0.289   0.508(6)       3/6
+yalniz_uretim     3a (1. grubun gercek hata gorevleri)        geri_bildirim     15/18     0.906   0.586   -0.320   0.419   0.475(6)       5/6
+yalniz_duzeltme   3a (1. grubun gercek hata gorevleri)        amac              18/18     0.906   0.846   -0.060   0.846   0.846(6)       2/6
+yalniz_duzeltme   3a (1. grubun gercek hata gorevleri)        geri_bildirim     17/18     0.906   0.775   -0.131   0.729   0.775(6)       2/6
+geri_bildirimsiz  3a (1. grubun gercek hata gorevleri)        amac              17/18     0.906   0.791   -0.115   0.750   0.786(6)       3/6
+geri_bildirimsiz  3a (1. grubun gercek hata gorevleri)        geri_bildirim     18/18     0.906   0.858   -0.048   0.858   0.858(6)       1/6
+bozmasiz          3a (1. grubun gercek hata gorevleri)        amac              18/18     0.906   0.898   -0.008   0.898   0.898(6)       1/6
+bozmasiz          3a (1. grubun gercek hata gorevleri)        geri_bildirim     18/18     0.906   0.837   -0.069   0.837   0.837(6)       3/6
+veri_50           3a (1. grubun gercek hata gorevleri)        amac              18/18     0.906   0.795   -0.111   0.795   0.795(6)       1/6
+veri_50           3a (1. grubun gercek hata gorevleri)        geri_bildirim     18/18     0.906   0.753   -0.153   0.753   0.753(6)       3/6
+veri_25           3a (1. grubun gercek hata gorevleri)        amac              17/18     0.906   0.669   -0.237   0.622   0.669(6)       3/6
+veri_25           3a (1. grubun gercek hata gorevleri)        geri_bildirim     18/18     0.906   0.766   -0.140   0.766   0.766(6)       4/6
+tam               3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.442   -0.025   0.442   0.442(6)       2/6
+tam               3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     39/39     0.467   0.469   +0.002   0.469   0.469(6)       2/6
+yalniz_uretim     3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              32/39     0.467   0.389   -0.079   0.334   0.382(6)       2/6
+yalniz_uretim     3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     32/39     0.467   0.402   -0.066   0.312   0.369(6)       3/6
+yalniz_duzeltme   3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.419   -0.048   0.419   0.419(6)       3/6
+yalniz_duzeltme   3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     39/39     0.467   0.419   -0.049   0.419   0.419(6)       3/6
+geri_bildirimsiz  3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.372   -0.096   0.372   0.372(6)       3/6
+geri_bildirimsiz  3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     39/39     0.467   0.405   -0.062   0.405   0.405(6)       3/6
+bozmasiz          3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.456   -0.011   0.456   0.456(6)       2/6
+bozmasiz          3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     37/39     0.467   0.553   +0.086   0.550   0.550(6)       2/6
+veri_50           3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.475   +0.007   0.475   0.475(6)       3/6
+veri_50           3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     37/39     0.467   0.491   +0.023   0.464   0.506(6)       0/6
+veri_25           3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.368   -0.099   0.368   0.368(6)       3/6
+veri_25           3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     39/39     0.467   0.428   -0.039   0.428   0.428(6)       2/6
+
+=== URETIM (betimsel; A: gecersiz = 0) ===
+  tam               aciklama   gecerli 50/51  makroA=0.374 (n kural 16)
+  tam               ornekli    gecerli 51/51  makroA=0.430 (n kural 16)
+  tam               dongu      gecerli 51/51  makroA=0.445 (n kural 16)
+  yalniz_uretim     aciklama   gecerli 51/51  makroA=0.235 (n kural 16)
+  yalniz_uretim     ornekli    gecerli 51/51  makroA=0.506 (n kural 16)
+  yalniz_uretim     dongu      gecerli 51/51  makroA=0.552 (n kural 16)
+  yalniz_duzeltme   aciklama   gecerli 30/51  makroA=0.184 (n kural 16)
+  yalniz_duzeltme   ornekli    gecerli 27/51  makroA=0.154 (n kural 16)
+  yalniz_duzeltme   dongu      gecerli 46/51  makroA=0.294 (n kural 16)
+  geri_bildirimsiz  aciklama   gecerli 51/51  makroA=0.376 (n kural 16)
+  geri_bildirimsiz  ornekli    gecerli 50/51  makroA=0.467 (n kural 16)
+  geri_bildirimsiz  dongu      gecerli 51/51  makroA=0.528 (n kural 16)
+  bozmasiz          aciklama   gecerli 50/51  makroA=0.398 (n kural 16)
+  bozmasiz          ornekli    gecerli 51/51  makroA=0.546 (n kural 16)
+  bozmasiz          dongu      gecerli 51/51  makroA=0.545 (n kural 16)
+  veri_50           aciklama   gecerli 50/51  makroA=0.401 (n kural 16)
+  veri_50           ornekli    gecerli 50/51  makroA=0.476 (n kural 16)
+  veri_50           dongu      gecerli 51/51  makroA=0.487 (n kural 16)
+  veri_25           aciklama   gecerli 51/51  makroA=0.276 (n kural 16)
+  veri_25           ornekli    gecerli 51/51  makroA=0.460 (n kural 16)
+  veri_25           dongu      gecerli 51/51  makroA=0.454 (n kural 16)
+
+=== ABLASYON AILESI 1. grup (kontrollu bozma), BIRINCIL (A); Holm aile buyuklugu 16 (r8, r32 icin p=1; birincil), Holm12 = yalniz yapilan 12 test (ek) ===
+  yalniz_uretim - tam | amac                         n=12 0.578->0.245 fark=-0.332 [-0.497; -0.182] iyi/kotu=1/9 r=-0.96 pW=0.0039 pIsaret=0.0039 Holm=0.0547 Holm12=0.0391
+  yalniz_uretim - tam | geri_bildirim                n=12 0.610->0.242 fark=-0.368 [-0.544; -0.219] iyi/kotu=0/12 r=-1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0078 Holm12=0.0059
+  yalniz_duzeltme - tam | amac                       n=12 0.578->0.599 fark=+0.021 [-0.030; +0.075] iyi/kotu=5/3 r=+0.33 pW=0.4609 pIsaret=0.4609 Holm=1.0000 Holm12=1.0000
+  yalniz_duzeltme - tam | geri_bildirim              n=12 0.610->0.617 fark=+0.007 [-0.064; +0.064] iyi/kotu=4/5 r=+0.16 pW=0.7344 pIsaret=0.8438 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | amac                      n=12 0.578->0.533 fark=-0.045 [-0.129; +0.020] iyi/kotu=5/4 r=-0.24 pW=0.5703 pIsaret=0.3281 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | geri_bildirim             n=12 0.610->0.391 fark=-0.219 [-0.360; -0.095] iyi/kotu=2/9 r=-0.91 pW=0.0049 pIsaret=0.0049 Holm=0.0635 Holm12=0.0439
+  bozmasiz - tam | amac                              n=12 0.578->0.303 fark=-0.275 [-0.426; -0.134] iyi/kotu=2/9 r=-0.91 pW=0.0049 pIsaret=0.0049 Holm=0.0635 Holm12=0.0439
+  bozmasiz - tam | geri_bildirim                     n=12 0.610->0.396 fark=-0.213 [-0.374; -0.048] iyi/kotu=2/10 r=-0.67 pW=0.0425 pIsaret=0.0347 Holm=0.4248 Holm12=0.2549
+  veri_50 - tam | amac                               n=12 0.578->0.483 fark=-0.095 [-0.224; +0.007] iyi/kotu=5/5 r=-0.38 pW=0.3223 pIsaret=0.1855 Holm=1.0000 Holm12=1.0000
+  veri_50 - tam | geri_bildirim                      n=12 0.610->0.592 fark=-0.017 [-0.123; +0.061] iyi/kotu=7/4 r=+0.12 pW=0.7500 pIsaret=0.8379 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | amac                               n=12 0.578->0.369 fark=-0.209 [-0.322; -0.109] iyi/kotu=1/10 r=-0.97 pW=0.0020 pIsaret=0.0020 Holm=0.0293 Holm12=0.0215
+  veri_25 - tam | geri_bildirim                      n=12 0.610->0.460 fark=-0.149 [-0.229; -0.073] iyi/kotu=2/9 r=-0.88 pW=0.0068 pIsaret=0.0059 Holm=0.0752 Holm12=0.0479
+
+=== ABLASYON AILESI 2. grup (gorulmeyen bozma), BIRINCIL (A); Holm aile buyuklugu 16 (r8, r32 icin p=1; birincil), Holm12 = yalniz yapilan 12 test (ek) ===
+  yalniz_uretim - tam | amac                         n=16 0.280->0.230 fark=-0.050 [-0.105; +0.006] iyi/kotu=3/13 r=-0.50 pW=0.0833 pIsaret=0.1034 Holm=1.0000 Holm12=0.9158
+  yalniz_uretim - tam | geri_bildirim                n=16 0.350->0.266 fark=-0.085 [-0.172; +0.005] iyi/kotu=6/10 r=-0.47 pW=0.1046 pIsaret=0.0900 Holm=1.0000 Holm12=0.9413
+  yalniz_duzeltme - tam | amac                       n=16 0.280->0.249 fark=-0.030 [-0.079; +0.019] iyi/kotu=3/12 r=-0.43 pW=0.1514 pIsaret=0.2551 Holm=1.0000 Holm12=1.0000
+  yalniz_duzeltme - tam | geri_bildirim              n=16 0.350->0.308 fark=-0.043 [-0.092; +0.006] iyi/kotu=6/10 r=-0.41 pW=0.1591 pIsaret=0.1248 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | amac                      n=16 0.280->0.268 fark=-0.012 [-0.063; +0.039] iyi/kotu=6/10 r=-0.04 pW=0.8999 pIsaret=0.6624 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | geri_bildirim             n=16 0.350->0.296 fark=-0.055 [-0.104; -0.003] iyi/kotu=5/11 r=-0.50 pW=0.0833 pIsaret=0.0614 Holm=1.0000 Holm12=0.9158
+  bozmasiz - tam | amac                              n=16 0.280->0.291 fark=+0.011 [-0.040; +0.062] iyi/kotu=9/7 r=+0.10 pW=0.7436 pIsaret=0.6738 Holm=1.0000 Holm12=1.0000
+  bozmasiz - tam | geri_bildirim                     n=16 0.350->0.386 fark=+0.036 [-0.046; +0.121] iyi/kotu=10/6 r=+0.22 pW=0.4637 pIsaret=0.4354 Holm=1.0000 Holm12=1.0000
+  veri_50 - tam | amac                               n=16 0.280->0.230 fark=-0.049 [-0.108; +0.017] iyi/kotu=4/12 r=-0.54 pW=0.0577 pIsaret=0.1535 Holm=0.9229 Holm12=0.6921
+  veri_50 - tam | geri_bildirim                      n=16 0.350->0.302 fark=-0.049 [-0.103; +0.008] iyi/kotu=7/9 r=-0.38 pW=0.1972 pIsaret=0.1187 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | amac                               n=16 0.280->0.273 fark=-0.007 [-0.057; +0.040] iyi/kotu=8/8 r=+0.03 pW=0.9399 pIsaret=0.7892 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | geri_bildirim                      n=16 0.350->0.301 fark=-0.049 [-0.106; +0.003] iyi/kotu=6/10 r=-0.41 pW=0.1591 pIsaret=0.1095 Holm=1.0000 Holm12=1.0000
+
+=== ABLASYON AILESI 1. grup (kontrollu bozma), EK (B: gecersiz = 0); Holm aile buyuklugu 16 (r8, r32 icin p=1; birincil), Holm12 = yalniz yapilan 12 test (ek) ===
+  yalniz_uretim - tam | amac                         n=12 0.560->0.207 fark=-0.352 [-0.508; -0.216] iyi/kotu=1/11 r=-0.95 pW=0.0015 pIsaret=0.0015 Holm=0.0220 Holm12=0.0161
+  yalniz_uretim - tam | geri_bildirim                n=12 0.610->0.199 fark=-0.410 [-0.573; -0.274] iyi/kotu=0/12 r=-1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0078 Holm12=0.0059
+  yalniz_duzeltme - tam | amac                       n=12 0.560->0.599 fark=+0.039 [-0.022; +0.106] iyi/kotu=6/3 r=+0.42 pW=0.3008 pIsaret=0.2773 Holm=1.0000 Holm12=1.0000
+  yalniz_duzeltme - tam | geri_bildirim              n=12 0.610->0.617 fark=+0.007 [-0.064; +0.064] iyi/kotu=4/5 r=+0.16 pW=0.7344 pIsaret=0.8438 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | amac                      n=12 0.560->0.533 fark=-0.026 [-0.120; +0.048] iyi/kotu=6/4 r=-0.02 pW=1.0000 pIsaret=0.6172 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | geri_bildirim             n=12 0.610->0.391 fark=-0.219 [-0.360; -0.095] iyi/kotu=2/9 r=-0.91 pW=0.0049 pIsaret=0.0049 Holm=0.0586 Holm12=0.0391
+  bozmasiz - tam | amac                              n=12 0.560->0.291 fark=-0.269 [-0.414; -0.133] iyi/kotu=2/9 r=-0.91 pW=0.0049 pIsaret=0.0039 Holm=0.0586 Holm12=0.0391
+  bozmasiz - tam | geri_bildirim                     n=12 0.610->0.390 fark=-0.220 [-0.384; -0.051] iyi/kotu=2/10 r=-0.67 pW=0.0425 pIsaret=0.0327 Holm=0.4248 Holm12=0.2549
+  veri_50 - tam | amac                               n=12 0.560->0.468 fark=-0.091 [-0.225; +0.016] iyi/kotu=5/6 r=-0.33 pW=0.3652 pIsaret=0.2148 Holm=1.0000 Holm12=1.0000
+  veri_50 - tam | geri_bildirim                      n=12 0.610->0.592 fark=-0.017 [-0.123; +0.061] iyi/kotu=7/4 r=+0.12 pW=0.7500 pIsaret=0.8379 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | amac                               n=12 0.560->0.359 fark=-0.201 [-0.318; -0.103] iyi/kotu=1/10 r=-0.97 pW=0.0020 pIsaret=0.0020 Holm=0.0273 Holm12=0.0195
+  veri_25 - tam | geri_bildirim                      n=12 0.610->0.447 fark=-0.163 [-0.237; -0.090] iyi/kotu=2/10 r=-0.90 pW=0.0034 pIsaret=0.0029 Holm=0.0444 Holm12=0.0308
+
+=== ABLASYON AILESI 2. grup (gorulmeyen bozma), EK (B: gecersiz = 0); Holm aile buyuklugu 16 (r8, r32 icin p=1; birincil), Holm12 = yalniz yapilan 12 test (ek) ===
+  yalniz_uretim - tam | amac                         n=16 0.280->0.190 fark=-0.089 [-0.149; -0.034] iyi/kotu=3/13 r=-0.76 pW=0.0052 pIsaret=0.0057 Holm=0.0825 Holm12=0.0619
+  yalniz_uretim - tam | geri_bildirim                n=16 0.341->0.226 fark=-0.115 [-0.215; -0.009] iyi/kotu=4/12 r=-0.56 pW=0.0507 pIsaret=0.0487 Holm=0.7599 Holm12=0.5573
+  yalniz_duzeltme - tam | amac                       n=16 0.280->0.249 fark=-0.030 [-0.079; +0.019] iyi/kotu=3/12 r=-0.43 pW=0.1514 pIsaret=0.2551 Holm=1.0000 Holm12=1.0000
+  yalniz_duzeltme - tam | geri_bildirim              n=16 0.341->0.308 fark=-0.034 [-0.085; +0.016] iyi/kotu=6/10 r=-0.29 pW=0.3225 pIsaret=0.2316 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | amac                      n=16 0.280->0.265 fark=-0.015 [-0.066; +0.037] iyi/kotu=6/10 r=-0.07 pW=0.8209 pIsaret=0.5983 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | geri_bildirim             n=16 0.341->0.296 fark=-0.046 [-0.098; +0.008] iyi/kotu=5/11 r=-0.41 pW=0.1591 pIsaret=0.1244 Holm=1.0000 Holm12=1.0000
+  bozmasiz - tam | amac                              n=16 0.280->0.289 fark=+0.009 [-0.041; +0.058] iyi/kotu=9/7 r=+0.07 pW=0.8209 pIsaret=0.7311 Holm=1.0000 Holm12=1.0000
+  bozmasiz - tam | geri_bildirim                     n=16 0.341->0.384 fark=+0.042 [-0.040; +0.129] iyi/kotu=9/7 r=+0.18 pW=0.5619 pIsaret=0.3671 Holm=1.0000 Holm12=1.0000
+  veri_50 - tam | amac                               n=16 0.280->0.230 fark=-0.050 [-0.109; +0.017] iyi/kotu=4/12 r=-0.54 pW=0.0577 pIsaret=0.1453 Holm=0.8075 Holm12=0.5768
+  veri_50 - tam | geri_bildirim                      n=16 0.341->0.300 fark=-0.041 [-0.097; +0.017] iyi/kotu=7/9 r=-0.33 pW=0.2575 pIsaret=0.1866 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | amac                               n=16 0.280->0.272 fark=-0.008 [-0.057; +0.039] iyi/kotu=8/8 r=+0.01 pW=0.9799 pIsaret=0.7592 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | geri_bildirim                      n=16 0.341->0.298 fark=-0.043 [-0.103; +0.012] iyi/kotu=6/10 r=-0.35 pW=0.2264 pIsaret=0.1750 Holm=1.0000 Holm12=1.0000
+
+=== ABLASYON AILESI 1. grup (kontrollu bozma), EK (G: yalniz gecerli); Holm aile buyuklugu 16 (r8, r32 icin p=1; birincil), Holm12 = yalniz yapilan 12 test (ek) ===
+  yalniz_uretim - tam | amac                         n=12 0.573->0.248 fark=-0.325 [-0.486; -0.183] iyi/kotu=1/11 r=-0.92 pW=0.0024 pIsaret=0.0024 Holm=0.0342 Holm12=0.0244
+  yalniz_uretim - tam | geri_bildirim                n=12 0.610->0.240 fark=-0.369 [-0.545; -0.221] iyi/kotu=0/12 r=-1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0078 Holm12=0.0059
+  yalniz_duzeltme - tam | amac                       n=12 0.573->0.599 fark=+0.026 [-0.028; +0.085] iyi/kotu=5/3 r=+0.33 pW=0.4609 pIsaret=0.3984 Holm=1.0000 Holm12=1.0000
+  yalniz_duzeltme - tam | geri_bildirim              n=12 0.610->0.617 fark=+0.007 [-0.064; +0.064] iyi/kotu=4/5 r=+0.16 pW=0.7344 pIsaret=0.8438 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | amac                      n=12 0.573->0.533 fark=-0.040 [-0.127; +0.027] iyi/kotu=5/4 r=-0.20 pW=0.6523 pIsaret=0.3984 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | geri_bildirim             n=12 0.610->0.391 fark=-0.219 [-0.360; -0.095] iyi/kotu=2/9 r=-0.91 pW=0.0049 pIsaret=0.0049 Holm=0.0635 Holm12=0.0439
+  bozmasiz - tam | amac                              n=12 0.573->0.303 fark=-0.271 [-0.422; -0.129] iyi/kotu=2/9 r=-0.91 pW=0.0049 pIsaret=0.0039 Holm=0.0635 Holm12=0.0439
+  bozmasiz - tam | geri_bildirim                     n=12 0.610->0.399 fark=-0.211 [-0.370; -0.047] iyi/kotu=2/10 r=-0.67 pW=0.0425 pIsaret=0.0337 Holm=0.4248 Holm12=0.2549
+  veri_50 - tam | amac                               n=12 0.573->0.483 fark=-0.090 [-0.220; +0.010] iyi/kotu=5/5 r=-0.35 pW=0.3750 pIsaret=0.2188 Holm=1.0000 Holm12=1.0000
+  veri_50 - tam | geri_bildirim                      n=12 0.610->0.592 fark=-0.017 [-0.123; +0.061] iyi/kotu=7/4 r=+0.12 pW=0.7500 pIsaret=0.8379 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | amac                               n=12 0.573->0.359 fark=-0.215 [-0.327; -0.118] iyi/kotu=1/10 r=-0.97 pW=0.0020 pIsaret=0.0020 Holm=0.0293 Holm12=0.0215
+  veri_25 - tam | geri_bildirim                      n=12 0.610->0.460 fark=-0.149 [-0.229; -0.073] iyi/kotu=2/9 r=-0.88 pW=0.0068 pIsaret=0.0059 Holm=0.0752 Holm12=0.0479
+
+=== ABLASYON AILESI 2. grup (gorulmeyen bozma), EK (G: yalniz gecerli); Holm aile buyuklugu 16 (r8, r32 icin p=1; birincil), Holm12 = yalniz yapilan 12 test (ek) ===
+  yalniz_uretim - tam | amac                         n=16 0.280->0.233 fark=-0.046 [-0.105; +0.015] iyi/kotu=5/11 r=-0.41 pW=0.1591 pIsaret=0.1625 Holm=1.0000 Holm12=1.0000
+  yalniz_uretim - tam | geri_bildirim                n=16 0.354->0.267 fark=-0.087 [-0.183; +0.010] iyi/kotu=6/10 r=-0.43 pW=0.1439 pIsaret=0.1041 Holm=1.0000 Holm12=1.0000
+  yalniz_duzeltme - tam | amac                       n=16 0.280->0.249 fark=-0.030 [-0.079; +0.019] iyi/kotu=3/12 r=-0.43 pW=0.1514 pIsaret=0.2551 Holm=1.0000 Holm12=1.0000
+  yalniz_duzeltme - tam | geri_bildirim              n=16 0.354->0.315 fark=-0.039 [-0.090; +0.010] iyi/kotu=7/9 r=-0.32 pW=0.2744 pIsaret=0.1637 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | amac                      n=16 0.280->0.272 fark=-0.007 [-0.057; +0.043] iyi/kotu=7/9 r=-0.01 pW=0.9799 pIsaret=0.7857 Holm=1.0000 Holm12=1.0000
+  geri_bildirimsiz - tam | geri_bildirim             n=16 0.354->0.296 fark=-0.058 [-0.108; -0.006] iyi/kotu=5/11 r=-0.54 pW=0.0577 pIsaret=0.0482 Holm=0.9229 Holm12=0.6921
+  bozmasiz - tam | amac                              n=16 0.280->0.298 fark=+0.019 [-0.038; +0.075] iyi/kotu=9/7 r=+0.15 pW=0.6322 pIsaret=0.5300 Holm=1.0000 Holm12=1.0000
+  bozmasiz - tam | geri_bildirim                     n=16 0.354->0.397 fark=+0.043 [-0.040; +0.126] iyi/kotu=11/5 r=+0.25 pW=0.4037 pIsaret=0.3518 Holm=1.0000 Holm12=1.0000
+  veri_50 - tam | amac                               n=16 0.280->0.230 fark=-0.049 [-0.108; +0.017] iyi/kotu=4/12 r=-0.54 pW=0.0577 pIsaret=0.1535 Holm=0.9229 Holm12=0.6921
+  veri_50 - tam | geri_bildirim                      n=16 0.354->0.306 fark=-0.048 [-0.106; +0.015] iyi/kotu=6/10 r=-0.43 pW=0.1329 pIsaret=0.1519 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | amac                               n=16 0.280->0.274 fark=-0.006 [-0.056; +0.043] iyi/kotu=8/8 r=+0.03 pW=0.9399 pIsaret=0.8206 Holm=1.0000 Holm12=1.0000
+  veri_25 - tam | geri_bildirim                      n=16 0.354->0.306 fark=-0.048 [-0.104; +0.005] iyi/kotu=6/10 r=-0.38 pW=0.1928 pIsaret=0.1205 Holm=1.0000 Holm12=1.0000
+
+=== BETIMSEL: 3a ve 3b (set - tam, A) ===
+  yalniz_uretim - tam | 3a  | amac                   n= 6 0.906->0.587 fark=-0.319 [-0.644; -0.046] iyi/kotu=0/3
+  yalniz_uretim - tam | 3a  | geri_bildirim          n= 6 0.844->0.586 fark=-0.258 [-0.499; +0.001] iyi/kotu=1/4
+  yalniz_duzeltme - tam | 3a  | amac                 n= 6 0.906->0.846 fark=-0.060 [-0.171; +0.000] iyi/kotu=0/2
+  yalniz_duzeltme - tam | 3a  | geri_bildirim        n= 6 0.844->0.775 fark=-0.069 [-0.333; +0.172] iyi/kotu=1/2
+  geri_bildirimsiz - tam | 3a  | amac                n= 6 0.906->0.791 fark=-0.115 [-0.234; +0.005] iyi/kotu=1/3
+  geri_bildirimsiz - tam | 3a  | geri_bildirim       n= 6 0.844->0.858 fark=+0.014 [+0.000; +0.033] iyi/kotu=2/0
+  bozmasiz - tam | 3a  | amac                        n= 6 0.906->0.898 fark=-0.008 [-0.024; +0.000] iyi/kotu=0/1
+  bozmasiz - tam | 3a  | geri_bildirim               n= 6 0.844->0.837 fark=-0.007 [-0.125; +0.120] iyi/kotu=1/2
+  veri_50 - tam | 3a  | amac                         n= 6 0.906->0.795 fark=-0.111 [-0.333; +0.000] iyi/kotu=0/1
+  veri_50 - tam | 3a  | geri_bildirim                n= 6 0.844->0.753 fark=-0.091 [-0.259; +0.115] iyi/kotu=1/3
+  veri_25 - tam | 3a  | amac                         n= 6 0.906->0.669 fark=-0.237 [-0.444; -0.056] iyi/kotu=0/3
+  veri_25 - tam | 3a  | geri_bildirim                n= 6 0.844->0.766 fark=-0.078 [-0.241; +0.092] iyi/kotu=2/3
+  yalniz_uretim - tam | 3b  | amac                   n= 6 0.442->0.389 fark=-0.053 [-0.219; +0.144] iyi/kotu=1/4
+  yalniz_uretim - tam | 3b  | geri_bildirim          n= 6 0.469->0.402 fark=-0.067 [-0.236; +0.076] iyi/kotu=4/2
+  yalniz_duzeltme - tam | 3b  | amac                 n= 6 0.442->0.419 fark=-0.023 [-0.120; +0.086] iyi/kotu=2/3
+  yalniz_duzeltme - tam | 3b  | geri_bildirim        n= 6 0.469->0.419 fark=-0.050 [-0.172; +0.046] iyi/kotu=2/3
+  geri_bildirimsiz - tam | 3b  | amac                n= 6 0.442->0.372 fark=-0.070 [-0.150; -0.009] iyi/kotu=1/4
+  geri_bildirimsiz - tam | 3b  | geri_bildirim       n= 6 0.469->0.405 fark=-0.064 [-0.194; +0.067] iyi/kotu=1/4
+  bozmasiz - tam | 3b  | amac                        n= 6 0.442->0.456 fark=+0.014 [-0.023; +0.072] iyi/kotu=1/3
+  bozmasiz - tam | 3b  | geri_bildirim               n= 6 0.469->0.553 fark=+0.084 [-0.109; +0.335] iyi/kotu=3/2
+  veri_50 - tam | 3b  | amac                         n= 6 0.442->0.475 fark=+0.033 [-0.153; +0.208] iyi/kotu=4/2
+  veri_50 - tam | 3b  | geri_bildirim                n= 6 0.469->0.491 fark=+0.022 [-0.086; +0.150] iyi/kotu=2/3
+  veri_25 - tam | 3b  | amac                         n= 6 0.442->0.368 fark=-0.073 [-0.226; +0.096] iyi/kotu=1/4
+  veri_25 - tam | 3b  | geri_bildirim                n= 6 0.469->0.428 fark=-0.041 [-0.137; +0.074] iyi/kotu=1/3
+
+=== BETIMSEL: uretim (set - tam, A) ===
+  yalniz_uretim - tam | uretim | aciklama            n=16 0.374->0.235 fark=-0.139 [-0.264; -0.004] iyi/kotu=2/8
+  yalniz_uretim - tam | uretim | ornekli             n=16 0.430->0.506 fark=+0.076 [-0.066; +0.226] iyi/kotu=7/8
+  yalniz_uretim - tam | uretim | dongu               n=16 0.445->0.552 fark=+0.107 [-0.070; +0.293] iyi/kotu=8/6
+  yalniz_duzeltme - tam | uretim | aciklama          n=16 0.374->0.184 fark=-0.190 [-0.352; -0.047] iyi/kotu=2/8
+  yalniz_duzeltme - tam | uretim | ornekli           n=16 0.430->0.154 fark=-0.276 [-0.433; -0.115] iyi/kotu=2/11
+  yalniz_duzeltme - tam | uretim | dongu             n=16 0.445->0.294 fark=-0.151 [-0.349; +0.059] iyi/kotu=5/10
+  geri_bildirimsiz - tam | uretim | aciklama         n=16 0.374->0.376 fark=+0.002 [-0.105; +0.110] iyi/kotu=5/5
+  geri_bildirimsiz - tam | uretim | ornekli          n=16 0.430->0.467 fark=+0.037 [-0.089; +0.169] iyi/kotu=6/4
+  geri_bildirimsiz - tam | uretim | dongu            n=16 0.445->0.528 fark=+0.083 [-0.057; +0.245] iyi/kotu=8/4
+  bozmasiz - tam | uretim | aciklama                 n=16 0.374->0.398 fark=+0.023 [-0.070; +0.108] iyi/kotu=9/3
+  bozmasiz - tam | uretim | ornekli                  n=16 0.430->0.546 fark=+0.116 [-0.033; +0.272] iyi/kotu=8/5
+  bozmasiz - tam | uretim | dongu                    n=16 0.445->0.545 fark=+0.100 [-0.071; +0.276] iyi/kotu=7/7
+  veri_50 - tam | uretim | aciklama                  n=16 0.374->0.401 fark=+0.027 [-0.107; +0.167] iyi/kotu=6/7
+  veri_50 - tam | uretim | ornekli                   n=16 0.430->0.476 fark=+0.046 [-0.058; +0.148] iyi/kotu=8/4
+  veri_50 - tam | uretim | dongu                     n=16 0.445->0.487 fark=+0.042 [-0.107; +0.186] iyi/kotu=9/3
+  veri_25 - tam | uretim | aciklama                  n=16 0.374->0.276 fark=-0.098 [-0.273; +0.069] iyi/kotu=6/6
+  veri_25 - tam | uretim | ornekli                   n=16 0.430->0.460 fark=+0.029 [-0.154; +0.250] iyi/kotu=4/8
+  veri_25 - tam | uretim | dongu                     n=16 0.445->0.454 fark=+0.009 [-0.132; +0.156] iyi/kotu=7/6
+
+-> sonuclar_loglar/istatistik_k53_ablasyon.json

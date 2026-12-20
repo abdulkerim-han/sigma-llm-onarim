@@ -1,0 +1,17 @@
+{
+ "kok": ".",
+ "model": "gemma3:4b",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "gorevler": "veriler/yeni_kategori/gorevler.json",
+ "devam": "/kaggle/working/sigma_kategori/kategori_gemma",
+ "ozet": null
+}

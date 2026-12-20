@@ -1,0 +1,86 @@
+kayit sayilari: {'1B|g1': 459, '1B|g2': 492, '1B|g3': 108, '4B|g1': 459, '4B|g2': 492, '4B|g3': 108, '12B|g1': 459, '12B|g2': 492, '12B|g3': 107} | eksik: {('12B', 'g3'): 107}
+NOT: 12B g3 eksik (107/108); K-54 ekine gore 12B icin 3b raporlanmaz.
+####################################################################################################
+# K-54: Gemma 3 1B / 4B / 12B (ince ayarsiz; Kaggle T4; 3 tekrar)
+####################################################################################################
+
+model grup                                        kosul           gecerlilik  basl.  makroA  kazancA  makroB  makroG(n) kotulesen
+1B    1. grup (kontrollu bozma)                   amac              19/135    0.241   0.232   -0.010   0.025   0.184(8)      3/12
+1B    1. grup (kontrollu bozma)                   geri_bildirim     44/135    0.241   0.189   -0.052   0.035  0.126(10)      6/12
+4B    1. grup (kontrollu bozma)                   amac              62/135    0.241   0.232   -0.009   0.105  0.267(12)      2/12
+4B    1. grup (kontrollu bozma)                   geri_bildirim      7/135    0.241   0.236   -0.005   0.000   0.004(3)      3/12
+12B   1. grup (kontrollu bozma)                   amac              83/135    0.241   0.302   +0.061   0.176  0.350(12)      4/12
+12B   1. grup (kontrollu bozma)                   geri_bildirim     86/135    0.241   0.446   +0.205   0.362  0.501(12)      3/12
+1B    2. grup (gorulmeyen bozma)                  amac              44/246    0.207   0.196   -0.011   0.035  0.190(12)      5/16
+1B    2. grup (gorulmeyen bozma)                  geri_bildirim     83/246    0.207   0.171   -0.036   0.040  0.142(14)      8/16
+4B    2. grup (gorulmeyen bozma)                  amac             117/246    0.207   0.193   -0.014   0.100  0.185(16)      4/16
+4B    2. grup (gorulmeyen bozma)                  geri_bildirim     26/246    0.207   0.206   -0.001   0.018  0.234(10)      2/16
+12B   2. grup (gorulmeyen bozma)                  amac             118/246    0.207   0.250   +0.043   0.125  0.262(16)      5/16
+12B   2. grup (gorulmeyen bozma)                  geri_bildirim    124/246    0.207   0.337   +0.130   0.237  0.481(16)      3/16
+1B    3a (1. grubun gercek hata gorevleri)        amac               3/18     0.906   0.906   +0.000   0.138   0.829(1)       0/6
+1B    3a (1. grubun gercek hata gorevleri)        geri_bildirim      6/18     0.906   0.858   -0.048   0.251   0.753(3)       1/6
+4B    3a (1. grubun gercek hata gorevleri)        amac              10/18     0.906   0.892   -0.014   0.504   0.839(4)       1/6
+4B    3a (1. grubun gercek hata gorevleri)        geri_bildirim      0/18     0.906   0.906   +0.000   0.000       -(0)       0/6
+12B   3a (1. grubun gercek hata gorevleri)        amac              10/18     0.906   0.655   -0.251   0.278   0.433(5)       4/6
+12B   3a (1. grubun gercek hata gorevleri)        geri_bildirim      6/18     0.906   0.682   -0.224   0.088   0.298(4)       3/6
+1B    3b (SigmaHQ gecmisi, olculebilen gorevler)  amac               5/39     0.467   0.445   -0.022   0.026   0.237(4)       1/6
+1B    3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     11/39     0.467   0.427   -0.040   0.025   0.228(3)       2/6
+4B    3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              28/39     0.467   0.467   +0.000   0.306   0.561(5)       0/6
+4B    3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim      7/39     0.467   0.467   +0.000   0.038   0.157(3)       0/6
+
+=== URETIM (betimsel; A: gecersiz = 0) ===
+  1B    aciklama   gecerli  0/51  makroA=0.000 (n kural 16)
+  1B    ornekli    gecerli  0/51  makroA=0.000 (n kural 16)
+  1B    dongu      gecerli  0/51  makroA=0.000 (n kural 16)
+  4B    aciklama   gecerli  0/51  makroA=0.000 (n kural 16)
+  4B    ornekli    gecerli  0/51  makroA=0.000 (n kural 16)
+  4B    dongu      gecerli  0/51  makroA=0.000 (n kural 16)
+  12B   aciklama   gecerli  0/51  makroA=0.000 (n kural 16)
+  12B   ornekli    gecerli  3/51  makroA=0.011 (n kural 16)
+  12B   dongu      gecerli 19/51  makroA=0.081 (n kural 16)
+
+=== HOLM AILESI (8 test), BIRINCIL (A); kural duzeyinde kesin Wilcoxon ===
+  4B - 1B | 1. grup  | amac                          n=12 0.232->0.232 fark=+0.000 [-0.005; +0.005] iyi/kotu=3/1 r=+0.20 pW=0.8750 pIsaret=0.8750 Holm=1.0000
+  4B - 1B | 1. grup  | geri_bildirim                 n=12 0.189->0.236 fark=+0.048 [+0.009; +0.096] iyi/kotu=5/2 r=+0.79 pW=0.0781 pIsaret=0.0625 Holm=0.2344
+  4B - 1B | 2. grup  | amac                          n=16 0.196->0.193 fark=-0.003 [-0.034; +0.026] iyi/kotu=4/5 r=-0.02 pW=1.0000 pIsaret=0.8828 Holm=1.0000
+  4B - 1B | 2. grup  | geri_bildirim                 n=16 0.171->0.206 fark=+0.035 [+0.009; +0.065] iyi/kotu=8/2 r=+0.78 pW=0.0273 pIsaret=0.0293 Holm=0.1641
+  12B - 4B | 1. grup  | amac                         n=12 0.232->0.302 fark=+0.070 [+0.025; +0.126] iyi/kotu=9/2 r=+0.88 pW=0.0068 pIsaret=0.0059 Holm=0.0479
+  12B - 4B | 1. grup  | geri_bildirim                n=12 0.236->0.446 fark=+0.209 [+0.058; +0.377] iyi/kotu=8/3 r=+0.70 pW=0.0420 pIsaret=0.0342 Holm=0.1767
+  12B - 4B | 2. grup  | amac                         n=16 0.193->0.250 fark=+0.057 [+0.012; +0.102] iyi/kotu=11/4 r=+0.62 pW=0.0353 pIsaret=0.0328 Holm=0.1767
+  12B - 4B | 2. grup  | geri_bildirim                n=16 0.206->0.337 fark=+0.130 [+0.059; +0.199] iyi/kotu=12/3 r=+0.78 pW=0.0054 pIsaret=0.0042 Holm=0.0430
+
+=== HOLM AILESI (8 test), EK (B: gecersiz = 0); kural duzeyinde kesin Wilcoxon ===
+  4B - 1B | 1. grup  | amac                          n=12 0.025->0.105 fark=+0.079 [+0.030; +0.137] iyi/kotu=9/1 r=+0.85 pW=0.0137 pIsaret=0.0098 Holm=0.0820
+  4B - 1B | 1. grup  | geri_bildirim                 n=12 0.035->0.000 fark=-0.034 [-0.065; -0.009] iyi/kotu=0/7 r=-1.00 pW=0.0156 pIsaret=0.0156 Holm=0.0820
+  4B - 1B | 2. grup  | amac                          n=16 0.035->0.100 fark=+0.065 [+0.009; +0.126] iyi/kotu=10/3 r=+0.60 pW=0.0574 pIsaret=0.0513 Holm=0.1721
+  4B - 1B | 2. grup  | geri_bildirim                 n=16 0.040->0.018 fark=-0.022 [-0.048; +0.001] iyi/kotu=4/6 r=-0.45 pW=0.2324 pIsaret=0.1230 Holm=0.4648
+  12B - 4B | 1. grup  | amac                         n=12 0.105->0.176 fark=+0.071 [+0.020; +0.134] iyi/kotu=8/3 r=+0.76 pW=0.0244 pIsaret=0.0244 Holm=0.0977
+  12B - 4B | 1. grup  | geri_bildirim                n=12 0.000->0.362 fark=+0.362 [+0.245; +0.487] iyi/kotu=12/0 r=+1.00 pW=0.0005 pIsaret=0.0005 Holm=0.0034
+  12B - 4B | 2. grup  | amac                         n=16 0.100->0.125 fark=+0.025 [-0.018; +0.068] iyi/kotu=9/6 r=+0.33 pW=0.2769 pIsaret=0.2892 Holm=0.4648
+  12B - 4B | 2. grup  | geri_bildirim                n=16 0.018->0.237 fark=+0.219 [+0.153; +0.291] iyi/kotu=15/0 r=+1.00 pW=0.0001 pIsaret=0.0001 Holm=0.0005
+
+=== HOLM AILESI (8 test), EK (G: yalniz gecerli); kural duzeyinde kesin Wilcoxon ===
+  4B - 1B | 1. grup  | amac                          n= 8 0.184->0.350 fark=+0.166 [+0.001; +0.335] iyi/kotu=5/3 r=+0.50 pW=0.2500 pIsaret=0.1172 Holm=1.0000
+  4B - 1B | 1. grup  | geri_bildirim                 n= 3 0.171->0.004 fark=-0.166 [-0.297; -0.018] iyi/kotu=0/3 r=-1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000
+  4B - 1B | 2. grup  | amac                          n=12 0.190->0.201 fark=+0.011 [-0.145; +0.161] iyi/kotu=6/4 r=+0.09 pW=0.8457 pIsaret=0.8887 Holm=1.0000
+  4B - 1B | 2. grup  | geri_bildirim                 n= 9 0.172->0.260 fark=+0.088 [-0.158; +0.348] iyi/kotu=5/3 r=+0.39 pW=0.3828 pIsaret=0.5312 Holm=1.0000
+  12B - 4B | 1. grup  | amac                         n=12 0.267->0.350 fark=+0.083 [-0.030; +0.242] iyi/kotu=7/4 r=+0.30 pW=0.4131 pIsaret=0.3301 Holm=1.0000
+  12B - 4B | 1. grup  | geri_bildirim                n= 3 0.004->0.375 fark=+0.371 [+0.103; +0.559] iyi/kotu=3/0 r=+1.00 pW=0.2500 pIsaret=0.2500 Holm=1.0000
+  12B - 4B | 2. grup  | amac                         n=16 0.185->0.262 fark=+0.078 [-0.042; +0.191] iyi/kotu=9/6 r=+0.48 pW=0.1070 pIsaret=0.2361 Holm=0.7490
+  12B - 4B | 2. grup  | geri_bildirim                n=10 0.234->0.498 fark=+0.263 [+0.108; +0.417] iyi/kotu=8/2 r=+0.82 pW=0.0195 pIsaret=0.0156 Holm=0.1562
+
+=== BETIMSEL: 3a, 3b ve uretim (A) ===
+  4B - 1B | 3a  | amac                               n= 6 0.906->0.892 fark=-0.014 [-0.042; +0.000] iyi/kotu=0/1
+  4B - 1B | 3a  | geri_bildirim                      n= 6 0.858->0.906 fark=+0.048 [+0.000; +0.143] iyi/kotu=1/0
+  4B - 1B | 3b  | amac                               n= 6 0.445->0.467 fark=+0.022 [+0.000; +0.067] iyi/kotu=1/0
+  4B - 1B | 3b  | geri_bildirim                      n= 6 0.427->0.467 fark=+0.040 [+0.000; +0.085] iyi/kotu=2/0
+  4B - 1B | uretim | aciklama                        n=16 0.000->0.000 fark=+0.000 [+0.000; +0.000] iyi/kotu=0/0
+  4B - 1B | uretim | ornekli                         n=16 0.000->0.000 fark=+0.000 [+0.000; +0.000] iyi/kotu=0/0
+  4B - 1B | uretim | dongu                           n=16 0.000->0.000 fark=+0.000 [+0.000; +0.000] iyi/kotu=0/0
+  12B - 4B | 3a  | amac                              n= 6 0.892->0.655 fark=-0.237 [-0.437; -0.054] iyi/kotu=1/4
+  12B - 4B | 3a  | geri_bildirim                     n= 6 0.906->0.682 fark=-0.224 [-0.486; -0.026] iyi/kotu=1/3
+  12B - 4B | uretim | aciklama                       n=16 0.000->0.000 fark=+0.000 [+0.000; +0.000] iyi/kotu=0/0
+  12B - 4B | uretim | ornekli                        n=16 0.000->0.011 fark=+0.011 [+0.000; +0.032] iyi/kotu=3/0
+  12B - 4B | uretim | dongu                          n=16 0.000->0.081 fark=+0.081 [+0.029; +0.142] iyi/kotu=11/0
+
+-> sonuclar_loglar/istatistik_k54.json

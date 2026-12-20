@@ -1,0 +1,1614 @@
+{
+ "ana": {
+  "Llama 3.1 8B|1. grup amaç": {
+   "A": 0.23377013690042125,
+   "B": 0.14460858287819103,
+   "G": 0.2506686456462208,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 5,
+   "deneme": 135,
+   "gecerlilik": 0.5407407407407407,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|1. grup geri b.": {
+   "A": 0.25403049309870235,
+   "B": 0.1312993669171221,
+   "G": 0.21727231955341086,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 5,
+   "deneme": 135,
+   "gecerlilik": 0.5111111111111111,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|2. grup amaç": {
+   "A": 0.23927337411292254,
+   "B": 0.14785574656987271,
+   "G": 0.26874322838276293,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 6,
+   "deneme": 246,
+   "gecerlilik": 0.5284552845528455,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|2. grup geri b.": {
+   "A": 0.22762217214740027,
+   "B": 0.12790465112637078,
+   "G": 0.19802313380427697,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 7,
+   "deneme": 246,
+   "gecerlilik": 0.5487804878048781,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|3a amaç": {
+   "A": 0.8645403832161049,
+   "B": 0.2664827391058291,
+   "G": 0.8593378607809846,
+   "nG": 5,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 18,
+   "gecerlilik": 0.3333333333333333,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|3a geri b.": {
+   "A": 0.5061077130430576,
+   "B": 0.200552157487502,
+   "G": 0.3295514778738913,
+   "nG": 5,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 5,
+   "deneme": 18,
+   "gecerlilik": 0.6666666666666666,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|3b amaç": {
+   "A": 0.46551160509970574,
+   "B": 0.19774436090225564,
+   "G": 0.4083959899749373,
+   "nG": 5,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 1,
+   "deneme": 39,
+   "gecerlilik": 0.38461538461538464,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|3b geri b.": {
+   "A": 0.4886321264631843,
+   "B": 0.16225095614608723,
+   "G": 0.558018786041258,
+   "nG": 5,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 1,
+   "deneme": 39,
+   "gecerlilik": 0.41025641025641024,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|Üretim açıklama": {
+   "A": 0.18389772799514903,
+   "B": 0.18389772799514903,
+   "G": 0.2743255291560793,
+   "nG": 14,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.6274509803921569,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|Üretim örnekli": {
+   "A": 0.19630389678272742,
+   "B": 0.19630389678272742,
+   "G": 0.4111263120839734,
+   "nG": 12,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.4117647058823529,
+   "tekrar": 3
+  },
+  "Llama 3.1 8B|Üretim döngü": {
+   "A": 0.31317843197426853,
+   "B": 0.31317843197426853,
+   "G": 0.44184359022581593,
+   "nG": 15,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.7843137254901961,
+   "tekrar": 3
+  },
+  "Phi-4-mini|1. grup amaç": {
+   "A": 0.2099671450013073,
+   "B": 0.04412132179036332,
+   "G": 0.18329829366778894,
+   "nG": 8,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 6,
+   "deneme": 135,
+   "gecerlilik": 0.25925925925925924,
+   "tekrar": 3
+  },
+  "Phi-4-mini|1. grup geri b.": {
+   "A": 0.2402203063484254,
+   "B": 0.0648973613569322,
+   "G": 0.21508805162357536,
+   "nG": 9,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 4,
+   "deneme": 135,
+   "gecerlilik": 0.22962962962962963,
+   "tekrar": 3
+  },
+  "Phi-4-mini|2. grup amaç": {
+   "A": 0.18398008798775495,
+   "B": 0.042099012314743174,
+   "G": 0.14647972619883987,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 8,
+   "deneme": 246,
+   "gecerlilik": 0.2926829268292683,
+   "tekrar": 3
+  },
+  "Phi-4-mini|2. grup geri b.": {
+   "A": 0.1927962869155977,
+   "B": 0.02830905079424233,
+   "G": 0.11437341285753984,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 6,
+   "deneme": 246,
+   "gecerlilik": 0.2682926829268293,
+   "tekrar": 3
+  },
+  "Phi-4-mini|3a amaç": {
+   "A": 0.7627401837928153,
+   "B": 0.10160818713450293,
+   "G": 0.3536184210526316,
+   "nG": 4,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 3,
+   "deneme": 18,
+   "gecerlilik": 0.2777777777777778,
+   "tekrar": 3
+  },
+  "Phi-4-mini|3a geri b.": {
+   "A": 0.9060150375939848,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 18,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Phi-4-mini|3b amaç": {
+   "A": 0.4006828665867567,
+   "B": 0.05291005291005291,
+   "G": 0.47619047619047616,
+   "nG": 2,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 1,
+   "deneme": 39,
+   "gecerlilik": 0.1282051282051282,
+   "tekrar": 3
+  },
+  "Phi-4-mini|3b geri b.": {
+   "A": 0.4229050888089789,
+   "B": 0.02631578947368421,
+   "G": 0.1894736842105263,
+   "nG": 5,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 1,
+   "deneme": 39,
+   "gecerlilik": 0.20512820512820512,
+   "tekrar": 3
+  },
+  "Phi-4-mini|Üretim açıklama": {
+   "A": 0.0,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Phi-4-mini|Üretim örnekli": {
+   "A": 0.0,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Phi-4-mini|Üretim döngü": {
+   "A": 0.0,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|1. grup amaç": {
+   "A": 0.2542916527612109,
+   "B": 0.08318960951161682,
+   "G": 0.2419787071851588,
+   "nG": 11,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 2,
+   "deneme": 135,
+   "gecerlilik": 0.362962962962963,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|1. grup geri b.": {
+   "A": 0.2323419190404826,
+   "B": 0.00396351575456053,
+   "G": 0.07356550580431177,
+   "nG": 3,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 2,
+   "deneme": 135,
+   "gecerlilik": 0.037037037037037035,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|2. grup amaç": {
+   "A": 0.1934559210433669,
+   "B": 0.09993655837783871,
+   "G": 0.18471284925151232,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 4,
+   "deneme": 246,
+   "gecerlilik": 0.47560975609756095,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|2. grup geri b.": {
+   "A": 0.2063645348790907,
+   "B": 0.018005832566520972,
+   "G": 0.2341571773636991,
+   "nG": 10,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 2,
+   "deneme": 246,
+   "gecerlilik": 0.10569105691056911,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|3a amaç": {
+   "A": 0.9060150375939848,
+   "B": 0.3194444444444444,
+   "G": 0.9375,
+   "nG": 4,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 18,
+   "gecerlilik": 0.3333333333333333,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|3a geri b.": {
+   "A": 0.9060150375939848,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 18,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|3b amaç": {
+   "A": 0.4673495332534234,
+   "B": 0.3055840083300037,
+   "G": 0.560819439904108,
+   "nG": 5,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 39,
+   "gecerlilik": 0.717948717948718,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|3b geri b.": {
+   "A": 0.4673495332534234,
+   "B": 0.03752012882447665,
+   "G": 0.1570048309178744,
+   "nG": 3,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 39,
+   "gecerlilik": 0.1794871794871795,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|Üretim açıklama": {
+   "A": 0.0,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|Üretim örnekli": {
+   "A": 0.0,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Gemma 3 4B|Üretim döngü": {
+   "A": 0.0,
+   "B": 0.0,
+   "G": null,
+   "nG": 0,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.0,
+   "tekrar": 3
+  },
+  "Phi-LoRA|1. grup amaç": {
+   "A": 0.3660197590373839,
+   "B": 0.36485425787188275,
+   "G": 0.3660475090651339,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 135,
+   "gecerlilik": 0.9925925925925926,
+   "tekrar": 3
+  },
+  "Phi-LoRA|1. grup geri b.": {
+   "A": 0.4136639933940043,
+   "B": 0.411448711854339,
+   "G": 0.41366264808321956,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 1,
+   "deneme": 135,
+   "gecerlilik": 0.9777777777777777,
+   "tekrar": 3
+  },
+  "Phi-LoRA|2. grup amaç": {
+   "A": 0.202489775063021,
+   "B": 0.2024568109279999,
+   "G": 0.202489775063021,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 8,
+   "deneme": 246,
+   "gecerlilik": 0.9959349593495935,
+   "tekrar": 3
+  },
+  "Phi-LoRA|2. grup geri b.": {
+   "A": 0.21962941600256763,
+   "B": 0.21356460118775283,
+   "G": 0.21806536966878448,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 5,
+   "deneme": 246,
+   "gecerlilik": 0.9878048780487805,
+   "tekrar": 3
+  },
+  "Phi-LoRA|3a amaç": {
+   "A": 0.7885547201336675,
+   "B": 0.7885547201336675,
+   "G": 0.7885547201336675,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Phi-LoRA|3a geri b.": {
+   "A": 0.6443318794822553,
+   "B": 0.5887763239266999,
+   "G": 0.6443318794822553,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 4,
+   "deneme": 18,
+   "gecerlilik": 0.9444444444444444,
+   "tekrar": 3
+  },
+  "Phi-LoRA|3b amaç": {
+   "A": 0.4208116910634072,
+   "B": 0.4208116910634072,
+   "G": 0.4208116910634072,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 39,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Phi-LoRA|3b geri b.": {
+   "A": 0.5291748929749963,
+   "B": 0.5291748929749963,
+   "G": 0.5291748929749963,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 1,
+   "deneme": 39,
+   "gecerlilik": 0.9743589743589743,
+   "tekrar": 3
+  },
+  "Phi-LoRA|Üretim açıklama": {
+   "A": 0.0314641429523175,
+   "B": 0.0314641429523175,
+   "G": 0.09652295295200025,
+   "nG": 8,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.21568627450980393,
+   "tekrar": 3
+  },
+  "Phi-LoRA|Üretim örnekli": {
+   "A": 0.39906608347048167,
+   "B": 0.39906608347048167,
+   "G": 0.45976092248563316,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.9019607843137255,
+   "tekrar": 3
+  },
+  "Phi-LoRA|Üretim döngü": {
+   "A": 0.5163651217464318,
+   "B": 0.5163651217464318,
+   "G": 0.5163651217464318,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|1. grup amaç": {
+   "A": 0.6703623947777669,
+   "B": 0.6703623947777669,
+   "G": 0.6703623947777669,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 135,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|1. grup geri b.": {
+   "A": 0.7084659679656206,
+   "B": 0.7084659679656206,
+   "G": 0.7084659679656206,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 135,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|2. grup amaç": {
+   "A": 0.23172003233655103,
+   "B": 0.23172003233655103,
+   "G": 0.23172003233655103,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 7,
+   "deneme": 246,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|2. grup geri b.": {
+   "A": 0.2590250253835975,
+   "B": 0.2590250253835975,
+   "G": 0.2590250253835975,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 6,
+   "deneme": 246,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|3a amaç": {
+   "A": 0.7790100250626565,
+   "B": 0.7790100250626565,
+   "G": 0.7790100250626565,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 3,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|3a geri b.": {
+   "A": 0.7810150375939848,
+   "B": 0.7810150375939848,
+   "G": 0.7810150375939848,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 3,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|3b amaç": {
+   "A": 0.36058298705665354,
+   "B": 0.36058298705665354,
+   "G": 0.36058298705665354,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 4,
+   "deneme": 39,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|3b geri b.": {
+   "A": 0.4526030064051343,
+   "B": 0.39997142745776587,
+   "G": 0.39997142745776587,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 39,
+   "gecerlilik": 0.9487179487179487,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|Üretim açıklama": {
+   "A": 0.3400473880408091,
+   "B": 0.3400473880408091,
+   "G": 0.3400473880408091,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|Üretim örnekli": {
+   "A": 0.5277650799704575,
+   "B": 0.5277650799704575,
+   "G": 0.5277650799704575,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (sentetik)|Üretim döngü": {
+   "A": 0.4703966640856885,
+   "B": 0.4703966640856885,
+   "G": 0.4703966640856885,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|1. grup amaç": {
+   "A": 0.6588658388423161,
+   "B": 0.6588658388423161,
+   "G": 0.6588658388423161,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 135,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|1. grup geri b.": {
+   "A": 0.6250888146521075,
+   "B": 0.6250888146521075,
+   "G": 0.6250888146521075,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 2,
+   "deneme": 135,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|2. grup amaç": {
+   "A": 0.2180463645888483,
+   "B": 0.2180463645888483,
+   "G": 0.2180463645888483,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 6,
+   "deneme": 246,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|2. grup geri b.": {
+   "A": 0.2359597502397499,
+   "B": 0.2359597502397499,
+   "G": 0.2359597502397499,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 6,
+   "deneme": 246,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|3a amaç": {
+   "A": 0.8296261487050961,
+   "B": 0.8296261487050961,
+   "G": 0.8296261487050961,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|3a geri b.": {
+   "A": 0.8583959899749374,
+   "B": 0.8583959899749374,
+   "G": 0.8583959899749374,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 1,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|3b amaç": {
+   "A": 0.31909907619289773,
+   "B": 0.31909907619289773,
+   "G": 0.31909907619289773,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 4,
+   "deneme": 39,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|3b geri b.": {
+   "A": 0.4218907405649858,
+   "B": 0.4218907405649858,
+   "G": 0.4218907405649858,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 3,
+   "deneme": 39,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|Üretim açıklama": {
+   "A": 0.39100893669725023,
+   "B": 0.39100893669725023,
+   "G": 0.39100893669725023,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|Üretim örnekli": {
+   "A": 0.5063363907858713,
+   "B": 0.5063363907858713,
+   "G": 0.5063363907858713,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örneksiz)|Üretim döngü": {
+   "A": 0.48304511278195483,
+   "B": 0.48304511278195483,
+   "G": 0.48304511278195483,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|1. grup amaç": {
+   "A": 0.5287095608418225,
+   "B": 0.5287095608418225,
+   "G": 0.5287095608418225,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 135,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|1. grup geri b.": {
+   "A": 0.6100366814023145,
+   "B": 0.6100366814023145,
+   "G": 0.6100366814023145,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 135,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|2. grup amaç": {
+   "A": 0.30859126876092485,
+   "B": 0.30459126876092485,
+   "G": 0.30659126876092485,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 4,
+   "deneme": 246,
+   "gecerlilik": 0.9959349593495935,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|2. grup geri b.": {
+   "A": 0.3328524658661658,
+   "B": 0.3265338289152614,
+   "G": 0.33396699181717426,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 2,
+   "deneme": 246,
+   "gecerlilik": 0.9715447154471545,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|3a amaç": {
+   "A": 0.7982108047897521,
+   "B": 0.7982108047897521,
+   "G": 0.7982108047897521,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 3,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|3a geri b.": {
+   "A": 0.7260430487984667,
+   "B": 0.7260430487984667,
+   "G": 0.7260430487984667,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 4,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|3b amaç": {
+   "A": 0.47042667054108694,
+   "B": 0.47042667054108694,
+   "G": 0.47042667054108694,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 1,
+   "deneme": 39,
+   "gecerlilik": 0.9743589743589743,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|3b geri b.": {
+   "A": 0.5224272162375391,
+   "B": 0.5224272162375391,
+   "G": 0.5224272162375391,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 39,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|Üretim açıklama": {
+   "A": 0.34345933939145146,
+   "B": 0.34345933939145146,
+   "G": 0.34345933939145146,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.9607843137254902,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|Üretim örnekli": {
+   "A": 0.5330839911722265,
+   "B": 0.5330839911722265,
+   "G": 0.5330839911722265,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, gerçek örnekli)|Üretim döngü": {
+   "A": 0.6276316503032189,
+   "B": 0.6276316503032189,
+   "G": 0.6276316503032189,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|1. grup amaç": {
+   "A": 0.5778781653598662,
+   "B": 0.5597300172117182,
+   "G": 0.5734337209154218,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 2,
+   "deneme": 135,
+   "gecerlilik": 0.9777777777777777,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|1. grup geri b.": {
+   "A": 0.6097840796892924,
+   "B": 0.6097840796892924,
+   "G": 0.6097840796892924,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 135,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|2. grup amaç": {
+   "A": 0.27965613021902475,
+   "B": 0.27965613021902475,
+   "G": 0.27965613021902475,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 2,
+   "deneme": 246,
+   "gecerlilik": 0.991869918699187,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|2. grup geri b.": {
+   "A": 0.3502924636961212,
+   "B": 0.34138042665908414,
+   "G": 0.35399616739982487,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 4,
+   "deneme": 246,
+   "gecerlilik": 0.975609756097561,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|3a amaç": {
+   "A": 0.9060150375939848,
+   "B": 0.9060150375939848,
+   "G": 0.9060150375939848,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 18,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|3a geri b.": {
+   "A": 0.8443868509657984,
+   "B": 0.7983342193868509,
+   "G": 0.8443868509657984,
+   "nG": 6,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 18,
+   "gecerlilik": 0.9444444444444444,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|3b amaç": {
+   "A": 0.4418968902950596,
+   "B": 0.4418968902950596,
+   "G": 0.4418968902950596,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 39,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|3b geri b.": {
+   "A": 0.4689209952987043,
+   "B": 0.4689209952987043,
+   "G": 0.4689209952987043,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 2,
+   "deneme": 39,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|Üretim açıklama": {
+   "A": 0.37444923371647504,
+   "B": 0.37444923371647504,
+   "G": 0.37444923371647504,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 0.9803921568627451,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|Üretim örnekli": {
+   "A": 0.4301963350422228,
+   "B": 0.4301963350422228,
+   "G": 0.4301963350422228,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Llama-LoRA (K-53, tam)|Üretim döngü": {
+   "A": 0.4446647598719867,
+   "B": 0.4446647598719867,
+   "G": 0.4446647598719867,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 51,
+   "gecerlilik": 1.0,
+   "tekrar": 3
+  },
+  "Claude Sonnet 5.5 (referans)|1. grup amaç": {
+   "A": 0.860890413707315,
+   "B": 0.8337912087912088,
+   "G": 0.9037698412698413,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 45,
+   "gecerlilik": 0.8888888888888888,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|1. grup geri b.": {
+   "A": 0.9675943817391186,
+   "B": 0.9548386189833558,
+   "G": 0.9887061403508772,
+   "nG": 12,
+   "S": 0.24109203461090903,
+   "n_kural": 12,
+   "kotulesen": 0,
+   "deneme": 45,
+   "gecerlilik": 0.9555555555555556,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|2. grup amaç": {
+   "A": 0.931407700902105,
+   "B": 0.9205513784461152,
+   "G": 0.9686795112781955,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 0,
+   "deneme": 82,
+   "gecerlilik": 0.9512195121951219,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|2. grup geri b.": {
+   "A": 0.9304754530029453,
+   "B": 0.9225603070175439,
+   "G": 0.9818987573099416,
+   "nG": 16,
+   "S": 0.20701857366851953,
+   "n_kural": 16,
+   "kotulesen": 0,
+   "deneme": 82,
+   "gecerlilik": 0.9390243902439024,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|3a amaç": {
+   "A": 0.9060150375939848,
+   "B": 0.7393483709273183,
+   "G": 0.887218045112782,
+   "nG": 5,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 6,
+   "gecerlilik": 0.8333333333333334,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|3a geri b.": {
+   "A": 1.0,
+   "B": 0.6666666666666666,
+   "G": 1.0,
+   "nG": 4,
+   "S": 0.9060150375939848,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 6,
+   "gecerlilik": 0.6666666666666666,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|3b amaç": {
+   "A": 0.9317460317460317,
+   "B": 0.9206349206349206,
+   "G": 0.9527777777777778,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 13,
+   "gecerlilik": 0.9230769230769231,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|3b geri b.": {
+   "A": 0.9611111111111111,
+   "B": 0.9500000000000001,
+   "G": 0.9833333333333334,
+   "nG": 6,
+   "S": 0.4673495332534234,
+   "n_kural": 6,
+   "kotulesen": 0,
+   "deneme": 13,
+   "gecerlilik": 0.9230769230769231,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|Üretim açıklama": {
+   "A": 0.9813988095238095,
+   "B": 0.9813988095238095,
+   "G": 0.9813988095238095,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 17,
+   "gecerlilik": 1.0,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|Üretim örnekli": {
+   "A": 0.9813988095238095,
+   "B": 0.9813988095238095,
+   "G": 0.9813988095238095,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 17,
+   "gecerlilik": 1.0,
+   "tekrar": 1
+  },
+  "Claude Sonnet 5.5 (referans)|Üretim döngü": {
+   "A": 0.96875,
+   "B": 0.96875,
+   "G": 0.96875,
+   "nG": 16,
+   "S": null,
+   "n_kural": 16,
+   "kotulesen": null,
+   "deneme": 17,
+   "gecerlilik": 1.0,
+   "tekrar": 1
+  }
+ },
+ "hata_turu": {
+  "Eksik değer (kapsamı daraltır)|görülen|Llama 3.1 8B": {
+   "basari": 0.11904761904761904,
+   "kazanc": 0.0596071403471783,
+   "cikti": 42
+  },
+  "Eksik değer (kapsamı daraltır)|görülen|Llama-LoRA (sentetik)": {
+   "basari": 0.2619047619047619,
+   "kazanc": 0.1820460305334255,
+   "cikti": 42
+  },
+  "Eksik değer (kapsamı daraltır)|görülen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.2857142857142857,
+   "kazanc": 0.1401986986079095,
+   "cikti": 42
+  },
+  "Eksik değer (kapsamı daraltır)|görülen|Claude Sonnet 5.5 (referans)": {
+   "basari": 0.9285714285714286,
+   "kazanc": 0.6393017886271657,
+   "cikti": 14
+  },
+  "Eksik \"all\" değeri (genişletir)|görülen|Llama 3.1 8B": {
+   "basari": 0.0,
+   "kazanc": -0.14788263414505193,
+   "cikti": 15
+  },
+  "Eksik \"all\" değeri (genişletir)|görülen|Llama-LoRA (sentetik)": {
+   "basari": 0.5333333333333333,
+   "kazanc": 0.04738816738816739,
+   "cikti": 15
+  },
+  "Eksik \"all\" değeri (genişletir)|görülen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.4666666666666667,
+   "kazanc": 0.07171717171717171,
+   "cikti": 15
+  },
+  "Eksik \"all\" değeri (genişletir)|görülen|Claude Sonnet 5.5 (referans)": {
+   "basari": 0.8,
+   "kazanc": 0.3018181818181819,
+   "cikti": 5
+  },
+  "Yanlış operatör: contains → eşit|görülen|Llama 3.1 8B": {
+   "basari": 0.16666666666666666,
+   "kazanc": 0.027447089947089953,
+   "cikti": 24
+  },
+  "Yanlış operatör: contains → eşit|görülen|Llama-LoRA (sentetik)": {
+   "basari": 1.0,
+   "kazanc": 0.8110119047619048,
+   "cikti": 24
+  },
+  "Yanlış operatör: contains → eşit|görülen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.8333333333333334,
+   "kazanc": 0.6870039682539683,
+   "cikti": 24
+  },
+  "Yanlış operatör: contains → eşit|görülen|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.8839285714285714,
+   "cikti": 8
+  },
+  "Eksik koşul|görülen|Llama 3.1 8B": {
+   "basari": 0.0,
+   "kazanc": -0.0666204542658031,
+   "cikti": 27
+  },
+  "Eksik koşul|görülen|Llama-LoRA (sentetik)": {
+   "basari": 0.2222222222222222,
+   "kazanc": 0.05715160473551245,
+   "cikti": 27
+  },
+  "Eksik koşul|görülen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.2222222222222222,
+   "kazanc": 0.0424488033762828,
+   "cikti": 27
+  },
+  "Eksik koşul|görülen|Claude Sonnet 5.5 (referans)": {
+   "basari": 0.7777777777777778,
+   "kazanc": 0.5198176855747279,
+   "cikti": 9
+  },
+  "Yanlış bağlaç: all of → 1 of|görülen|Llama 3.1 8B": {
+   "basari": 0.14285714285714285,
+   "kazanc": -0.03976346413100062,
+   "cikti": 21
+  },
+  "Yanlış bağlaç: all of → 1 of|görülen|Llama-LoRA (sentetik)": {
+   "basari": 0.8571428571428571,
+   "kazanc": 0.5982184261151953,
+   "cikti": 21
+  },
+  "Yanlış bağlaç: all of → 1 of|görülen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.7142857142857143,
+   "kazanc": 0.41959231311321316,
+   "cikti": 21
+  },
+  "Yanlış bağlaç: all of → 1 of|görülen|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.7803329385868506,
+   "cikti": 7
+  },
+  "Yanlış operatör|görülmeyen|Llama 3.1 8B": {
+   "basari": 0.1111111111111111,
+   "kazanc": 0.04738271604938271,
+   "cikti": 45
+  },
+  "Yanlış operatör|görülmeyen|Llama-LoRA (sentetik)": {
+   "basari": 0.1111111111111111,
+   "kazanc": 0.06141257536606373,
+   "cikti": 45
+  },
+  "Yanlış operatör|görülmeyen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.28888888888888886,
+   "kazanc": 0.2556293835363603,
+   "cikti": 45
+  },
+  "Yanlış operatör|görülmeyen|Claude Sonnet 5.5 (referans)": {
+   "basari": 0.8666666666666667,
+   "kazanc": 0.8286821705426356,
+   "cikti": 15
+  },
+  "Fazladan koşul|görülmeyen|Llama 3.1 8B": {
+   "basari": 0.041666666666666664,
+   "kazanc": 0.02768640350877193,
+   "cikti": 48
+  },
+  "Fazladan koşul|görülmeyen|Llama-LoRA (sentetik)": {
+   "basari": 0.020833333333333332,
+   "kazanc": 0.010416666666666666,
+   "cikti": 48
+  },
+  "Fazladan koşul|görülmeyen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.10416666666666667,
+   "kazanc": 0.044504036359013475,
+   "cikti": 48
+  },
+  "Fazladan koşul|görülmeyen|Claude Sonnet 5.5 (referans)": {
+   "basari": 0.875,
+   "kazanc": 0.7212536549707602,
+   "cikti": 16
+  },
+  "Yanlış alan seçimi|görülmeyen|Llama 3.1 8B": {
+   "basari": 0.14285714285714285,
+   "kazanc": 0.07874396135265702,
+   "cikti": 42
+  },
+  "Yanlış alan seçimi|görülmeyen|Llama-LoRA (sentetik)": {
+   "basari": 0.07142857142857142,
+   "kazanc": -0.009523809523809526,
+   "cikti": 42
+  },
+  "Yanlış alan seçimi|görülmeyen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.21428571428571427,
+   "kazanc": 0.08884588023243485,
+   "cikti": 42
+  },
+  "Yanlış alan seçimi|görülmeyen|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.7457184628237261,
+   "cikti": 14
+  },
+  "Yanlış mantıksal bağlaç|görülmeyen|Llama 3.1 8B": {
+   "basari": 0.125,
+   "kazanc": 0.0810965863019384,
+   "cikti": 24
+  },
+  "Yanlış mantıksal bağlaç|görülmeyen|Llama-LoRA (sentetik)": {
+   "basari": 0.20833333333333334,
+   "kazanc": 0.1473302842081621,
+   "cikti": 24
+  },
+  "Yanlış mantıksal bağlaç|görülmeyen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.30233615929288987,
+   "cikti": 24
+  },
+  "Yanlış mantıksal bağlaç|görülmeyen|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.9071523000403005,
+   "cikti": 8
+  },
+  "Kapsamı aşırı genişletme (değer kısaltma)|görülmeyen|Llama 3.1 8B": {
+   "basari": 0.08333333333333333,
+   "kazanc": -0.05163424075871692,
+   "cikti": 36
+  },
+  "Kapsamı aşırı genişletme (değer kısaltma)|görülmeyen|Llama-LoRA (sentetik)": {
+   "basari": 0.3333333333333333,
+   "kazanc": -0.06491733764688164,
+   "cikti": 36
+  },
+  "Kapsamı aşırı genişletme (değer kısaltma)|görülmeyen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.19444444444444445,
+   "kazanc": -0.05326434676007968,
+   "cikti": 36
+  },
+  "Kapsamı aşırı genişletme (değer kısaltma)|görülmeyen|Claude Sonnet 5.5 (referans)": {
+   "basari": 0.9166666666666666,
+   "kazanc": 0.5409638304669334,
+   "cikti": 12
+  },
+  "Kapsamı aşırı daraltma (yazım hatası)|görülmeyen|Llama 3.1 8B": {
+   "basari": 0.08888888888888889,
+   "kazanc": -0.01795455960161843,
+   "cikti": 45
+  },
+  "Kapsamı aşırı daraltma (yazım hatası)|görülmeyen|Llama-LoRA (sentetik)": {
+   "basari": 0.3111111111111111,
+   "kazanc": 0.20997637885563583,
+   "cikti": 45
+  },
+  "Kapsamı aşırı daraltma (yazım hatası)|görülmeyen|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.35555555555555557,
+   "kazanc": 0.22610550795750034,
+   "cikti": 45
+  },
+  "Kapsamı aşırı daraltma (yazım hatası)|görülmeyen|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.7352437608886225,
+   "cikti": 15
+  },
+  "Eksik değer|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.0,
+   "kazanc": -0.016839199447895106,
+   "cikti": 9
+  },
+  "Eksik değer|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.0,
+   "kazanc": -0.1221938050582552,
+   "cikti": 9
+  },
+  "Eksik değer|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.010582010582010594,
+   "cikti": 9
+  },
+  "Eksik değer|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.47964113181504486,
+   "cikti": 3
+  },
+  "Fazla seçim + eksik değer|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.1111111111111111,
+   "kazanc": -0.016402116402116397,
+   "cikti": 9
+  },
+  "Fazla seçim + eksik değer|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.2222222222222222,
+   "kazanc": 0.01234567901234569,
+   "cikti": 9
+  },
+  "Fazla seçim + eksik değer|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.3333333333333333,
+   "kazanc": -0.011372989150766892,
+   "cikti": 9
+  },
+  "Fazla seçim + eksik değer|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 0.6666666666666666,
+   "kazanc": 0.4444444444444445,
+   "cikti": 3
+  },
+  "Eksik filtre + fazla değer|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.017543859649122823,
+   "cikti": 3
+  },
+  "Eksik filtre + fazla değer|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.0,
+   "kazanc": -0.3157894736842105,
+   "cikti": 3
+  },
+  "Eksik filtre + fazla değer|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.017543859649122823,
+   "cikti": 3
+  },
+  "Eksik filtre + fazla değer|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.052631578947368474,
+   "cikti": 1
+  },
+  "Eksik seçim (eksik koşul)|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Eksik seçim (eksik koşul)|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Eksik seçim (eksik koşul)|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Eksik seçim (eksik koşul)|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.19999999999999996,
+   "cikti": 1
+  },
+  "Fazla geniş filtre + fazla değer|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.017543859649122823,
+   "cikti": 3
+  },
+  "Fazla geniş filtre + fazla değer|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.0,
+   "kazanc": -0.3157894736842105,
+   "cikti": 3
+  },
+  "Fazla geniş filtre + fazla değer|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.017543859649122823,
+   "cikti": 3
+  },
+  "Fazla geniş filtre + fazla değer|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.052631578947368474,
+   "cikti": 1
+  },
+  "Yanlış alan seçimi|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.0299625468164794,
+   "cikti": 3
+  },
+  "Yanlış alan seçimi|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.01596806387225549,
+   "cikti": 3
+  },
+  "Yanlış alan seçimi|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.10666666666666667,
+   "cikti": 3
+  },
+  "Yanlış alan seçimi|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 1.0,
+   "cikti": 1
+  },
+  "Yanlış operatör (all)|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.02962962962962963,
+   "cikti": 3
+  },
+  "Yanlış operatör (all)|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Yanlış operatör (all)|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Yanlış operatör (all)|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 1.0,
+   "cikti": 1
+  },
+  "Yanlış operatör (contains eksik)|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.3333333333333333,
+   "kazanc": 0.26666666666666666,
+   "cikti": 3
+  },
+  "Yanlış operatör (contains eksik)|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 1.0,
+   "kazanc": 0.8000000000000002,
+   "cikti": 3
+  },
+  "Yanlış operatör (contains eksik)|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.6666666666666666,
+   "kazanc": 0.5333333333333333,
+   "cikti": 3
+  },
+  "Yanlış operatör (contains eksik)|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 0.8,
+   "cikti": 1
+  },
+  "Yanlış operatör (endswith)|gerçek (3b)|Llama 3.1 8B": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Yanlış operatör (endswith)|gerçek (3b)|Llama-LoRA (sentetik)": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Yanlış operatör (endswith)|gerçek (3b)|Llama-LoRA (K-53, gerçek örnekli)": {
+   "basari": 0.0,
+   "kazanc": 0.0,
+   "cikti": 3
+  },
+  "Yanlış operatör (endswith)|gerçek (3b)|Claude Sonnet 5.5 (referans)": {
+   "basari": 1.0,
+   "kazanc": 1.0,
+   "cikti": 1
+  }
+ },
+ "destek": {
+  "regedit_import_keys": 1,
+  "powershell_encode": 16,
+  "net_user_add": 2,
+  "powershell_base64_invoke": 13,
+  "powershell_set_policies_to_unsecure_level": 10,
+  "sc_stop_service": 1,
+  "schtasks_creation": 5,
+  "sysinternals_sysmon_config_update": 0,
+  "susp_local_system_owner_account_discovery": 3,
+  "powershell_download_iex": 3,
+  "cmd_del_execution": 4,
+  "csc_susp_dynamic_compilation": 89,
+  "sc_create_service": 1,
+  "certutil_download": 11,
+  "bitsadmin_download": 3,
+  "hostname_execution": 1,
+  "reg_dumping_sensitive_hives": 1
+ },
+ "karsilastirilan_hucre": 202
+}

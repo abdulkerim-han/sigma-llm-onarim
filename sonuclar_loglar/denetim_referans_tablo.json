@@ -1,0 +1,148 @@
+{
+ "tablo": [
+  {
+   "grup": "g1 kontrollu_bozma",
+   "kosul": "amac",
+   "deneme": 45,
+   "n_kural": 12,
+   "gecerlilik": 0.889,
+   "baslangic_F1": 0.241,
+   "makro_F1_A": 0.861,
+   "makro_F1_B": 0.834,
+   "makro_F1_G": 0.904,
+   "n_kural_G": 12
+  },
+  {
+   "grup": "g1 kontrollu_bozma",
+   "kosul": "geri_bildirim",
+   "deneme": 45,
+   "n_kural": 12,
+   "gecerlilik": 0.956,
+   "baslangic_F1": 0.241,
+   "makro_F1_A": 0.968,
+   "makro_F1_B": 0.955,
+   "makro_F1_G": 0.989,
+   "n_kural_G": 12
+  },
+  {
+   "grup": "3a (g1 gercek_hata)",
+   "kosul": "amac",
+   "deneme": 6,
+   "n_kural": 6,
+   "gecerlilik": 0.833,
+   "baslangic_F1": 0.906,
+   "makro_F1_A": 0.906,
+   "makro_F1_B": 0.739,
+   "makro_F1_G": 0.887,
+   "n_kural_G": 5
+  },
+  {
+   "grup": "3a (g1 gercek_hata)",
+   "kosul": "geri_bildirim",
+   "deneme": 6,
+   "n_kural": 6,
+   "gecerlilik": 0.667,
+   "baslangic_F1": 0.906,
+   "makro_F1_A": 1.0,
+   "makro_F1_B": 0.667,
+   "makro_F1_G": 1.0,
+   "n_kural_G": 4
+  },
+  {
+   "grup": "uretim",
+   "kosul": "aciklama",
+   "deneme": 17,
+   "n_kural": 16,
+   "gecerlilik": 1.0,
+   "baslangic_F1": null,
+   "makro_F1_A": 0.981,
+   "makro_F1_B": 0.981,
+   "makro_F1_G": 0.981,
+   "n_kural_G": 16
+  },
+  {
+   "grup": "uretim",
+   "kosul": "ornekli",
+   "deneme": 17,
+   "n_kural": 16,
+   "gecerlilik": 1.0,
+   "baslangic_F1": null,
+   "makro_F1_A": 0.981,
+   "makro_F1_B": 0.981,
+   "makro_F1_G": 0.981,
+   "n_kural_G": 16
+  },
+  {
+   "grup": "uretim",
+   "kosul": "dongu",
+   "deneme": 17,
+   "n_kural": 16,
+   "gecerlilik": 1.0,
+   "baslangic_F1": null,
+   "makro_F1_A": 0.969,
+   "makro_F1_B": 0.969,
+   "makro_F1_G": 0.969,
+   "n_kural_G": 16
+  },
+  {
+   "grup": "g2 gorulmeyen bozma",
+   "kosul": "amac",
+   "deneme": 82,
+   "n_kural": 16,
+   "gecerlilik": 0.951,
+   "baslangic_F1": 0.207,
+   "makro_F1_A": 0.931,
+   "makro_F1_B": 0.921,
+   "makro_F1_G": 0.969,
+   "n_kural_G": 16
+  },
+  {
+   "grup": "g2 gorulmeyen bozma",
+   "kosul": "geri_bildirim",
+   "deneme": 82,
+   "n_kural": 16,
+   "gecerlilik": 0.939,
+   "baslangic_F1": 0.207,
+   "makro_F1_A": 0.93,
+   "makro_F1_B": 0.923,
+   "makro_F1_G": 0.982,
+   "n_kural_G": 16
+  },
+  {
+   "grup": "3b (g3, testte olculen)",
+   "kosul": "amac",
+   "deneme": 13,
+   "n_kural": 6,
+   "gecerlilik": 0.923,
+   "baslangic_F1": 0.467,
+   "makro_F1_A": 0.932,
+   "makro_F1_B": 0.921,
+   "makro_F1_G": 0.953,
+   "n_kural_G": 6
+  },
+  {
+   "grup": "3b (g3, testte olculen)",
+   "kosul": "geri_bildirim",
+   "deneme": 13,
+   "n_kural": 6,
+   "gecerlilik": 0.923,
+   "baslangic_F1": 0.467,
+   "makro_F1_A": 0.961,
+   "makro_F1_B": 0.95,
+   "makro_F1_G": 0.983,
+   "n_kural_G": 6
+  }
+ ],
+ "toplam": {
+  "cagri": 709,
+  "liste_fiyati_usd": 10.1417,
+  "cagri_grup": {
+   "g1": 299,
+   "g2": 328,
+   "g3": 82
+  },
+  "girdi_token": 1963594,
+  "cikti_token": 475416
+ },
+ "not_": "betimsel, test yok; tekrar 1; A: gecersiz duzeltme=baslangic, gecersiz uretim=0; B: gecersiz=0; G: yalniz gecerli"
+}

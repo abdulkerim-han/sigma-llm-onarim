@@ -1,0 +1,269 @@
+
+=== llama ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 492
+  TAMAM  model alani ['llama3.1:8b']
+  TAMAM  tur_grubu ['gorulmeyen_bozma']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (82 gorev)
+  TAMAM  her kosul x tekrar icin 82 kayit: {('amac', 0): 82, ('amac', 1): 82, ('amac', 2): 82, ('geri_bildirim', 0): 82, ('geri_bildirim', 1): 82, ('geri_bildirim', 2): 82}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (246 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 231/246
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 130/246 (ozet.json 130/246)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.278 (ozet.json 0.278)
+  TAMAM  amac: baslangic F1 0.21 (ozet.json 0.21)
+  TAMAM  geri_bildirim: gecerli 135/246 (ozet.json 135/246)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.228 (ozet.json 0.228)
+  TAMAM  geri_bildirim: baslangic F1 0.21 (ozet.json 0.21)
+
+=== llama-g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 108
+  TAMAM  model alani ['llama3.1:8b']
+  TAMAM  tur_grubu ['gercek_gecmis']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (18 gorev)
+  TAMAM  her kosul x tekrar icin 18 kayit: {('amac', 0): 18, ('amac', 1): 18, ('amac', 2): 18, ('geri_bildirim', 0): 18, ('geri_bildirim', 1): 18, ('geri_bildirim', 2): 18}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (54 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 54/54
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 20/54 (ozet.json 20/54)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.466 (ozet.json 0.466)
+  TAMAM  amac: baslangic F1 0.57 (ozet.json 0.57)
+  TAMAM  geri_bildirim: gecerli 23/54 (ozet.json 23/54)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.387 (ozet.json 0.387)
+  TAMAM  geri_bildirim: baslangic F1 0.57 (ozet.json 0.57)
+
+=== gemma ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 492
+  TAMAM  model alani ['gemma3:4b']
+  TAMAM  tur_grubu ['gorulmeyen_bozma']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (82 gorev)
+  TAMAM  her kosul x tekrar icin 82 kayit: {('amac', 0): 82, ('amac', 1): 82, ('amac', 2): 82, ('geri_bildirim', 0): 82, ('geri_bildirim', 1): 82, ('geri_bildirim', 2): 82}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (246 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 231/246
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 117/246 (ozet.json 117/246)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.219 (ozet.json 0.219)
+  TAMAM  amac: baslangic F1 0.21 (ozet.json 0.21)
+  TAMAM  geri_bildirim: gecerli 26/246 (ozet.json 26/246)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.161 (ozet.json 0.161)
+  TAMAM  geri_bildirim: baslangic F1 0.21 (ozet.json 0.21)
+
+=== gemma-g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 108
+  TAMAM  model alani ['gemma3:4b']
+  TAMAM  tur_grubu ['gercek_gecmis']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (18 gorev)
+  TAMAM  her kosul x tekrar icin 18 kayit: {('amac', 0): 18, ('amac', 1): 18, ('amac', 2): 18, ('geri_bildirim', 0): 18, ('geri_bildirim', 1): 18, ('geri_bildirim', 2): 18}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (54 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 54/54
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 32/54 (ozet.json 32/54)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.483 (ozet.json 0.483)
+  TAMAM  amac: baslangic F1 0.57 (ozet.json 0.57)
+  TAMAM  geri_bildirim: gecerli 7/54 (ozet.json 7/54)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.222 (ozet.json 0.222)
+  TAMAM  geri_bildirim: baslangic F1 0.57 (ozet.json 0.57)
+
+=== phi ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 492
+  TAMAM  model alani ['phi4-mini']
+  TAMAM  tur_grubu ['gorulmeyen_bozma']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (82 gorev)
+  TAMAM  her kosul x tekrar icin 82 kayit: {('amac', 0): 82, ('amac', 1): 82, ('amac', 2): 82, ('geri_bildirim', 0): 82, ('geri_bildirim', 1): 82, ('geri_bildirim', 2): 82}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (246 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 231/246
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 72/246 (ozet.json 72/246)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.149 (ozet.json 0.149)
+  TAMAM  amac: baslangic F1 0.21 (ozet.json 0.21)
+  TAMAM  geri_bildirim: gecerli 66/246 (ozet.json 66/246)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.106 (ozet.json 0.106)
+  TAMAM  geri_bildirim: baslangic F1 0.21 (ozet.json 0.21)
+
+=== phi-g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 108
+  TAMAM  model alani ['phi4-mini']
+  TAMAM  tur_grubu ['gercek_gecmis']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (18 gorev)
+  TAMAM  her kosul x tekrar icin 18 kayit: {('amac', 0): 18, ('amac', 1): 18, ('amac', 2): 18, ('geri_bildirim', 0): 18, ('geri_bildirim', 1): 18, ('geri_bildirim', 2): 18}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (54 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 54/54
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 6/54 (ozet.json 6/54)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.16 (ozet.json 0.16)
+  TAMAM  amac: baslangic F1 0.57 (ozet.json 0.57)
+  TAMAM  geri_bildirim: gecerli 16/54 (ozet.json 16/54)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.497 (ozet.json 0.497)
+  TAMAM  geri_bildirim: baslangic F1 0.57 (ozet.json 0.57)
+
+=== llama-lora ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 492
+  TAMAM  model alani ['llama3.1-sigma']
+  TAMAM  tur_grubu ['gorulmeyen_bozma']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (82 gorev)
+  TAMAM  her kosul x tekrar icin 82 kayit: {('amac', 0): 82, ('amac', 1): 82, ('amac', 2): 82, ('geri_bildirim', 0): 82, ('geri_bildirim', 1): 82, ('geri_bildirim', 2): 82}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (246 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 231/246
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 246/246 (ozet.json 246/246)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.238 (ozet.json 0.238)
+  TAMAM  amac: baslangic F1 0.21 (ozet.json 0.21)
+  TAMAM  geri_bildirim: gecerli 246/246 (ozet.json 246/246)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.265 (ozet.json 0.265)
+  TAMAM  geri_bildirim: baslangic F1 0.21 (ozet.json 0.21)
+
+=== llama-lora-g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 108
+  TAMAM  model alani ['llama3.1-sigma']
+  TAMAM  tur_grubu ['gercek_gecmis']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (18 gorev)
+  TAMAM  her kosul x tekrar icin 18 kayit: {('amac', 0): 18, ('amac', 1): 18, ('amac', 2): 18, ('geri_bildirim', 0): 18, ('geri_bildirim', 1): 18, ('geri_bildirim', 2): 18}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (54 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 54/54
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 54/54 (ozet.json 54/54)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.518 (ozet.json 0.518)
+  TAMAM  amac: baslangic F1 0.57 (ozet.json 0.57)
+  TAMAM  geri_bildirim: gecerli 52/54 (ozet.json 52/54)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.397 (ozet.json 0.397)
+  TAMAM  geri_bildirim: baslangic F1 0.57 (ozet.json 0.57)
+
+=== phi-lora ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 492
+  TAMAM  model alani ['phi4-mini-sigma']
+  TAMAM  tur_grubu ['gorulmeyen_bozma']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (82 gorev)
+  TAMAM  her kosul x tekrar icin 82 kayit: {('amac', 0): 82, ('amac', 1): 82, ('amac', 2): 82, ('geri_bildirim', 0): 82, ('geri_bildirim', 1): 82, ('geri_bildirim', 2): 82}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (246 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 231/246
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 245/246 (ozet.json 245/246)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.21 (ozet.json 0.21)
+  TAMAM  amac: baslangic F1 0.21 (ozet.json 0.21)
+  TAMAM  geri_bildirim: gecerli 243/246 (ozet.json 243/246)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.219 (ozet.json 0.219)
+  TAMAM  geri_bildirim: baslangic F1 0.21 (ozet.json 0.21)
+
+=== phi-lora-g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  benzersiz (gorev, kosul, tekrar) 108
+  TAMAM  model alani ['phi4-mini-sigma']
+  TAMAM  tur_grubu ['gercek_gecmis']
+  TAMAM  yalniz duzeltme gorevi
+  TAMAM  gorev kumesi gorev dosyasiyla ayni (18 gorev)
+  TAMAM  her kosul x tekrar icin 18 kayit: {('amac', 0): 18, ('amac', 1): 18, ('amac', 2): 18, ('geri_bildirim', 0): 18, ('geri_bildirim', 1): 18, ('geri_bildirim', 2): 18}
+  TAMAM  her gecerli ciktida test sayimi var
+  TAMAM  her kayitta baslangic kuralinin test sayimi var
+  TAMAM  geri bildirim turu en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic kuralinin gelistirme sayimi (54 deneme)
+  TAMAM  gosterilen FP/FN ornegi gelistirmedeki sayiyi asmiyor (butun turlar)
+  BILGI  bu kontrolun ayirt edebildigi deneme (gelistirme ve test FP/FN farkli): 54/54
+  TAMAM  amac kosulunda FP/FN ornegi gosterilmiyor
+  TAMAM  secilen tur 0-3 arasi
+  TAMAM  amac: gecerli 54/54 (ozet.json 54/54)
+  TAMAM  amac: gecerli ciktilarin ortalama F1 0.435 (ozet.json 0.435)
+  TAMAM  amac: baslangic F1 0.57 (ozet.json 0.57)
+  TAMAM  geri_bildirim: gecerli 53/54 (ozet.json 53/54)
+  TAMAM  geri_bildirim: gecerli ciktilarin ortalama F1 0.524 (ozet.json 0.524)
+  TAMAM  geri_bildirim: baslangic F1 0.57 (ozet.json 0.57)
+
+=== CAPRAZ KONTROLLER ===
+  TAMAM  ayni (gorev, kosul, tekrar) her modelde ayni tohum (600 anahtar)
+  TAMAM  yeni_deney_colab_gemma-g3: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_gemma: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_llama-g3: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_llama-lora-g3: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_llama-lora: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_llama: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_phi-g3: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_phi-lora-g3: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_phi-lora: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  yeni_deney_colab_phi: Ollama 0.40.22, GPU Tesla T4
+  TAMAM  model ozetleri butun islerde ayni: gemma3:4b 68ceab7e468a, llama3.1-sigma:latest 22c4d086e5d2, llama3.1:8b 46e0c10c039e, phi4-mini-sigma:latest 9ee5de82658f, phi4-mini:latest 78fad5d182a7
+  TAMAM  Llama: Colab kaydi 418, Kaggle kaydinda birebir korunan 418; Kaggle'da yeni koşulan 74
+
+=== GECERLILIK (bagimsiz sayim) ===
+  llama           amac            130/246   52.8%
+  llama           geri_bildirim   135/246   54.9%
+  llama-g3        amac             20/54    37.0%
+  llama-g3        geri_bildirim    23/54    42.6%
+  gemma           amac            117/246   47.6%
+  gemma           geri_bildirim    26/246   10.6%
+  gemma-g3        amac             32/54    59.3%
+  gemma-g3        geri_bildirim     7/54    13.0%
+  phi             amac             72/246   29.3%
+  phi             geri_bildirim    66/246   26.8%
+  phi-g3          amac              6/54    11.1%
+  phi-g3          geri_bildirim    16/54    29.6%
+  llama-lora      amac            246/246  100.0%
+  llama-lora      geri_bildirim   246/246  100.0%
+  llama-lora-g3   amac             54/54   100.0%
+  llama-lora-g3   geri_bildirim    52/54    96.3%
+  phi-lora        amac            245/246   99.6%
+  phi-lora        geri_bildirim   243/246   98.8%
+  phi-lora-g3     amac             54/54   100.0%
+  phi-lora-g3     geri_bildirim    53/54    98.1%
+
+SONUC: HATA YOK

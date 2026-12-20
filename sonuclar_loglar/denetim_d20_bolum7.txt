@@ -1,0 +1,329 @@
+D-20 bağımsız denetim: tez Bölüm 7 (Tablo 7.1 3b geçerlilik, Tablo 7.5 kötüleşen, Tablo 7.3) ve Bölüm 5 (makine, sızıntı sayıları)
+Yazarın betiği import edilmedi; kaynak: ham kayit.jsonl dosyaları ve veriler/. Kural/istem/olay metni basılmadı.
+
+3b görevleri: 18; kayıtlardan hesaplanan "testte ölçülebilen": 13; gorevler_gercek_gecmis.json bayrağı: 13; iki küme aynı mı: True
+
+(a) Tablo 7.1 3b geçerli çıktı oranı (07:30-38). Payda: 18 görev x tekrar (54) ve ölçülebilen 13 görev x tekrar (39)
+  Llama 3.1 8B             amac           18 görev: 20/54 = %37   | 13 görev: 15/39 = %38   | tez %38  
+  7.1 3b amac geçerlilik Llama 3.1 8B (13 görev paydası)       tez            %38 | bağımsız            %38 | tutuyor
+  Llama 3.1 8B             geri_bildirim  18 görev: 23/54 = %43   | 13 görev: 16/39 = %41   | tez %41  
+  7.1 3b geri_bildirim geçerlilik Llama 3.1 8B (13 görev paydası) tez            %41 | bağımsız            %41 | tutuyor
+  Phi-4-mini               amac           18 görev: 6/54 = %11   | 13 görev: 5/39 = %13   | tez %13  
+  7.1 3b amac geçerlilik Phi-4-mini (13 görev paydası)         tez            %13 | bağımsız            %13 | tutuyor
+  Phi-4-mini               geri_bildirim  18 görev: 16/54 = %30   | 13 görev: 8/39 = %21   | tez %21  
+  7.1 3b geri_bildirim geçerlilik Phi-4-mini (13 görev paydası) tez            %21 | bağımsız            %21 | tutuyor
+  Gemma 3 4B               amac           18 görev: 32/54 = %59   | 13 görev: 28/39 = %72   | tez %72  
+  7.1 3b amac geçerlilik Gemma 3 4B (13 görev paydası)         tez            %72 | bağımsız            %72 | tutuyor
+  Gemma 3 4B               geri_bildirim  18 görev: 7/54 = %13   | 13 görev: 7/39 = %18   | tez %18  
+  7.1 3b geri_bildirim geçerlilik Gemma 3 4B (13 görev paydası) tez            %18 | bağımsız            %18 | tutuyor
+  Phi-LoRA                 amac           18 görev: 54/54 = %100  | 13 görev: 39/39 = %100  | tez %100 
+  7.1 3b amac geçerlilik Phi-LoRA (13 görev paydası)           tez           %100 | bağımsız           %100 | tutuyor
+  Phi-LoRA                 geri_bildirim  18 görev: 53/54 = %98   | 13 görev: 38/39 = %97   | tez %97  
+  7.1 3b geri_bildirim geçerlilik Phi-LoRA (13 görev paydası)  tez            %97 | bağımsız            %97 | tutuyor
+  Llama-LoRA (sentetik)    amac           18 görev: 54/54 = %100  | 13 görev: 39/39 = %100  | tez %100 
+  7.1 3b amac geçerlilik Llama-LoRA (sentetik) (13 görev paydası) tez           %100 | bağımsız           %100 | tutuyor
+  Llama-LoRA (sentetik)    geri_bildirim  18 görev: 52/54 = %96   | 13 görev: 37/39 = %95   | tez %95  
+  7.1 3b geri_bildirim geçerlilik Llama-LoRA (sentetik) (13 görev paydası) tez            %95 | bağımsız            %95 | tutuyor
+  K-53 gerçek örneksiz     amac           18 görev: 54/54 = %100  | 13 görev: 39/39 = %100  | tez %100 
+  7.1 3b amac geçerlilik K-53 gerçek örneksiz (13 görev paydası) tez           %100 | bağımsız           %100 | tutuyor
+  K-53 gerçek örneksiz     geri_bildirim  18 görev: 53/54 = %98   | 13 görev: 39/39 = %100  | tez %100 
+  7.1 3b geri_bildirim geçerlilik K-53 gerçek örneksiz (13 görev paydası) tez           %100 | bağımsız           %100 | tutuyor
+  K-53 gerçek örnekli      amac           18 görev: 53/54 = %98   | 13 görev: 38/39 = %97   | tez %97  
+  7.1 3b amac geçerlilik K-53 gerçek örnekli (13 görev paydası) tez            %97 | bağımsız            %97 | tutuyor
+  K-53 gerçek örnekli      geri_bildirim  18 görev: 54/54 = %100  | 13 görev: 39/39 = %100  | tez %100 
+  7.1 3b geri_bildirim geçerlilik K-53 gerçek örnekli (13 görev paydası) tez           %100 | bağımsız           %100 | tutuyor
+  K-53 tam                 amac           18 görev: 54/54 = %100  | 13 görev: 39/39 = %100  | tez %100 
+  7.1 3b amac geçerlilik K-53 tam (13 görev paydası)           tez           %100 | bağımsız           %100 | tutuyor
+  K-53 tam                 geri_bildirim  18 görev: 54/54 = %100  | 13 görev: 39/39 = %100  | tez %100 
+  7.1 3b geri_bildirim geçerlilik K-53 tam (13 görev paydası)  tez           %100 | bağımsız           %100 | tutuyor
+  Claude (referans)        amac           18 görev: 16/18 = %89   | 13 görev: 12/13 = %92   | tez %92  
+  7.1 3b amac geçerlilik Claude (referans) (13 görev paydası)  tez            %92 | bağımsız            %92 | tutuyor
+  Claude (referans)        geri_bildirim  18 görev: 15/18 = %83   | 13 görev: 12/13 = %92   | tez %92  
+  7.1 3b geri_bildirim geçerlilik Claude (referans) (13 görev paydası) tez            %92 | bağımsız            %92 | tutuyor
+  Tezdeki 18 hücreden 54/18 paydasıyla tutan: 6, 39/13 paydasıyla tutan: 18
+
+(b) Tablo 7.5 "kötüleşen" (07:173-181): kural düzeyi A-F1 < başlangıç F1; geri bildirim koşulu; destek-0 kural hariç
+  7.5 1. grup kötüleşen Llama 3.1 8B                           tez           5/12 | bağımsız           5/12 | tutuyor
+  7.5 2. grup kötüleşen Llama 3.1 8B                           tez           7/16 | bağımsız           7/16 | tutuyor
+  7.5 3a kötüleşen Llama 3.1 8B                                tez            5/6 | bağımsız            5/6 | tutuyor
+  7.5 3b kötüleşen Llama 3.1 8B                                tez            1/6 | bağımsız            1/6 | tutuyor
+  7.5 1. grup kötüleşen Phi-4-mini                             tez           4/12 | bağımsız           4/12 | tutuyor
+  7.5 2. grup kötüleşen Phi-4-mini                             tez           6/16 | bağımsız           6/16 | tutuyor
+  7.5 3a kötüleşen Phi-4-mini                                  tez            0/6 | bağımsız            0/6 | tutuyor
+  7.5 3b kötüleşen Phi-4-mini                                  tez            1/6 | bağımsız            1/6 | tutuyor
+  7.5 1. grup kötüleşen Gemma 3 4B                             tez           2/12 | bağımsız           2/12 | tutuyor
+  7.5 2. grup kötüleşen Gemma 3 4B                             tez           2/16 | bağımsız           2/16 | tutuyor
+  7.5 3a kötüleşen Gemma 3 4B                                  tez            0/6 | bağımsız            0/6 | tutuyor
+  7.5 3b kötüleşen Gemma 3 4B                                  tez            0/6 | bağımsız            0/6 | tutuyor
+  7.5 1. grup kötüleşen Phi-LoRA                               tez           1/12 | bağımsız           1/12 | tutuyor
+  7.5 2. grup kötüleşen Phi-LoRA                               tez           5/16 | bağımsız           5/16 | tutuyor
+  7.5 3a kötüleşen Phi-LoRA                                    tez            4/6 | bağımsız            4/6 | tutuyor
+  7.5 3b kötüleşen Phi-LoRA                                    tez            1/6 | bağımsız            1/6 | tutuyor
+  7.5 1. grup kötüleşen Llama-LoRA (sentetik)                  tez           0/12 | bağımsız           0/12 | tutuyor
+  7.5 2. grup kötüleşen Llama-LoRA (sentetik)                  tez           6/16 | bağımsız           6/16 | tutuyor
+  7.5 3a kötüleşen Llama-LoRA (sentetik)                       tez            3/6 | bağımsız            3/6 | tutuyor
+  7.5 3b kötüleşen Llama-LoRA (sentetik)                       tez            2/6 | bağımsız            2/6 | tutuyor
+  7.5 1. grup kötüleşen K-53 gerçek örneksiz                   tez           2/12 | bağımsız           2/12 | tutuyor
+  7.5 2. grup kötüleşen K-53 gerçek örneksiz                   tez           6/16 | bağımsız           6/16 | tutuyor
+  7.5 3a kötüleşen K-53 gerçek örneksiz                        tez            1/6 | bağımsız            1/6 | tutuyor
+  7.5 3b kötüleşen K-53 gerçek örneksiz                        tez            3/6 | bağımsız            3/6 | tutuyor
+  7.5 1. grup kötüleşen K-53 gerçek örnekli                    tez           0/12 | bağımsız           0/12 | tutuyor
+  7.5 2. grup kötüleşen K-53 gerçek örnekli                    tez           2/16 | bağımsız           2/16 | tutuyor
+  7.5 3a kötüleşen K-53 gerçek örnekli                         tez            4/6 | bağımsız            4/6 | tutuyor
+  7.5 3b kötüleşen K-53 gerçek örnekli                         tez            0/6 | bağımsız            0/6 | tutuyor
+  7.5 1. grup kötüleşen K-53 tam                               tez           0/12 | bağımsız           0/12 | tutuyor
+  7.5 2. grup kötüleşen K-53 tam                               tez           4/16 | bağımsız           4/16 | tutuyor
+  7.5 3a kötüleşen K-53 tam                                    tez            2/6 | bağımsız            2/6 | tutuyor
+  7.5 3b kötüleşen K-53 tam                                    tez            2/6 | bağımsız            2/6 | tutuyor
+  7.5 1. grup kötüleşen Claude (referans)                      tez           0/12 | bağımsız           0/12 | tutuyor
+  7.5 2. grup kötüleşen Claude (referans)                      tez           0/16 | bağımsız           0/16 | tutuyor
+  7.5 3a kötüleşen Claude (referans)                           tez            0/6 | bağımsız            0/6 | tutuyor
+  7.5 3b kötüleşen Claude (referans)                           tez            0/6 | bağımsız            0/6 | tutuyor
+  Bilgi (3b, 18 görev süzgeçsiz): Llama 3.1 8B: 2/7, Phi-4-mini: 2/7, Gemma 3 4B: 0/7, Phi-LoRA: 2/7, Llama-LoRA (sentetik): 3/7, K-53 gerçek örneksiz: 4/7, K-53 gerçek örnekli: 2/7, K-53 tam: 3/7, Claude (referans): 0/7
+
+(c) Tablo 7.3 (07:196-217): geri bildirim; birim çıktı; "iyileştirilen" = A-F1 > başlangıç F1; kazanç = çıktı ortalaması A-F1 - başlangıç F1
+    1. grup: kontrollü bozma, bozma (op, yön) ile; 2. grup: test F1'i bozmayla düşen görevler, op ile; 3b: ölçülebilen 13 görev, el ile kategori ile; destek-0 kural hariç
+  Atlanan çıktı sayıları: Claude (referans) g1 destek0: 2, Claude (referans) g2 düşmeyen: 2, K-53 gerçek örnekli g1 destek0: 6, K-53 gerçek örnekli g2 düşmeyen: 6, Llama 3.1 8B g1 destek0: 6, Llama 3.1 8B g2 düşmeyen: 6, Llama-LoRA (sentetik) g1 destek0: 6, Llama-LoRA (sentetik) g2 düşmeyen: 6
+  2. grupta ölçülebilir (test F1'i bozmayla düşen) görev: 80
+  -- Eksik değer (kapsamı daraltır) [görülen] (07:198)
+  7.3 görev sayısı Eksik değer (kapsamı daraltır) [görülen]    tez             14 | bağımsız             14 | tutuyor
+     Llama 3.1 8B             iyileştirilen 5/42, kazanç +0.0596
+  7.3 Eksik değer (kapsamı daraltır) [görülen] Llama 3.1 8B    tez    %12 (+0,06) | bağımsız    %12 (+0,06) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 11/42, kazanç +0.1820
+  7.3 Eksik değer (kapsamı daraltır) [görülen] Llama-LoRA (sentetik) tez    %26 (+0,18) | bağımsız    %26 (+0,18) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 12/42, kazanç +0.1402
+  7.3 Eksik değer (kapsamı daraltır) [görülen] K-53 gerçek örnekli tez    %29 (+0,14) | bağımsız    %29 (+0,14) | tutuyor
+     Claude (referans)        iyileştirilen 13/14, kazanç +0.6393
+  7.3 Eksik değer (kapsamı daraltır) [görülen] Claude (referans) tez    %93 (+0,64) | bağımsız    %93 (+0,64) | tutuyor
+  -- Eksik "all" değeri (genişletir) [görülen] (07:199)
+  7.3 görev sayısı Eksik "all" değeri (genişletir) [görülen]   tez              5 | bağımsız              5 | tutuyor
+     Llama 3.1 8B             iyileştirilen 0/15, kazanç -0.1479
+  7.3 Eksik "all" değeri (genişletir) [görülen] Llama 3.1 8B   tez     %0 (-0,15) | bağımsız     %0 (-0,15) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 8/15, kazanç +0.0474
+  7.3 Eksik "all" değeri (genişletir) [görülen] Llama-LoRA (sentetik) tez    %53 (+0,05) | bağımsız    %53 (+0,05) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 7/15, kazanç +0.0717
+  7.3 Eksik "all" değeri (genişletir) [görülen] K-53 gerçek örnekli tez    %47 (+0,07) | bağımsız    %47 (+0,07) | tutuyor
+     Claude (referans)        iyileştirilen 4/5, kazanç +0.3018
+  7.3 Eksik "all" değeri (genişletir) [görülen] Claude (referans) tez    %80 (+0,30) | bağımsız    %80 (+0,30) | tutuyor
+  -- Yanlış operatör: contains → eşit [görülen] (07:200)
+  7.3 görev sayısı Yanlış operatör: contains → eşit [görülen]  tez              8 | bağımsız              8 | tutuyor
+     Llama 3.1 8B             iyileştirilen 4/24, kazanç +0.0274
+  7.3 Yanlış operatör: contains → eşit [görülen] Llama 3.1 8B  tez    %17 (+0,03) | bağımsız    %17 (+0,03) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 24/24, kazanç +0.8110
+  7.3 Yanlış operatör: contains → eşit [görülen] Llama-LoRA (sentetik) tez   %100 (+0,81) | bağımsız   %100 (+0,81) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 20/24, kazanç +0.6870
+  7.3 Yanlış operatör: contains → eşit [görülen] K-53 gerçek örnekli tez    %83 (+0,69) | bağımsız    %83 (+0,69) | tutuyor
+     Claude (referans)        iyileştirilen 8/8, kazanç +0.8839
+  7.3 Yanlış operatör: contains → eşit [görülen] Claude (referans) tez   %100 (+0,88) | bağımsız   %100 (+0,88) | tutuyor
+  -- Eksik koşul [görülen] (07:201)
+  7.3 görev sayısı Eksik koşul [görülen]                       tez              9 | bağımsız              9 | tutuyor
+     Llama 3.1 8B             iyileştirilen 0/27, kazanç -0.0666
+  7.3 Eksik koşul [görülen] Llama 3.1 8B                       tez     %0 (-0,07) | bağımsız     %0 (-0,07) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 6/27, kazanç +0.0572
+  7.3 Eksik koşul [görülen] Llama-LoRA (sentetik)              tez    %22 (+0,06) | bağımsız    %22 (+0,06) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 6/27, kazanç +0.0424
+  7.3 Eksik koşul [görülen] K-53 gerçek örnekli                tez    %22 (+0,04) | bağımsız    %22 (+0,04) | tutuyor
+     Claude (referans)        iyileştirilen 7/9, kazanç +0.5198
+  7.3 Eksik koşul [görülen] Claude (referans)                  tez    %78 (+0,52) | bağımsız    %78 (+0,52) | tutuyor
+  -- Yanlış bağlaç: all of → 1 of [görülen] (07:202)
+  7.3 görev sayısı Yanlış bağlaç: all of → 1 of [görülen]      tez              7 | bağımsız              7 | tutuyor
+     Llama 3.1 8B             iyileştirilen 3/21, kazanç -0.0398
+  7.3 Yanlış bağlaç: all of → 1 of [görülen] Llama 3.1 8B      tez    %14 (-0,04) | bağımsız    %14 (-0,04) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 18/21, kazanç +0.5982
+  7.3 Yanlış bağlaç: all of → 1 of [görülen] Llama-LoRA (sentetik) tez    %86 (+0,60) | bağımsız    %86 (+0,60) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 15/21, kazanç +0.4196
+  7.3 Yanlış bağlaç: all of → 1 of [görülen] K-53 gerçek örnekli tez    %71 (+0,42) | bağımsız    %71 (+0,42) | tutuyor
+     Claude (referans)        iyileştirilen 7/7, kazanç +0.7803
+  7.3 Yanlış bağlaç: all of → 1 of [görülen] Claude (referans) tez   %100 (+0,78) | bağımsız   %100 (+0,78) | tutuyor
+  -- Yanlış operatör [görülmeyen] (07:203)
+  7.3 görev sayısı Yanlış operatör [görülmeyen]                tez             15 | bağımsız             15 | tutuyor
+     Llama 3.1 8B             iyileştirilen 5/45, kazanç +0.0474
+  7.3 Yanlış operatör [görülmeyen] Llama 3.1 8B                tez    %11 (+0,05) | bağımsız    %11 (+0,05) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 5/45, kazanç +0.0614
+  7.3 Yanlış operatör [görülmeyen] Llama-LoRA (sentetik)       tez    %11 (+0,06) | bağımsız    %11 (+0,06) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 13/45, kazanç +0.2556
+  7.3 Yanlış operatör [görülmeyen] K-53 gerçek örnekli         tez    %29 (+0,26) | bağımsız    %29 (+0,26) | tutuyor
+     Claude (referans)        iyileştirilen 13/15, kazanç +0.8287
+  7.3 Yanlış operatör [görülmeyen] Claude (referans)           tez    %87 (+0,83) | bağımsız    %87 (+0,83) | tutuyor
+  -- Fazladan koşul [görülmeyen] (07:204)
+  7.3 görev sayısı Fazladan koşul [görülmeyen]                 tez             16 | bağımsız             16 | tutuyor
+     Llama 3.1 8B             iyileştirilen 2/48, kazanç +0.0277
+  7.3 Fazladan koşul [görülmeyen] Llama 3.1 8B                 tez     %4 (+0,03) | bağımsız     %4 (+0,03) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 1/48, kazanç +0.0104
+  7.3 Fazladan koşul [görülmeyen] Llama-LoRA (sentetik)        tez     %2 (+0,01) | bağımsız     %2 (+0,01) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 5/48, kazanç +0.0445
+  7.3 Fazladan koşul [görülmeyen] K-53 gerçek örnekli          tez    %10 (+0,04) | bağımsız    %10 (+0,04) | tutuyor
+     Claude (referans)        iyileştirilen 14/16, kazanç +0.7213
+  7.3 Fazladan koşul [görülmeyen] Claude (referans)            tez    %88 (+0,72) | bağımsız    %88 (+0,72) | tutuyor
+  -- Yanlış alan seçimi [görülmeyen] (07:205)
+  7.3 görev sayısı Yanlış alan seçimi [görülmeyen]             tez             14 | bağımsız             14 | tutuyor
+     Llama 3.1 8B             iyileştirilen 6/42, kazanç +0.0787
+  7.3 Yanlış alan seçimi [görülmeyen] Llama 3.1 8B             tez    %14 (+0,08) | bağımsız    %14 (+0,08) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 3/42, kazanç -0.0095
+  7.3 Yanlış alan seçimi [görülmeyen] Llama-LoRA (sentetik)    tez     %7 (-0,01) | bağımsız     %7 (-0,01) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 9/42, kazanç +0.0888
+  7.3 Yanlış alan seçimi [görülmeyen] K-53 gerçek örnekli      tez    %21 (+0,09) | bağımsız    %21 (+0,09) | tutuyor
+     Claude (referans)        iyileştirilen 14/14, kazanç +0.7457
+  7.3 Yanlış alan seçimi [görülmeyen] Claude (referans)        tez   %100 (+0,75) | bağımsız   %100 (+0,75) | tutuyor
+  -- Yanlış mantıksal bağlaç [görülmeyen] (07:206)
+  7.3 görev sayısı Yanlış mantıksal bağlaç [görülmeyen]        tez              8 | bağımsız              8 | tutuyor
+     Llama 3.1 8B             iyileştirilen 3/24, kazanç +0.0811
+  7.3 Yanlış mantıksal bağlaç [görülmeyen] Llama 3.1 8B        tez    %12 (+0,08) | bağımsız    %12 (+0,08) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 5/24, kazanç +0.1473
+  7.3 Yanlış mantıksal bağlaç [görülmeyen] Llama-LoRA (sentetik) tez    %21 (+0,15) | bağımsız    %21 (+0,15) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 8/24, kazanç +0.3023
+  7.3 Yanlış mantıksal bağlaç [görülmeyen] K-53 gerçek örnekli tez    %33 (+0,30) | bağımsız    %33 (+0,30) | tutuyor
+     Claude (referans)        iyileştirilen 8/8, kazanç +0.9072
+  7.3 Yanlış mantıksal bağlaç [görülmeyen] Claude (referans)   tez   %100 (+0,91) | bağımsız   %100 (+0,91) | tutuyor
+  -- Kapsamı aşırı genişletme (değer kısaltma) [görülmeyen] (07:207)
+  7.3 görev sayısı Kapsamı aşırı genişletme (değer kısaltma) [görülmeyen] tez             12 | bağımsız             12 | tutuyor
+     Llama 3.1 8B             iyileştirilen 3/36, kazanç -0.0516
+  7.3 Kapsamı aşırı genişletme (değer kısaltma) [görülmeyen] Llama 3.1 8B tez     %8 (-0,05) | bağımsız     %8 (-0,05) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 12/36, kazanç -0.0649
+  7.3 Kapsamı aşırı genişletme (değer kısaltma) [görülmeyen] Llama-LoRA (sentetik) tez    %33 (-0,06) | bağımsız    %33 (-0,06) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 7/36, kazanç -0.0533
+  7.3 Kapsamı aşırı genişletme (değer kısaltma) [görülmeyen] K-53 gerçek örnekli tez    %19 (-0,05) | bağımsız    %19 (-0,05) | tutuyor
+     Claude (referans)        iyileştirilen 11/12, kazanç +0.5410
+  7.3 Kapsamı aşırı genişletme (değer kısaltma) [görülmeyen] Claude (referans) tez    %92 (+0,54) | bağımsız    %92 (+0,54) | tutuyor
+  -- Kapsamı aşırı daraltma (yazım hatası) [görülmeyen] (07:208)
+  7.3 görev sayısı Kapsamı aşırı daraltma (yazım hatası) [görülmeyen] tez             15 | bağımsız             15 | tutuyor
+     Llama 3.1 8B             iyileştirilen 4/45, kazanç -0.0180
+  7.3 Kapsamı aşırı daraltma (yazım hatası) [görülmeyen] Llama 3.1 8B tez     %9 (-0,02) | bağımsız     %9 (-0,02) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 14/45, kazanç +0.2100
+  7.3 Kapsamı aşırı daraltma (yazım hatası) [görülmeyen] Llama-LoRA (sentetik) tez    %31 (+0,21) | bağımsız    %31 (+0,21) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 16/45, kazanç +0.2261
+  7.3 Kapsamı aşırı daraltma (yazım hatası) [görülmeyen] K-53 gerçek örnekli tez    %36 (+0,23) | bağımsız    %36 (+0,23) | tutuyor
+     Claude (referans)        iyileştirilen 15/15, kazanç +0.7352
+  7.3 Kapsamı aşırı daraltma (yazım hatası) [görülmeyen] Claude (referans) tez   %100 (+0,74) | bağımsız   %100 (+0,74) | tutuyor
+  -- Eksik değer [gerçek (3b)] (07:209)
+  7.3 görev sayısı Eksik değer [gerçek (3b)]                   tez              3 | bağımsız              3 | tutuyor
+     Llama 3.1 8B             iyileştirilen 0/9, kazanç -0.0168
+  7.3 Eksik değer [gerçek (3b)] Llama 3.1 8B                   tez     %0 (-0,02) | bağımsız     %0 (-0,02) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 0/9, kazanç -0.1222
+  7.3 Eksik değer [gerçek (3b)] Llama-LoRA (sentetik)          tez     %0 (-0,12) | bağımsız     %0 (-0,12) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 3/9, kazanç +0.0106
+  7.3 Eksik değer [gerçek (3b)] K-53 gerçek örnekli            tez    %33 (+0,01) | bağımsız    %33 (+0,01) | tutuyor
+     Claude (referans)        iyileştirilen 3/3, kazanç +0.4796
+  7.3 Eksik değer [gerçek (3b)] Claude (referans)              tez   %100 (+0,48) | bağımsız   %100 (+0,48) | tutuyor
+  -- Fazla seçim + eksik değer [gerçek (3b)] (07:210)
+  7.3 görev sayısı Fazla seçim + eksik değer [gerçek (3b)]     tez              3 | bağımsız              3 | tutuyor
+     Llama 3.1 8B             iyileştirilen 1/9, kazanç -0.0164
+  7.3 Fazla seçim + eksik değer [gerçek (3b)] Llama 3.1 8B     tez    %11 (-0,02) | bağımsız    %11 (-0,02) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 2/9, kazanç +0.0123
+  7.3 Fazla seçim + eksik değer [gerçek (3b)] Llama-LoRA (sentetik) tez    %22 (+0,01) | bağımsız    %22 (+0,01) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 3/9, kazanç -0.0114
+  7.3 Fazla seçim + eksik değer [gerçek (3b)] K-53 gerçek örnekli tez    %33 (-0,01) | bağımsız    %33 (-0,01) | tutuyor
+     Claude (referans)        iyileştirilen 2/3, kazanç +0.4444
+  7.3 Fazla seçim + eksik değer [gerçek (3b)] Claude (referans) tez    %67 (+0,44) | bağımsız    %67 (+0,44) | tutuyor
+  -- Eksik filtre + fazla değer [gerçek (3b)] (07:211)
+  7.3 görev sayısı Eksik filtre + fazla değer [gerçek (3b)]    tez              1 | bağımsız              1 | tutuyor
+     Llama 3.1 8B             iyileştirilen 1/3, kazanç +0.0175
+  7.3 Eksik filtre + fazla değer [gerçek (3b)] Llama 3.1 8B    tez    %33 (+0,02) | bağımsız    %33 (+0,02) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 0/3, kazanç -0.3158
+  7.3 Eksik filtre + fazla değer [gerçek (3b)] Llama-LoRA (sentetik) tez     %0 (-0,32) | bağımsız     %0 (-0,32) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 1/3, kazanç +0.0175
+  7.3 Eksik filtre + fazla değer [gerçek (3b)] K-53 gerçek örnekli tez    %33 (+0,02) | bağımsız    %33 (+0,02) | tutuyor
+     Claude (referans)        iyileştirilen 1/1, kazanç +0.0526
+  7.3 Eksik filtre + fazla değer [gerçek (3b)] Claude (referans) tez   %100 (+0,05) | bağımsız   %100 (+0,05) | tutuyor
+  -- Eksik seçim (eksik koşul) [gerçek (3b)] (07:212)
+  7.3 görev sayısı Eksik seçim (eksik koşul) [gerçek (3b)]     tez              1 | bağımsız              1 | tutuyor
+     Llama 3.1 8B             iyileştirilen 0/3, kazanç +0.0000
+  7.3 Eksik seçim (eksik koşul) [gerçek (3b)] Llama 3.1 8B     tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 0/3, kazanç +0.0000
+  7.3 Eksik seçim (eksik koşul) [gerçek (3b)] Llama-LoRA (sentetik) tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 0/3, kazanç +0.0000
+  7.3 Eksik seçim (eksik koşul) [gerçek (3b)] K-53 gerçek örnekli tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     Claude (referans)        iyileştirilen 1/1, kazanç +0.2000
+  7.3 Eksik seçim (eksik koşul) [gerçek (3b)] Claude (referans) tez   %100 (+0,20) | bağımsız   %100 (+0,20) | tutuyor
+  -- Fazla geniş filtre + fazla değer [gerçek (3b)] (07:213)
+  7.3 görev sayısı Fazla geniş filtre + fazla değer [gerçek (3b)] tez              1 | bağımsız              1 | tutuyor
+     Llama 3.1 8B             iyileştirilen 1/3, kazanç +0.0175
+  7.3 Fazla geniş filtre + fazla değer [gerçek (3b)] Llama 3.1 8B tez    %33 (+0,02) | bağımsız    %33 (+0,02) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 0/3, kazanç -0.3158
+  7.3 Fazla geniş filtre + fazla değer [gerçek (3b)] Llama-LoRA (sentetik) tez     %0 (-0,32) | bağımsız     %0 (-0,32) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 1/3, kazanç +0.0175
+  7.3 Fazla geniş filtre + fazla değer [gerçek (3b)] K-53 gerçek örnekli tez    %33 (+0,02) | bağımsız    %33 (+0,02) | tutuyor
+     Claude (referans)        iyileştirilen 1/1, kazanç +0.0526
+  7.3 Fazla geniş filtre + fazla değer [gerçek (3b)] Claude (referans) tez   %100 (+0,05) | bağımsız   %100 (+0,05) | tutuyor
+  -- Yanlış alan seçimi [gerçek (3b)] (07:214)
+  7.3 görev sayısı Yanlış alan seçimi [gerçek (3b)]            tez              1 | bağımsız              1 | tutuyor
+     Llama 3.1 8B             iyileştirilen 1/3, kazanç +0.0300
+  7.3 Yanlış alan seçimi [gerçek (3b)] Llama 3.1 8B            tez    %33 (+0,03) | bağımsız    %33 (+0,03) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 1/3, kazanç +0.0160
+  7.3 Yanlış alan seçimi [gerçek (3b)] Llama-LoRA (sentetik)   tez    %33 (+0,02) | bağımsız    %33 (+0,02) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 1/3, kazanç +0.1067
+  7.3 Yanlış alan seçimi [gerçek (3b)] K-53 gerçek örnekli     tez    %33 (+0,11) | bağımsız    %33 (+0,11) | tutuyor
+     Claude (referans)        iyileştirilen 1/1, kazanç +1.0000
+  7.3 Yanlış alan seçimi [gerçek (3b)] Claude (referans)       tez   %100 (+1,00) | bağımsız   %100 (+1,00) | tutuyor
+  -- Yanlış operatör (all) [gerçek (3b)] (07:215)
+  7.3 görev sayısı Yanlış operatör (all) [gerçek (3b)]         tez              1 | bağımsız              1 | tutuyor
+     Llama 3.1 8B             iyileştirilen 1/3, kazanç +0.0296
+  7.3 Yanlış operatör (all) [gerçek (3b)] Llama 3.1 8B         tez    %33 (+0,03) | bağımsız    %33 (+0,03) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 0/3, kazanç +0.0000
+  7.3 Yanlış operatör (all) [gerçek (3b)] Llama-LoRA (sentetik) tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 0/3, kazanç +0.0000
+  7.3 Yanlış operatör (all) [gerçek (3b)] K-53 gerçek örnekli  tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     Claude (referans)        iyileştirilen 1/1, kazanç +1.0000
+  7.3 Yanlış operatör (all) [gerçek (3b)] Claude (referans)    tez   %100 (+1,00) | bağımsız   %100 (+1,00) | tutuyor
+  -- Yanlış operatör (contains eksik) [gerçek (3b)] (07:216)
+  7.3 görev sayısı Yanlış operatör (contains eksik) [gerçek (3b)] tez              1 | bağımsız              1 | tutuyor
+     Llama 3.1 8B             iyileştirilen 1/3, kazanç +0.2667
+  7.3 Yanlış operatör (contains eksik) [gerçek (3b)] Llama 3.1 8B tez    %33 (+0,27) | bağımsız    %33 (+0,27) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 3/3, kazanç +0.8000
+  7.3 Yanlış operatör (contains eksik) [gerçek (3b)] Llama-LoRA (sentetik) tez   %100 (+0,80) | bağımsız   %100 (+0,80) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 2/3, kazanç +0.5333
+  7.3 Yanlış operatör (contains eksik) [gerçek (3b)] K-53 gerçek örnekli tez    %67 (+0,53) | bağımsız    %67 (+0,53) | tutuyor
+     Claude (referans)        iyileştirilen 1/1, kazanç +0.8000
+  7.3 Yanlış operatör (contains eksik) [gerçek (3b)] Claude (referans) tez   %100 (+0,80) | bağımsız   %100 (+0,80) | tutuyor
+  -- Yanlış operatör (endswith) [gerçek (3b)] (07:217)
+  7.3 görev sayısı Yanlış operatör (endswith) [gerçek (3b)]    tez              1 | bağımsız              1 | tutuyor
+     Llama 3.1 8B             iyileştirilen 0/3, kazanç +0.0000
+  7.3 Yanlış operatör (endswith) [gerçek (3b)] Llama 3.1 8B    tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     Llama-LoRA (sentetik)    iyileştirilen 0/3, kazanç +0.0000
+  7.3 Yanlış operatör (endswith) [gerçek (3b)] Llama-LoRA (sentetik) tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     K-53 gerçek örnekli      iyileştirilen 0/3, kazanç +0.0000
+  7.3 Yanlış operatör (endswith) [gerçek (3b)] K-53 gerçek örnekli tez     %0 (+0,00) | bağımsız     %0 (+0,00) | tutuyor
+     Claude (referans)        iyileştirilen 1/1, kazanç +1.0000
+  7.3 Yanlış operatör (endswith) [gerçek (3b)] Claude (referans) tez   %100 (+1,00) | bağımsız   %100 (+1,00) | tutuyor
+  1. grup görev toplamı (destek>0): 43; 2. grup: 80; 3b: 13
+
+  07:227-240 yüzde cümleleri
+  07:227 sentetik LoRA contains→eşit                           tez           %100 | bağımsız           %100 | tutuyor
+  07:228 sentetik LoRA all of→1 of                             tez            %86 | bağımsız            %86 | tutuyor
+  07:229 sentetik LoRA görülmeyen operatör                     tez            %11 | bağımsız            %11 | tutuyor
+  07:229 sentetik LoRA görülmeyen bağlaç                       tez            %21 | bağımsız            %21 | tutuyor
+  07:232 içerik türleri yerel aralık                           tez          %0–29 | bağımsız          %0–29 | tutuyor
+  07:232 içerik türleri referans aralık                        tez        %78–100 | bağımsız        %78–100 | tutuyor
+  07:233 gerçek örnekli contains→eşit (%100 → ?)               tez            %83 | bağımsız            %83 | tutuyor
+  07:233 gerçek örnekli all of→1 of (%86 → ?)                  tez            %71 | bağımsız            %71 | tutuyor
+  07:234 gerçek örnekli yanlış operatör (%11 → ?)              tez            %29 | bağımsız            %29 | tutuyor
+  07:234 gerçek örnekli bağlaç (%21 → ?)                       tez            %33 | bağımsız            %33 | tutuyor
+  07:236 sentetik LoRA aşırı genişletme                        tez            %33 | bağımsız            %33 | tutuyor
+  07:236 sentetik LoRA aşırı daraltma                          tez            %31 | bağımsız            %31 | tutuyor
+  07:237 sentetik LoRA aşırı genişletme kazancı                tez          -0,06 | bağımsız          -0,06 | tutuyor
+  07:237 gerçek örnekli aşırı daraltma                         tez            %36 | bağımsız            %36 | tutuyor
+  07:237 "%36'ya %19": gerçek örnekli aşırı genişletme         tez            %19 | bağımsız            %19 | tutuyor
+     not: 07:237 "%36'ya %19" gerçek örnekli modelin daraltma ile genişletme oranını karşılaştırıyor; aynı türde sentetik LoRA %31
+  07:239 contains eksik yerel aralık                           tez        %33–100 | bağımsız        %33–100 | tutuyor
+  07:240 karma hatalar yerel aralık                            tez          %0–33 | bağımsız          %0–33 | tutuyor
+
+(e) 1. grup (kontrollü bozma) görevleri, geri bildirim koşulu, model bazında
+  Llama 3.1 8B             görev 45, kural 13, destek-0 kural 1 (görevi 2), destek>0 görev 43 / kural 12; kural başına görev dağılımı {1: 1, 2: 5, 3: 4, 4: 1, 5: 1, 13: 1}
+  Llama-LoRA (sentetik)    görev 45, kural 13, destek-0 kural 1 (görevi 2), destek>0 görev 43 / kural 12; kural başına görev dağılımı {1: 1, 2: 5, 3: 4, 4: 1, 5: 1, 13: 1}
+  K-53 gerçek örnekli      görev 45, kural 13, destek-0 kural 1 (görevi 2), destek>0 görev 43 / kural 12; kural başına görev dağılımı {1: 1, 2: 5, 3: 4, 4: 1, 5: 1, 13: 1}
+  Claude (referans)        görev 45, kural 13, destek-0 kural 1 (görevi 2), destek>0 görev 43 / kural 12; kural başına görev dağılımı {1: 1, 2: 5, 3: 4, 4: 1, 5: 1, 13: 1}
+  (Kural kimlikleri basılmadı; destek-0 kural, test hedefi olmayan kuraldır.)
+
+(d) 05_Veri_Seti.md: makine sayısı ve sızıntı temizliğinde çıkarılan olayların kaynağı
+  havuz olayı 41405, bolme.json anahtarı 41405, ortak 41405
+  05:15 farklı makine (_host, tüm havuz)                       tez            155 | bağımsız            155 | tutuyor
+  bölüm başına makine: None: 68, dogrulama: 38, duzeltme: 106, test: 43
+  Birincil tanım projenin davranış anahtarıdır: Image küçük harf, CommandLine birebir. Diğer ikisi duyarlılık için.
+  [Image küçük harf, CommandLine birebir] çıkarılan 10852: geliştirme davranışının tekrarı 10848, (geliştirmede yok) doğrulama davranışının tekrarı 4, ikisinde de yok 0
+  05:35 çıkarılan olay                                         tez         10.852 | bağımsız         10.852 | tutuyor
+  05:35 geliştirme tekrarı                                     tez         10.848 | bağımsız         10.848 | tutuyor
+  05:35 doğrulama tekrarı                                      tez              4 | bağımsız              4 | tutuyor
+  [ikisi birebir] çıkarılan 10852: geliştirme davranışının tekrarı 10847, (geliştirmede yok) doğrulama davranışının tekrarı 4, ikisinde de yok 1
+  [ikisi küçük harf] çıkarılan 10852: geliştirme davranışının tekrarı 10848, (geliştirmede yok) doğrulama davranışının tekrarı 4, ikisinde de yok 0
+
+ÖZET: karşılaştırılan hücre 175, uyuşmazlık 0

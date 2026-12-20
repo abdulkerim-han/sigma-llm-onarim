@@ -1,0 +1,21 @@
+{
+ "adaptor": "/kaggle/input/notebooks/kerimhan/notebook13bc8a432c/lora/veri_50/adaptor",
+ "adaptor_ozet": {
+  "adapter_config.json": "6c4daacb98213c9fabbc1706e7e6594064fc314969e3da290cf1e4af547a49b7",
+  "adapter_model.safetensors": "e7853b362eadbb91b0e42bd4be59dd15838068664cbcec04c40ff3f7888a8681"
+ },
+ "llama_cpp": {
+  "/root/.unsloth/llama.cpp": ""
+ },
+ "r": 16,
+ "alpha": 16,
+ "taban": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
+ "boyut": 4920739008,
+ "sha256": "6c4ba5bb1011dcca4d8b222152b41629c0eef3378831c341bc9186830245c8e4",
+ "sure_sn": 1048,
+ "surum": {
+  "unsloth": "2026.12.10",
+  "transformers": "5.17.0",
+  "peft": "0.21.2"
+ }
+}

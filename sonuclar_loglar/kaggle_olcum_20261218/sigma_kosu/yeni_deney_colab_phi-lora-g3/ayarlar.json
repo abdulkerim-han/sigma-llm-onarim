@@ -1,0 +1,17 @@
+{
+ "kok": ".",
+ "model": "phi4-mini-sigma",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "gorevler": "veriler/kahin/gorevler_gercek_gecmis.json",
+ "devam": "sonuclar_loglar/yeni_deney_colab_phi-lora-g3",
+ "ozet": null
+}

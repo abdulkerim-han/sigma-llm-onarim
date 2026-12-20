@@ -1,0 +1,39 @@
+{'egitim': {'duzeltme_amac': 703, 'uretim_ornekli': 117, 'duzeltme_gb': 160, 'gercek_gb': 59, 'uretim_aciklama': 754, 'gercek_amac': 560, 'duzeltme_dogru': 68, 'gercek_dogru': 49, 'uretim_dongu': 61}, 'dogrulama': {'uretim_aciklama': 39, 'duzeltme_amac': 37, 'uretim_ornekli': 4, 'duzeltme_gb': 7, 'uretim_dongu': 4, 'duzeltme_dogru': 3, 'gercek_amac': 20, 'gercek_gb': 3, 'gercek_dogru': 2}}
+TAMAM eski egitim ornegi yeni sette eksik/fazla -> 0
+TAMAM eski dogrulama ornegi yeni sette eksik/fazla -> 0
+TAMAM yeni ornegi olmayan kaynak ya da kaynagi olmayan ornek -> 0
+TAMAM hedef farkli -> 0
+TAMAM baslangic farkli -> 0
+TAMAM bos duzenleme -> 0
+TAMAM uzun gerekce -> 0
+TAMAM None/True metni -> 0
+TAMAM geri bildirim var ama gelistirmede fark yok -> 0
+TAMAM kimlik/kaynak sizdiran istem -> 0
+TAMAM degisiklik gerekmez: bos olmayan liste -> 0
+TAMAM degisiklik gerekmez: kural gelistiricinin yeni surumu gibi eslesmiyor -> 0
+TAMAM degisiklik gerekmez denen kural baska ornekte bozuk -> 0
+TAMAM test/haric kurali ya da akrabasi (ad veya kimlik) -> 0
+TAMAM yeni ornek: test kurallarinin tarihi surumleriyle ortak tespit degeri -> 0
+BILGI eski setin tarihi surumlerle ortak degeri olan kurallari: 26 ['cmd_no_space_execution', 'cmd_redirection_susp_folder', 'iis_susp_module_registration', 'lolbin_settingsynchost', 'msbuild_susp_parent_process', 'notepad_local_passwd_discovery', 'office_exec_from_trusted_locations', 'powershell_susp_ps_appdata', 'presentationhost_uncommon_location_exec', 'regedit_export_critical_keys', 'regedit_export_keys', 'rundll32_parent_explorer', 'rundll32_udl_exec', 'stordiag_susp_child_process', 'susp_clickfix_filefix_execution', 'susp_clickfix_filefix_whitespace_padding', 'susp_inline_win_api_access', 'susp_lnk_exec_hidden_cmd', 'susp_ntfs_short_name_use_image', 'susp_proc_wrong_parent', 'susp_userinit_child', 'sysprep_appdata', 'webdav_lnk_execution', 'webshell_chopper', 'webshell_susp_process_spawned_from_webserver', 'webshell_tool_recon']
+TAMAM yeni ornek isteminde splunk dogrulama/test metni (1663 farkli) -> 0
+BILGI eski ornekte ayni sayim: 0
+TAMAM yeni ornek isteminde otrf metni (882 farkli) -> 0
+BILGI eski ornekte ayni sayim: 2
+TAMAM yeni ornek isteminde varyasyon metni (184 farkli) -> 0
+BILGI eski ornekte ayni sayim: 0
+TAMAM yeni ornek isteminde yeni kategori metni (33066 farkli) -> 0
+BILGI eski ornekte ayni sayim: 0
+TAMAM iki bolumde birden gecen zincir -> 0
+TAMAM iki bolumde birden gecen kural adi -> 0
+TAMAM set yalniz_uretim: olmamasi gereken tur / eksik ornek -> 0
+TAMAM set yalniz_duzeltme: olmamasi gereken tur / eksik ornek -> 0
+TAMAM set geri_bildirimsiz: olmamasi gereken tur / eksik ornek -> 0
+TAMAM set bozmasiz: olmamasi gereken tur / eksik ornek -> 0
+TAMAM set gercek_yok: olmamasi gereken tur / eksik ornek -> 0
+TAMAM v1_boyu ornek sayisi - eski set (yuvarlama, en cok 5) -> 0
+TAMAM %50, v1_boyu nun alt kumesi degil -> 0
+TAMAM %25, %50 nin alt kumesi degil -> 0
+TAMAM sette tekrar -> 0
+TAMAM ayni isteme farkli cevap -> 0
+
+SONUC: HATA YOK

@@ -1,0 +1,2 @@
+dogrulamada hedefi olmayan kurallar: ['bitsadmin_download', 'certutil_download', 'reg_dumping_sensitive_hives']
+{'gecerli_kayit': 2065, 'secilen_dogrulamada_FP': 152, 'birden_cok_aday': 679, 'FP_ve_erken_degil': 5, 'erken_tur_secilmedi': 5}

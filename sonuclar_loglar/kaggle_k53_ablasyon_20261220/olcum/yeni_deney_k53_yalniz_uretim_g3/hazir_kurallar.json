@@ -1,0 +1,138 @@
+{
+ "net_user_add": {
+  "TP": 2,
+  "FP": 2,
+  "FN": 0,
+  "precision": 0.5,
+  "recall": 1.0,
+  "F1": 0.6666666666666666
+ },
+ "regedit_import_keys": {
+  "TP": 1,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "schtasks_creation": {
+  "TP": 5,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "sc_stop_service": {
+  "TP": 1,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "powershell_encode": {
+  "TP": 16,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "powershell_base64_invoke": {
+  "TP": 13,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "powershell_set_policies_to_unsecure_level": {
+  "TP": 10,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "sysinternals_sysmon_config_update": {
+  "TP": 0,
+  "FP": 1,
+  "FN": 0,
+  "precision": 0.0,
+  "recall": null,
+  "F1": 0.0
+ },
+ "susp_local_system_owner_account_discovery": {
+  "TP": 3,
+  "FP": 2,
+  "FN": 0,
+  "precision": 0.6,
+  "recall": 1.0,
+  "F1": 0.75
+ },
+ "powershell_download_iex": {
+  "TP": 3,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "cmd_del_execution": {
+  "TP": 3,
+  "FP": 0,
+  "FN": 1,
+  "precision": 1.0,
+  "recall": 0.75,
+  "F1": 0.8571428571428571
+ },
+ "sc_create_service": {
+  "TP": 1,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "certutil_download": {
+  "TP": 11,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "bitsadmin_download": {
+  "TP": 3,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "csc_susp_dynamic_compilation": {
+  "TP": 63,
+  "FP": 0,
+  "FN": 26,
+  "precision": 1.0,
+  "recall": 0.7078651685393258,
+  "F1": 0.8289473684210527
+ },
+ "hostname_execution": {
+  "TP": 1,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ },
+ "reg_dumping_sensitive_hives": {
+  "TP": 1,
+  "FP": 0,
+  "FN": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "F1": 1.0
+ }
+}

@@ -1,0 +1,128 @@
+Beklenen deneme: g1 153, g2 164, g3 36; 3b olculen gorev 13
+
+=== referans_sonnet_g1 ===
+  TAMAM  kayit.jsonl: 153 satir, hepsi tam JSON, bos/yarim satir yok, dosya satir sonuyla bitiyor
+  TAMAM  kayit sayisi 153 (beklenen 153)
+  TAMAM  tekil (is_id, kosul, tekrar) 153
+  TAMAM  fazla deneme 0, eksik deneme 0
+  TAMAM  kayit sirasi deney.py is sirasiyla ayni (tekrar 1)
+  TAMAM  butun kayitlarda tekrar = 0
+  TAMAM  kayit model alani yalniz claude-sonnet-5-5
+  TAMAM  her cagrinin modelUsage listesi yalniz claude-sonnet-5-5* ({'claude-sonnet-5-5': 299})
+  TAMAM  her cagri tamam (metin ve fiyat alani dolu; kota/hata cagrisi kayda girmemis) (299 cagri)
+  TAMAM  her kayitta en az bir tur ve her turda en az bir cagri
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  ayarlar.json: model, tekrar 1, tur 3, ornek 5, sinir 0, gorev dosyasi gruba uygun (devam='sonuclar_loglar/referans_sonnet_g1')
+  TAMAM  tur_grubu {'gercek_hata': 12, 'kontrollu_bozma': 90, 'uretim': 51}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  hazir_test = hazir_kurallar.json degeri
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  tur sayisi <= 3, secilen_tur 1..tur sayisi
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (51 deneme)
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 788, belirsiz 84, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (239/239 istem)
+  TAMAM  ozet.json grup|kosul anahtarlari bagimsiz gruplamayla ayni (7; ek dokumler: ['duzeltme_kural_bazinda', 'uretim_kural_bazinda'])
+  TAMAM  ozet.json gercek_hata|amac: gecerli 5/6 (ozet 5/6), F1 0.887 (ozet 0.887)
+  TAMAM  ozet.json gercek_hata|geri_bildirim: gecerli 4/6 (ozet 4/6), F1 1.0 (ozet 1.0)
+  TAMAM  ozet.json kontrollu_bozma|amac: gecerli 40/45 (ozet 40/45), F1 0.878 (ozet 0.878)
+  TAMAM  ozet.json kontrollu_bozma|geri_bildirim: gecerli 43/45 (ozet 43/45), F1 0.981 (ozet 0.981)
+  TAMAM  ozet.json uretim|aciklama: gecerli 17/17 (ozet 17/17), F1 0.981 (ozet 0.981)
+  TAMAM  ozet.json uretim|dongu: gecerli 17/17 (ozet 17/17), F1 0.969 (ozet 0.969)
+  TAMAM  ozet.json uretim|ornekli: gecerli 17/17 (ozet 17/17), F1 0.981 (ozet 0.981)
+
+=== referans_sonnet_g2 ===
+  TAMAM  kayit.jsonl: 164 satir, hepsi tam JSON, bos/yarim satir yok, dosya satir sonuyla bitiyor
+  TAMAM  kayit sayisi 164 (beklenen 164)
+  TAMAM  tekil (is_id, kosul, tekrar) 164
+  TAMAM  fazla deneme 0, eksik deneme 0
+  TAMAM  kayit sirasi deney.py is sirasiyla ayni (tekrar 1)
+  TAMAM  butun kayitlarda tekrar = 0
+  TAMAM  kayit model alani yalniz claude-sonnet-5-5
+  TAMAM  her cagrinin modelUsage listesi yalniz claude-sonnet-5-5* ({'claude-sonnet-5-5': 328})
+  TAMAM  her cagri tamam (metin ve fiyat alani dolu; kota/hata cagrisi kayda girmemis) (328 cagri)
+  TAMAM  her kayitta en az bir tur ve her turda en az bir cagri
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  ayarlar.json: model, tekrar 1, tur 3, ornek 5, sinir 0, gorev dosyasi gruba uygun (devam='sonuclar_loglar/referans_sonnet_g2')
+  TAMAM  tur_grubu {'gorulmeyen_bozma': 164}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  hazir_test = hazir_kurallar.json degeri
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  tur sayisi <= 3, secilen_tur 1..tur sayisi
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (82 deneme)
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 678, belirsiz 66, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (328/328 istem)
+  TAMAM  ozet.json grup|kosul anahtarlari bagimsiz gruplamayla ayni (2; ek dokumler: ['duzeltme_kural_bazinda'])
+  TAMAM  ozet.json gorulmeyen_bozma|amac: gecerli 78/82 (ozet 78/82), F1 0.967 (ozet 0.967)
+  TAMAM  ozet.json gorulmeyen_bozma|geri_bildirim: gecerli 77/82 (ozet 77/82), F1 0.984 (ozet 0.984)
+
+=== referans_sonnet_g3 ===
+  TAMAM  kayit.jsonl: 36 satir, hepsi tam JSON, bos/yarim satir yok, dosya satir sonuyla bitiyor
+  TAMAM  kayit sayisi 36 (beklenen 36)
+  TAMAM  tekil (is_id, kosul, tekrar) 36
+  TAMAM  fazla deneme 0, eksik deneme 0
+  TAMAM  kayit sirasi deney.py is sirasiyla ayni (tekrar 1)
+  TAMAM  butun kayitlarda tekrar = 0
+  TAMAM  kayit model alani yalniz claude-sonnet-5-5
+  TAMAM  her cagrinin modelUsage listesi yalniz claude-sonnet-5-5* ({'claude-sonnet-5-5': 82})
+  TAMAM  her cagri tamam (metin ve fiyat alani dolu; kota/hata cagrisi kayda girmemis) (82 cagri)
+  TAMAM  her kayitta en az bir tur ve her turda en az bir cagri
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  ayarlar.json: model, tekrar 1, tur 3, ornek 5, sinir 0, gorev dosyasi gruba uygun (devam='sonuclar_loglar/referans_sonnet_g3')
+  TAMAM  tur_grubu {'gercek_gecmis': 36}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  hazir_test = hazir_kurallar.json degeri
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  tur sayisi <= 3, secilen_tur 1..tur sayisi
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (18 deneme)
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 143, belirsiz 7, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (82/82 istem)
+  TAMAM  ozet.json grup|kosul anahtarlari bagimsiz gruplamayla ayni (2; ek dokumler: ['duzeltme_kural_bazinda'])
+  TAMAM  ozet.json gercek_gecmis|amac: gecerli 16/18 (ozet 16/18), F1 0.963 (ozet 0.963)
+  TAMAM  ozet.json gercek_gecmis|geri_bildirim: gecerli 15/18 (ozet 15/18), F1 0.987 (ozet 0.987)
+
+=== YEREL MODELLERLE KARSILASTIRMA (baslangic ve hazir_test) ===
+  TAMAM  g1 ~ K-44 yerel 1. grup: 153/153 kaydin isi yerel kayitta var; baslangic (3 bolum) ve hazir_test farkli 0
+  TAMAM  g2 ~ D-16 Llama g2: 164/164 kaydin isi yerel kayitta var; baslangic (3 bolum) ve hazir_test farkli 0
+  TAMAM  g3 ~ D-16 Llama g3: 36/36 kaydin isi yerel kayitta var; baslangic (3 bolum) ve hazir_test farkli 0
+  TAMAM  hazir_kurallar.json uc grupta ayni
+
+=== MALIYET DENEMESI AYRIMI ===
+  TAMAM  maliyet denemesinin 5 kaydinin hicbir yaniti referans klasorlerinde yok (0 ortak yanit)
+
+=== BETIMSEL TABLO (test yok; kural duzeyi makro-F1, destek 0 kural haric) ===
+  TAMAM  test destegi (TP+FN) her kuralda tek deger (17 kural)
+  grup                       kosul         deneme n kural  gecerli  bas.F1      A      B      G  nG
+  g1 kontrollu_bozma         amac              45      12    0.889   0.241  0.861  0.834  0.904  12
+  g1 kontrollu_bozma         geri_bildirim     45      12    0.956   0.241  0.968  0.955  0.989  12
+  3a (g1 gercek_hata)        amac               6       6    0.833   0.906  0.906  0.739  0.887   5
+  3a (g1 gercek_hata)        geri_bildirim      6       6    0.667   0.906  1.000  0.667  1.000   4
+  uretim                     aciklama          17      16    1.000       -  0.981  0.981  0.981  16
+  uretim                     ornekli           17      16    1.000       -  0.981  0.981  0.981  16
+  uretim                     dongu             17      16    1.000       -  0.969  0.969  0.969  16
+  g2 gorulmeyen bozma        amac              82      16    0.951   0.207  0.931  0.921  0.969  16
+  g2 gorulmeyen bozma        geri_bildirim     82      16    0.939   0.207  0.930  0.923  0.982  16
+  3b (g3, testte olculen)    amac              13       6    0.923   0.467  0.932  0.921  0.953   6
+  3b (g3, testte olculen)    geri_bildirim     13       6    0.923   0.467  0.961  0.950  0.983   6
+  Toplam cagri 709 {'g1': 299, 'g2': 328, 'g3': 82}, liste fiyati 10.1417 USD, girdi 1963594 / cikti 475416 token
+  Not: gecerlilik hucredeki butun denemeler uzerinden; makro-F1 test destegi 0 olan kural haric; G yalniz gecerli denemesi olan kurallar (nG).
+
+Toplam kontrol: 98
+SONUC: HATA YOK

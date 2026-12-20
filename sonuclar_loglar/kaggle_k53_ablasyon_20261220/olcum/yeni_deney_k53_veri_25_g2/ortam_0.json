@@ -1,0 +1,7 @@
+{
+ "gpu": "Tesla T4, 580.178.04, 15360 MiB\nTesla T4, 580.178.04, 15360 MiB",
+ "ollama": "0.40.22",
+ "modeller": {
+  "llama3.1-k53-veri-25:latest": "bdfb861802da4a4f0fad447e3a57c2c172ccba51e9d3b37543625ac770e8127e"
+ }
+}

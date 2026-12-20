@@ -1,0 +1,102 @@
+##############################################################################################################
+# K-53 GELISTIRME KAPISI (keşifsel, betimsel; K-53 geliştirme kapısı uygulama notu)
+# Test yok, p degeri yok, Holm yok; ana sonucun yerine gecmez. Kural duzeyi makro-F1 (K-44: tekrar -> gorev -> kural; destek 0 kural haric).
+##############################################################################################################
+NOT: Gemma-12B 3b kaydi eksik (107/108); K-54 ekine gore raporlanmaz.
+
+model             grup     kosul           deneme gecerli  kabul  basl.  kapisiz  kapili    fark  kotulesen kapili (kapisiz)   ref.
+Llama             1. grup  amac               135      73     11  0.241    0.234   0.270  +0.037              2/12      5/12  tutar
+Llama             1. grup  geri_bildirim      135      69     17  0.241    0.254   0.278  +0.024              2/12      5/12  tutar
+Llama             3a       amac                18       6      2  0.906    0.865   0.914  +0.049               0/6       2/6  tutar
+Llama             3a       geri_bildirim       18      12      3  0.906    0.506   0.854  +0.348               2/6       5/6  tutar
+Llama             2. grup  amac               246     130     37  0.207    0.239   0.286  +0.047              2/16      6/16  tutar
+Llama             2. grup  geri_bildirim      246     135     36  0.207    0.228   0.261  +0.033              3/16      7/16  tutar
+Llama             3b       amac                39      15      2  0.467    0.466   0.469  +0.003               0/6       1/6  tutar
+Llama             3b       geri_bildirim       39      16      2  0.467    0.489   0.491  +0.002               0/6       1/6  tutar
+
+Phi               1. grup  amac               135      35      3  0.241    0.210   0.237  +0.027              3/12      6/12  tutar
+Phi               1. grup  geri_bildirim      135      31      4  0.241    0.240   0.243  +0.003              1/12      4/12  tutar
+Phi               3a       amac                18       5      0  0.906    0.763   0.906  +0.143               0/6       3/6  tutar
+Phi               3a       geri_bildirim       18       0      0  0.906    0.906   0.906  +0.000               0/6       0/6  tutar
+Phi               2. grup  amac               246      72     13  0.207    0.184   0.209  +0.025              4/16      8/16  tutar
+Phi               2. grup  geri_bildirim      246      66      8  0.207    0.193   0.212  +0.020              4/16      6/16  tutar
+Phi               3b       amac                39       5      0  0.467    0.401   0.467  +0.067               0/6       1/6  tutar
+Phi               3b       geri_bildirim       39       8      0  0.467    0.423   0.467  +0.044               0/6       1/6  tutar
+
+Gemma             1. grup  amac               135      49      4  0.241    0.254   0.256  +0.002              0/12      2/12  tutar
+Gemma             1. grup  geri_bildirim      135       5      1  0.241    0.232   0.241  +0.009              0/12      2/12  tutar
+Gemma             3a       amac                18       6      0  0.906    0.906   0.906  +0.000               0/6       0/6  tutar
+Gemma             3a       geri_bildirim       18       0      0  0.906    0.906   0.906  +0.000               0/6       0/6  tutar
+Gemma             2. grup  amac               246     117      2  0.207    0.193   0.209  +0.015              0/16      4/16  tutar
+Gemma             2. grup  geri_bildirim      246      26      1  0.207    0.206   0.210  +0.003              0/16      2/16  tutar
+Gemma             3b       amac                39      28      0  0.467    0.467   0.467  +0.000               0/6       0/6  tutar
+Gemma             3b       geri_bildirim       39       7      0  0.467    0.467   0.467  +0.000               0/6       0/6  tutar
+
+Llama-LoRA        1. grup  amac               135     135     62  0.241    0.670   0.640  -0.031              0/12      0/12  tutar
+Llama-LoRA        1. grup  geri_bildirim      135     135     82  0.241    0.708   0.681  -0.028              1/12      0/12  tutar
+Llama-LoRA        3a       amac                18      18      0  0.906    0.779   0.906  +0.127               0/6       3/6  tutar
+Llama-LoRA        3a       geri_bildirim       18      18      4  0.906    0.781   0.837  +0.056               2/6       3/6  tutar
+Llama-LoRA        2. grup  amac               246     246     31  0.207    0.232   0.253  +0.021              2/16      7/16  tutar
+Llama-LoRA        2. grup  geri_bildirim      246     246     57  0.207    0.259   0.291  +0.032              1/16      6/16  tutar
+Llama-LoRA        3b       amac                39      39      3  0.467    0.361   0.534  +0.173               0/6       4/6  tutar
+Llama-LoRA        3b       geri_bildirim       39      37      8  0.467    0.453   0.546  +0.094               0/6       2/6  tutar
+
+Phi-LoRA          1. grup  amac               135     134     27  0.241    0.366   0.373  +0.007              0/12      0/12  tutar
+Phi-LoRA          1. grup  geri_bildirim      135     132     32  0.241    0.414   0.425  +0.012              0/12      1/12  tutar
+Phi-LoRA          3a       amac                18      18      2  0.906    0.789   0.906  +0.117               0/6       2/6  tutar
+Phi-LoRA          3a       geri_bildirim       18      17      2  0.906    0.644   0.906  +0.262               0/6       4/6  tutar
+Phi-LoRA          2. grup  amac               246     245     10  0.207    0.202   0.221  +0.018              2/16      8/16  tutar
+Phi-LoRA          2. grup  geri_bildirim      246     243     37  0.207    0.220   0.264  +0.044              1/16      5/16  tutar
+Phi-LoRA          3b       amac                39      39      0  0.467    0.421   0.467  +0.047               0/6       2/6  tutar
+Phi-LoRA          3b       geri_bildirim       39      38      2  0.467    0.529   0.550  +0.021               0/6       1/6  tutar
+
+K53-gercek_yok    1. grup  amac               135     135     58  0.241    0.659   0.640  -0.019              0/12      0/12  tutar
+K53-gercek_yok    1. grup  geri_bildirim      135     135     60  0.241    0.625   0.595  -0.030              1/12      2/12  tutar
+K53-gercek_yok    3a       amac                18      18      0  0.906    0.830   0.906  +0.076               0/6       2/6  tutar
+K53-gercek_yok    3a       geri_bildirim       18      18      2  0.906    0.858   0.914  +0.056               0/6       1/6  tutar
+K53-gercek_yok    2. grup  amac               246     246     25  0.207    0.218   0.240  +0.022              1/16      6/16  tutar
+K53-gercek_yok    2. grup  geri_bildirim      246     246     36  0.207    0.236   0.260  +0.025              2/16      6/16  tutar
+K53-gercek_yok    3b       amac                39      39      5  0.467    0.319   0.534  +0.215               0/6       4/6  tutar
+K53-gercek_yok    3b       geri_bildirim       39      39      5  0.467    0.422   0.544  +0.122               0/6       3/6  tutar
+
+K53-v1_boyu       1. grup  amac               135     135     49  0.241    0.529   0.514  -0.015              0/12      0/12  tutar
+K53-v1_boyu       1. grup  geri_bildirim      135     135     64  0.241    0.610   0.597  -0.013              0/12      0/12  tutar
+K53-v1_boyu       3a       amac                18      18      4  0.906    0.798   0.854  +0.056               2/6       3/6  tutar
+K53-v1_boyu       3a       geri_bildirim       18      18      2  0.906    0.726   0.878  +0.152               1/6       4/6  tutar
+K53-v1_boyu       2. grup  amac               246     245     43  0.207    0.309   0.323  +0.014              1/16      4/16  tutar
+K53-v1_boyu       2. grup  geri_bildirim      246     239     64  0.207    0.333   0.345  +0.012              1/16      2/16  tutar
+K53-v1_boyu       3b       amac                39      38      1  0.467    0.470   0.477  +0.006               0/6       1/6  tutar
+K53-v1_boyu       3b       geri_bildirim       39      39      8  0.467    0.522   0.547  +0.024               0/6       0/6  tutar
+
+K53-tam           1. grup  amac               135     132     46  0.241    0.578   0.572  -0.006              1/12      2/12  tutar
+K53-tam           1. grup  geri_bildirim      135     135     61  0.241    0.610   0.593  -0.017              0/12      0/12  tutar
+K53-tam           3a       amac                18      18      1  0.906    0.906   0.906  +0.000               0/6       0/6  tutar
+K53-tam           3a       geri_bildirim       18      17      2  0.906    0.844   0.909  +0.065               1/6       2/6  tutar
+K53-tam           2. grup  amac               246     244     32  0.207    0.280   0.290  +0.010              0/16      2/16  tutar
+K53-tam           2. grup  geri_bildirim      246     240     70  0.207    0.350   0.366  +0.016              2/16      4/16  tutar
+K53-tam           3b       amac                39      39      4  0.467    0.442   0.503  +0.061               0/6       2/6  tutar
+K53-tam           3b       geri_bildirim       39      39      7  0.467    0.469   0.532  +0.063               0/6       2/6  tutar
+
+Gemma-1B          1. grup  amac               135      19      4  0.241    0.232   0.241  +0.010              0/12      3/12  tutar
+Gemma-1B          1. grup  geri_bildirim      135      44     13  0.241    0.189   0.219  +0.030              2/12      6/12  tutar
+Gemma-1B          3a       amac                18       3      0  0.906    0.906   0.906  +0.000               0/6       0/6  tutar
+Gemma-1B          3a       geri_bildirim       18       6      0  0.906    0.858   0.906  +0.048               0/6       1/6  tutar
+Gemma-1B          2. grup  amac               246      44      7  0.207    0.196   0.214  +0.018              1/16      5/16  tutar
+Gemma-1B          2. grup  geri_bildirim      246      83     14  0.207    0.171   0.200  +0.029              4/16      8/16  tutar
+Gemma-1B          3b       amac                39       5      0  0.467    0.445   0.467  +0.022               0/6       1/6  tutar
+Gemma-1B          3b       geri_bildirim       39      11      0  0.467    0.427   0.467  +0.040               0/6       2/6  tutar
+
+Gemma-12B         1. grup  amac               135      83     43  0.241    0.302   0.319  +0.017              2/12      4/12  tutar
+Gemma-12B         1. grup  geri_bildirim      135      86     48  0.241    0.446   0.478  +0.032              1/12      3/12  tutar
+Gemma-12B         3a       amac                18      10      2  0.906    0.655   0.860  +0.205               1/6       4/6  tutar
+Gemma-12B         3a       geri_bildirim       18       6      2  0.906    0.682   0.858  +0.176               1/6       3/6  tutar
+Gemma-12B         2. grup  amac               246     118     32  0.207    0.250   0.265  +0.015              3/16      5/16  tutar
+Gemma-12B         2. grup  geri_bildirim      246     124     60  0.207    0.337   0.345  +0.008              1/16      3/16  tutar
+
+deneme = onarim denemesi (tekrarlar dahil); gecerli = gecerli cikti; kabul = kapidan gecen cikti (gecerli ve gelistirme FP+FN kesin kucuk).
+basl. = baslangic kuralinin makro-F1; kapisiz = K-44 A (gecersiz = baslangic); kapili = kapi uygulanmis; fark = kapili - kapisiz.
+kotulesen = kural duzeyinde F1 < baslangic F1 olan kural / kural sayisi. 3b: testte olculebilen 13 gorev (OLC3).
+ref. = kapisiz makro-A, ilgili istatistik ciktisindaki makroA ile 3 ondalikta karsilastirmasi.
+
+DOGRULAMA: 78/78 hucrede kapisiz makro-A mevcut ciktilarla 3 ondalikta ayni.
+-> sonuclar_loglar/gelistirme_kapisi.json

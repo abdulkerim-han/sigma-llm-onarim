@@ -1,0 +1,275 @@
+{
+ "hazir_kurallar_test": {
+  "registry_set_asep_reg_keys_modification_currentversion": {
+   "TP": 3,
+   "FP": 1,
+   "FN": 3,
+   "precision": 0.75,
+   "recall": 0.5,
+   "F1": 0.6
+  },
+  "net_connection_win_susp_initiated_uncommon_or_suspicious_locations": {
+   "TP": 4,
+   "FP": 1,
+   "FN": 19,
+   "precision": 0.8,
+   "recall": 0.17391304347826086,
+   "F1": 0.2857142857142857
+  },
+  "file_event_win_startup_folder_file_write": {
+   "TP": 8,
+   "FP": 3,
+   "FN": 0,
+   "precision": 0.7272727272727273,
+   "recall": 1.0,
+   "F1": 0.8421052631578947
+  },
+  "file_event_win_creation_system_file": {
+   "TP": 6,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "win_system_susp_service_installation_folder": {
+   "TP": 1,
+   "FP": 3,
+   "FN": 3,
+   "precision": 0.25,
+   "recall": 0.25,
+   "F1": 0.25
+  }
+ },
+ "gruplar": {
+  "gercek_hata|amac": {
+   "deneme": 15,
+   "gecerli": 12,
+   "precision": 0.743,
+   "recall": 0.577,
+   "F1": 0.573,
+   "kopya": 0,
+   "ortalama_tur": 1,
+   "baslangic_F1": 0.596,
+   "onarim_kazanci": -0.059,
+   "is_sayisi": 5
+  },
+  "gercek_hata|geri_bildirim": {
+   "deneme": 15,
+   "gecerli": 11,
+   "precision": 0.816,
+   "recall": 0.532,
+   "F1": 0.518,
+   "kopya": 1,
+   "ortalama_tur": 2.133,
+   "baslangic_F1": 0.596,
+   "onarim_kazanci": -0.1,
+   "is_sayisi": 5
+  },
+  "kontrollu_bozma|amac": {
+   "deneme": 33,
+   "gecerli": 10,
+   "precision": 0.501,
+   "recall": 0.133,
+   "F1": 0.08,
+   "kopya": 0,
+   "ortalama_tur": 1,
+   "baslangic_F1": 0.147,
+   "onarim_kazanci": -0.156,
+   "is_sayisi": 11
+  },
+  "kontrollu_bozma|geri_bildirim": {
+   "deneme": 33,
+   "gecerli": 11,
+   "precision": 0.319,
+   "recall": 0.318,
+   "F1": 0.186,
+   "kopya": 2,
+   "ortalama_tur": 1.515,
+   "baslangic_F1": 0.147,
+   "onarim_kazanci": 0.044,
+   "is_sayisi": 11
+  },
+  "duzeltme_kural_bazinda": {
+   "file_event_win_creation_system_file|amac": {
+    "deneme": 6,
+    "gecerli": 5,
+    "F1": 0.76,
+    "kazanc": -0.16
+   },
+   "file_event_win_creation_system_file|geri_bildirim": {
+    "deneme": 6,
+    "gecerli": 3,
+    "F1": 0.667,
+    "kazanc": -0.267
+   },
+   "file_event_win_startup_folder_file_write|amac": {
+    "deneme": 6,
+    "gecerli": 3,
+    "F1": 0.561,
+    "kazanc": 0.0
+   },
+   "file_event_win_startup_folder_file_write|geri_bildirim": {
+    "deneme": 6,
+    "gecerli": 3,
+    "F1": 0.842,
+    "kazanc": 0.0
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|amac": {
+    "deneme": 12,
+    "gecerli": 5,
+    "F1": 0.057,
+    "kazanc": -0.114
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 4,
+    "F1": 0.143,
+    "kazanc": 0.0
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|amac": {
+    "deneme": 12,
+    "gecerli": 6,
+    "F1": 0.277,
+    "kazanc": -0.023
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 6,
+    "F1": 0.314,
+    "kazanc": 0.114
+   },
+   "win_system_susp_service_installation_folder|amac": {
+    "deneme": 12,
+    "gecerli": 3,
+    "F1": 0.083,
+    "kazanc": -0.254
+   },
+   "win_system_susp_service_installation_folder|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 6,
+    "F1": 0.127,
+    "kazanc": -0.083
+   }
+  },
+  "uretim|aciklama": {
+   "deneme": 15,
+   "gecerli": 5,
+   "precision": 0.25,
+   "recall": 0.025,
+   "F1": 0.04,
+   "kopya": 0,
+   "ortalama_tur": 1
+  },
+  "uretim|dongu": {
+   "deneme": 15,
+   "gecerli": 7,
+   "precision": 0.538,
+   "recall": 0.339,
+   "F1": 0.296,
+   "kopya": 1,
+   "ortalama_tur": 3
+  },
+  "uretim|ornekli": {
+   "deneme": 15,
+   "gecerli": 4,
+   "precision": null,
+   "recall": 0.0,
+   "F1": 0.0,
+   "kopya": 0,
+   "ortalama_tur": 1
+  },
+  "uretim_kural_bazinda": {
+   "file_event_win_creation_system_file|aciklama": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "file_event_win_creation_system_file|dongu": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.632,
+    "kazanc": null
+   },
+   "file_event_win_creation_system_file|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "file_event_win_startup_folder_file_write|aciklama": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.067,
+    "kazanc": null
+   },
+   "file_event_win_startup_folder_file_write|dongu": {
+    "deneme": 3,
+    "gecerli": 3,
+    "F1": 0.347,
+    "kazanc": null
+   },
+   "file_event_win_startup_folder_file_write|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|aciklama": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|dongu": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|aciklama": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|dongu": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "win_system_susp_service_installation_folder|aciklama": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   },
+   "win_system_susp_service_installation_folder|dongu": {
+    "deneme": 3,
+    "gecerli": 2,
+    "F1": 0.2,
+    "kazanc": null
+   },
+   "win_system_susp_service_installation_folder|ornekli": {
+    "deneme": 3,
+    "gecerli": 1,
+    "F1": 0.0,
+    "kazanc": null
+   }
+  }
+ }
+}

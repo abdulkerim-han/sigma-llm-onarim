@@ -1,0 +1,21 @@
+{
+ "adaptor": "/kaggle/input/notebooks/kerimhan/notebook13bc8a432c/lora/yalniz_uretim/adaptor",
+ "adaptor_ozet": {
+  "adapter_config.json": "4b93b7caf712ab31580a794a177d9291337d8ad3afb57feeee156686ead3edc2",
+  "adapter_model.safetensors": "4a50943555f07afeaec64fe0ac1322aff71cfe4030efdbcf5f935b020fd59020"
+ },
+ "llama_cpp": {
+  "/root/.unsloth/llama.cpp": ""
+ },
+ "r": 16,
+ "alpha": 16,
+ "taban": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
+ "boyut": 4920739008,
+ "sha256": "0d67a29f4607122d04a34f68acca56658857a1ae1aba168c388fb1592c28223c",
+ "sure_sn": 1057,
+ "surum": {
+  "unsloth": "2026.12.10",
+  "transformers": "5.17.0",
+  "peft": "0.21.2"
+ }
+}

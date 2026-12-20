@@ -519,3 +519,375 @@ koşusu kullanılmaz ama saklanır. (4) K-50'nin 18 doğal hata görevi (3b) be�
 **K-47 uygulama notu (17.12.2026):** Colab koşusu 12:20 dolayında başladı (Tesla T4, Ollama 0.40.22; dört modelin özetleri yereldekiyle aynı). İlk sırada
 Llama, Llama-LoRA, Gemma ve Phi'nin 2. ve 3b koşuları var. Phi-LoRA'nın GGUF dosyası Drive'da bulunmadı; dosya yüklenince defterdeki ek hücre özetini
 denetleyip kurar ve koşular sürer. Yerel koşu Colab'ın ilk kaydından sonra, 12:24 dolayında durduruldu; Phi'nin 290 yerel kaydı saklanır, kullanılmaz.
+
+**K-47 ikinci eki (17.12.2026; F1 sonuçları analiz edilmeden yazıldı):** Colab'ın ücretsiz GPU kotası 16:10 dolayında doldu; Llama ekranda 419/492'deydi,
+öteki modeller başlamamıştı. **Karar:** Koşular kullanıcının isteğiyle Kaggle'da (T4 x2) sürer. (1) Ekran kartı türü, Ollama sürümü, model özetleri, istem, tohum
+ve ölçüm kodu aynıdır; defter bunları denetler. (2) Her karta ayrı Ollama sunucusu ve aynı anda tek iş düşer; bir model iki karta bölünmez. (3) Llama'nın Colab kayıtları
+Kaggle'a taşınır ve kaldığı yerden sürer; taşınamazsa Llama Kaggle'da baştan koşulur ve Colab kayıtları kontrol için saklanır. (4) Yerel LoRA
+koşuları ortam eşitliği kontrolü olarak kalır. Dağıtıcı (`kodlar/colab/kosu_kaggle.py`) Linux'ta sahte modelle denendi; gerçek modelle Kaggle'da henüz denenmedi.
+**Reddedilen:** ikinci Google hesabıyla Colab (kota kuralını aşmak olur); kalan modelleri yerelde koşmak (kullanıcı istemiyor); ücretli GPU (şimdilik).
+
+**K-47 ikinci ekinin uygulama notu (17.12.2026):** Drive'dan alınan Llama kaydı 418 benzersiz deneme içeriyor (70 görev, hepsi `llama3.1:8b`; ekrandaki 419. kopyalanmamış).
+Gömülü kayıtla sahte modelde sürdürme 492 benzersiz denemeye tamamlandı. Kaggle defteri 1 MB ile sınırladığı için paket gizli `sigma-kosu-paketi` veri kümesindedir.
+İlk başlatmayı Kaggle "hesap çok yeni" diyerek reddetti; daha sonra yeniden denenecek. Kaggle'da henüz hiçbir deneme koşulmadı.
+
+**K-47 ikinci ekinin uygulama notu 2 (17.12.2026):** Kaggle koşusu başladı (gizli defter `notebook4c426e6959`, sürüm 2, T4 x2). Sürüm 1, `zstd`
+kurulamadığı için hiçbir deneme koşmadan durdu; kurulum hücresine `apt-get update` eklendi, deney kodu ve paket değişmedi. Beş modelin özetleri tuttu.
+Llama 418 kayıttan sürdürüldü (ilk yeni kayıt 419/492), Gemma ikinci kartta sıfırdan başladı. LoRA modelleri de aynı oturumun sırasında.
+
+**K-49 eki 2 (17.12.2026; kullanıcı kararı):** Kullanıcı etiketlerin gerekli kontrollerini yaptığını ve verinin onaylanmış sayılmasını bildirdi. Çalışma bu
+etiketlerle, beklemeden sürer. Bu, yazar onayıdır; iki bağımsız değerlendiricinin doldurduğu dosyalar projeye gelene kadar "bağımsız çift etiketleme
+yapıldı" yazılmaz ve uyum katsayısı verilmez. Dosyalar gelince K-49'daki yeniden koşma kuralı aynen geçerlidir.
+
+## K-52 — Güçlü referans model: Claude Opus 5.5 (17.12.2026)
+**Dayanak:** Değerlendirme.pdf madde 6: en az bir güçlü referans model; ince ayar gerekmez, sıfırdan üretim ve onarımda referans vermesi yeter; kapalı
+kaynaklı model olabilir. Kullanıcı seçimi bıraktı ve Claude'u istedi. **Bu karar referans modelden hiçbir çıktı alınmadan yazıldı.**
+**Karar:**
+- Model `claude-opus-5-5`, varsayılan ayarlar. İstemler, sözdizimi denetimi, tur sayısı, aday seçimi ve puanlama yerel modellerle aynıdır.
+- Kapsam: üç test grubu ve sıfırdan üretim; 353 deneme × 3 tekrar = 1.059 (1. grup ve üretim 153, 2. grup 164, 3b 36). Kota yetmezse tekrar 1 bütünüyle
+  bitirilir, sonra 2 ve 3; kaç tekrar koşulduğu sonuca bakılmadan, kotaya göre belirlenir ve raporda yazılır.
+- Her istek boş klasörde yeni, belleksiz bir çağrıdır: araç, proje dosyası, önceki konuşma yok (`kodlar/hat/model_claude.py`). Projeyi yürüten ajan
+  görevleri kendisi çözmez; etiketleri ve doğru kuralları gördüğü için sonucu geçersiz olurdu.
+- Kota ya da bağlantı hatası geçersiz çıktı sayılmaz; koşu durur ve sürdürülür. Modelin reddi ya da bozuk çıktısı geçersiz sayılır.
+**Raporda yazılacak sınırlar:** Sıcaklık ve tohum ayarlanamıyor; JSON biçimi yerel modellerde şemayla zorlanıyor, burada yalnız istemle isteniyor; çıktı
+uzunluğu sınırı farklı; model kapalı olduğu için sürümü sonradan yeniden üretilemeyebilir. SigmaHQ kuralları herkese açık olduğundan model bunları
+eğitimde görmüş olabilir; sonuç "bağımsız başarı" değil, referans noktasıdır. Projenin kodunda ve etiketlemesinde de bir Claude ajanı kullanıldı.
+**Reddedilen:** Yürütücü oturumun görevleri çözmesi (cevapları biliyor); yalnız 1. grupta koşmak (hoca üç grup istiyor); sonuca göre model ya da ayar seçmek.
+
+**K-51 dördüncü eki (17.12.2026; kullanıcı 5 kuralı onayladı; etiketleme başlamadan yazıldı. Destek sayımında adayların bir bölümü görülmüştü):**
+- **Kullanıcı onayı:** R1, N1, F1, F3 ve S1 çalışmaya eklenir.
+- **Etiket davranışa verilir, niyete değil.** Süreç deneyindeki ilke budur (ör. `net user /add` her durumda hedeftir). Bu yüzden olağan bir kurulumun Run
+  anahtarına ya da Startup klasörüne yazması da hedeftir. Gerekçe: niyet tek olaydan anlaşılmaz ve değerlendirici de yalnız satırı görür. Sonucu: önceki
+  ekte sözü edilen Java, Discord ve EC2Launch olayları hedef kalır; bu, desteği koruyan yöndür ve raporda yazılır.
+- **Tanımlar** `kodlar/yeni_kategori/hedef_tanimlari.yml` dosyasında. Destek sayımına göre iki düzeltme: N1'de makinenin kendisine bağlantılar kapsam dışı;
+  `ProgramData\Microsoft` bütünüyle değil, yalnız yöneticinin yazabildiği Windows Defender bölümü hariç.
+- **S1'in seçimi:** Doğrulamada hedef olmadığı için tur ve aday seçimi S1'de geliştirme bölümündeki F1 ile yapılır (eşitlikte erken tur). Test kullanılmaz.
+  Geliştirme örnekleri modele gösterildiğinden seçim iyimser olabilir; S1 sonuçları bu notla ve ayrı verilir.
+- **Reddedilen:** kötü niyetli/olağan ayrımıyla etiketlemek; S1 için testten doğrulamaya klasör taşımak (bölme sonuca göre değişmiş olurdu).
+
+**K-51 beşinci eki (17.12.2026; etiketler okunduktan sonra, hiçbir model bu olaylarda koşulmadan):** Olaylar dördüncü ekteki tanımla etiketlendi (`etiketle.py`);
+bütün hedefler ve sınırdaki satırlar yürütücü ajan tarafından okundu. İki düzeltme yapıldı: (1) N1'de kaynak ve hedef IP'si aynı olan 13 davranış "başka bir
+makine" tanımına uymuyor. Sigma kuralı iki alanı karşılaştıramadığı için kapsam dışı da sayılmadı, ölçüm dışı bırakıldı. (2) S1'de yolu eksik yazılmış 5 sürücü satırı ölçüm dışı.
+- **Hedef davranış (geliştirme/doğrulama/test):** R1 12/7/6, N1 36/31/23, F1 13/8/8, F3 11/6/6, S1 21/0/4. Beşi de kabul ölçütünü sağlıyor.
+- **Sınır:** Etiketleri yürütücü ajan verdi; bağımsız doğrulanmadı. Kör liste (`veriler/yeni_kategori/bagimsiz/`) iki değerlendiriciye gidecek; o zamana kadar geçicidir.
+- **Sayım birimi:** R1'de aynı programın farklı anahtarları, N1'de aynı programın farklı portları ayrı davranıştır; etkin örnek sayısı daha küçüktür.
+
+## K-53 — Gerçek hatalarla eğitim verisi ve ablasyon planı (17.12.2026)
+
+Dayanak: danışman değerlendirmesi, madde 7 (ablasyon), madde 8 (bağımsızlık), bölüm 5 madde 8 ("Gerçek hata örnekleri ekle") ve öncelik 5–6.
+Bu setle hiçbir eğitim yapılmadan yazıldı. Görülenler: adayların düzenleme biçimine çevrilme sayıları ve örneklerin kendisi. 2. ve 3b grubu
+koşularının F1 sonuçları analiz edilmedi (koşu kütüğünde tek tek satırlar görünüyordu).
+
+**Veri (`veriler/ince_ayar_v2/`, `veri_hazirla_v2.py`):**
+1. Ana set ("tam") = eski 1.957 örnek, **aynen** + 642 gerçek hata örneği (580 sürüm çifti, 400 kural zinciri). Eğitim 2.482, doğrulama 117.
+   Eski kısım değişmediği için yeni model ile eski Llama-LoRA arasındaki fark, eklenen gerçek örneklere bağlanabilir.
+2. Gerçek örnek: istemde geliştiricinin eski kuralı, cevapta onu yeni sürüme çeviren düzenleme listesi. Modelin testte kullandığı 8 işlem kullanılır ve
+   liste uygulanınca yeni sürümün eşleşmesini birebir verir. Amaç cümlesi yeni sürümün açıklamasıdır.
+3. Geri bildirimli örnek yalnız eski ve yeni sürüm geliştirme olaylarında farklı eşleşiyorsa kurulur (59 eğitim, 3 doğrulama). Bu sayı azdır; sınırlılıktır.
+4. Alınmayan çiftler: yalnız ad, harf ya da yazım değişikliği (309), listeye çevrilemeyen yapı (200), geliştiricinin sonradan geri aldığı değişiklik (95),
+   boş/`null` değer, 10 düzenlemeden uzun olan. İlk üretimde yazım değişiklikleri ve geri alınanlar sette kalmıştı; örnekler okununca görüldü ve düzeltildi.
+5. Bir kural zincirinden en çok 2 çift alınır (önce geliştirmede fark gösteren, sonra en yeni). Amaç, çok düzenlenen kuralların sete hâkim olmamasıdır.
+6. Sızıntı: K-50 ekindeki dışlamalara ek olarak, test kurallarının bütün sürümlerine ve görevlerdeki bozuk kurallara metin benzerliği 0,80 ve üstü olan
+   zincir çıkarılır (1 zincir). Kalanlarda en yüksek benzerlik 0,71. Bu ölçü yazım benzerliğidir, "anlamsal" diye sunulmaz.
+
+**Ablasyon setleri (`setler.json`; hepsi "tam" setin alt kümesi, ayarlar aynı):** gerçek hatasız (= mevcut Llama-LoRA, yeniden eğitilmez), yalnız üretim (932),
+yalnız düzeltme (1.550), geri bildirimsiz (2.202), kontrollü bozmasız (1.558), verinin %50'si (1.241) ve %25'i (620); ayrıca tam sette rank 8 ve 32.
+Toplam 9 eğitim, yalnız Llama 3.1 8B. Ayarlar K-40 ile aynı (r=16, alpha=r, 2 epok, lr 2e-4, en iyi nokta eval_loss ile, tohum 20261128). Doğrulama seti de aynı
+türlerle süzülür; %50 ve %25'te tam doğrulama kullanılır.
+
+**Değerlendirme (önceden sabit):**
+- Her model üretimde ve üç test grubunda (3a ve 3b ayrı), 3 tekrarla, aynı ortamda koşulur. 1. grubun eski ölçümü yereldeydi; taban ve eski LoRA da aynı ortamda koşulur.
+- Ana karşılaştırma: tam − eski LoRA. Holm ailesi 1. ve 2. grubun amaç ve geri bildirim koşulları (4 test). 3a ve 3b en çok 7 kuralda olduğundan betimseldir.
+- Ablasyon: her set − tam; Holm ailesi her test grubunda ayrı. Birim kuraldır (K-44).
+- **2. grup yeni modeller için tam anlamıyla "görülmemiş" değildir:** gerçek örneklerde operatör değişimi (91 çift), alan değişimi (5) ve silme işlemleri var.
+  Yapay bozmanın kendisi görülmedi, ama benzer düzeltmeler görüldü. "Görülmeyen türe genelleme" iddiası yalnız eski LoRA için kurulur.
+- Kazanç çıkmazsa da raporlanır; sonuca göre örnek, ayar ya da set değiştirilmez.
+
+**Geri bildirim mekanizması (danışmanın 3. katkısı):** Ek ölçüm olarak "geliştirme kapısı" hesaplanır: modelin düzeltmesi, geliştirme olaylarındaki FP+FN
+toplamını azaltıyorsa kabul edilir, yoksa başlangıç kuralı kalır. Bütün modellere aynı uygulanır, test kullanılmaz, yeni model koşusu istemez. Önceki 3a
+sonuçları bilindiği için bu ölçüm keşifseldir ve ana sonucun yerine geçmez.
+
+**Sınırlar:** Geliştiricinin yeni sürümü kusursuz varsayılamaz; bir kısmı hata onarımı değil kapsam genişletmesidir. Eklenen değerlerin bir bölümü istemden
+çıkarılamaz (ör. yeni araç adı). Set boyutları farklı olduğundan ablasyonda adım sayısı da değişir; %50 ve %25 setleri bu etkiyi okumak için vardır. Her ayar bir kez
+eğitilir, eğitim tohumu değişkenliği ölçülmez. Eski setteki 26 kural, test kurallarının **tarihî** sürümleriyle en az bir tespit değeri paylaşır (bugünkülerle paylaşmaz);
+eski kısım sabit kaldığı için çıkarılmadı, 3b yorumunda belirtilir. İki OTRF olayının metni de eski setin istemlerinde geçiyor.
+**Reddedilen:** Eski seti baştan kurmak (gerçek örneğin etkisi ayrılamazdı); bütün uygun çiftleri almak (761; çok düzenlenen kurallar baskın olurdu); gerçek hataları bir
+dil modeline yazdırmak (doğal hata olmazdı); ablasyonu Phi'de de koşmak (süre; hoca ablasyon için model şartı koymuyor).
+
+**K-53 eki (17.12.2026; hoca denetimi 4. tur; hiçbir eğitim yapılmadan yazıldı). Yukarıyla çelişen yerde bu ek geçerlidir:**
+- **Düzeltme, boyut etkisi:** Madde 1'deki "fark, eklenen gerçek örneklere bağlanabilir" ifadesi yanlıştı; yeni set daha büyüktür. `v1_boyu` seti eklendi: "tam" setten tür
+  içinde tabakalı 1.862 örnek (eski eğitim seti 1.863). Gerçek örneklerin etkisi önce `v1_boyu` − eski LoRA farkından okunur; `tam` − `v1_boyu` boyut etkisidir.
+- **"Değişiklik gerekmez" örnekleri:** Gerçek örneklerde hiç yoktu. Zincirin sonradan değişmemiş son sürümünden 49 eğitim ve 2 doğrulama örneği eklendi; onarım
+  örneklerindeki pay eski setle aynı (%7,3). Gerekçe: 3a'da eski LoRA'nın zaten iyi olan kuralları bozabilmesi. **Kötüleştirilen kural oranı** da raporlanır.
+- **"Yalnız üretim"** setinden 61 `uretim_dongu` örneği çıkarıldı; bunlar bozuk kural ve geri bildirim içerir.
+- **Güncel sayılar:** tam 2.531 + 119 doğrulama (1.957 eski + 693 yeni). Yalnız üretim 871, yalnız düzeltme 1.599, geri bildirimsiz 2.251, kontrollü bozmasız 1.607,
+  v1 boyu 1.862, %50 1.265, %25 632. Rank 8 ve 32 ile birlikte **10 eğitim**.
+- **Adlandırma:** Bu örnekler raporda "geliştirici düzeltmesinden türetilen örnek" diye geçer; hepsi kanıtlanmış hata değildir. 580 çiftin 518'inde iki sürüm
+  geliştirme olaylarımızda aynı eşleşiyor. Eğitim örneklerinin yaklaşık yarısında eklenen en az bir değer istemde yok (betik 357/619, denetçi 298/619; metin araması
+  farklı). Yapay bozmada bu 332/863. Model bu değerleri istemden çıkaramaz; ezberleme ya da uydurma riski sınırlılık olarak yazılır.
+- **Holm aileleri:** (a) ana aile 8 test: {v1_boyu, tam} − eski LoRA × {1., 2. grup} × {amaç, geri bildirim}. (b) ablasyon: 1. ve 2. grup için ayrı birer aile,
+  8 set/ayar (yalnız üretim, yalnız düzeltme, geri bildirimsiz, bozmasız, %50, %25, r8, r32) − tam × 2 koşul = 16 test. Üretim, 3a ve 3b betimseldir.
+- **Sıra:** v1_boyu, tam, geri bildirimsiz, bozmasız, yalnız düzeltme, yalnız üretim, %50, %25, r8, r32. Süre yetmezse sondan kısılır; sonuca göre sıra değişmez.
+- **Süre (kaba tahmin):** 10 eğitim + 11 modelin ölçümü kart başına toplam 50–80 saat; iki kartla 25–40 oturum saati. Haftalık sınır 30 saat olduğundan 1–2 haftaya yayılır.
+- **Geri bildirim mekanizması:** Geliştirme kapısı yalnız zararı önler, 3. katkıyı tek başına karşılamaz. Birden çok turlu onarım döngüsü (kalan FP/FN'yi yeniden
+  gösterme; tur seçimi geliştirme/doğrulama ile) "tam" modelde denenecek; ayrıntısı koşudan önce ayrı ekte sabitlenir.
+- **Güç:** 3a ve 3b birlikte iyileşmenin görülebileceği 8 kural verir. "Gerçek hataya genelleme" sonucu betimsel kalır.
+
+## K-54 — Aynı ailede model büyüklüğü: Gemma 3 1B, 4B, 12B (17.12.2026)
+
+Dayanak: danışman değerlendirmesi, madde 6 ("Aynı model ailesinde farklı büyüklükler karşılaştırıldı mı?", "parametre büyüklüklerinin etkisi nasıl ayrıştırıldı?").
+Bu modellerden 1B ve 12B hiç koşulmadan yazıldı. 4B'nin 1. grup ve üretim sonuçları biliniyor; 2. grup koşusu sürüyor.
+- **Modeller:** Ollama `gemma3:1b`, `gemma3:4b`, `gemma3:12b` (hepsi q4_K_M; 12B toplam 8,2 GB, T4'e sığması beklenir). Manifest özetleri (sha256 başı): 1B `97558784bdc9`, 4B
+  `68ceab7e468a`, 12B `b92b218582c5`. İnce ayar yok, istem ve ayarlar aynı.
+- **Görevler:** Üretim, 1., 2., 3a ve 3b; 3 tekrar. Üç model de Kaggle'da koşulur (4B'nin eski 1. grup ölçümü yereldeydi).
+- **Analiz:** 4B − 1B ve 12B − 4B; kural düzeyi, K-44. Holm ailesi: 2 fark × {1., 2. grup} × {amaç, geri bildirim} = 8 test. Üretim, 3a ve 3b betimseldir.
+- **Sıra:** K-53 eğitimleri ve ölçümlerinden sonra; süre yetmezse eğitimler önceliklidir.
+- **Sınır:** 1B metin modelidir, 4B ve 12B görüntü de okur; eğitim token sayıları da farklıdır. Yani aile içinde bile yalnız parametre sayısı değişmez. Sonuç tek ailenindir.
+**Reddedilen:** Llama 3.2 3B ile 3.1 8B (farklı sürüm kuşağı); Llama 3.1 70B (T4'e sığmaz); Gemma 3 27B (tek T4'e sığmaz); büyüklük başına LoRA eğitimi (süre).
+Model seçiminin literatür gerekçesi: `belgeler/Model_Secimi.md`.
+
+**K-53 ikinci eki (17.12.2026; 4 adımlık hat denemesinden sonra, asıl eğitimlerden önce yazıldı):**
+- **Deneme:** Kaggle'da iki kartta kurulum, maske kontrolü, eğitim, kontrol noktası ve adaptör kaydı hatasız geçti (303 sn). Deneme modeli kullanılmaz.
+- **Eski set de yeniden eğitilir:** Kaggle'daki Unsloth sürümü 2026.12.10; eski LoRA Kasım sürümleriyle Colab'da eğitilmişti. Sürüm farkı sonuca karışmasın diye `gercek_yok` seti
+  (eski 1.863 örnek) aynı ortamda yeniden eğitilir. K-53 ekindeki ana ailede "eski LoRA" yerine **bu model** kullanılır. Kasım modeli ayrıca koşulur; aradaki fark
+  eğitim tekrarının değişkenliği için betimsel bir ölçüdür. Toplam 11 eğitim; sıranın başına eklendi.
+- **Uzun örnek:** 4.096 token'ı aşan örnekler eski eğitimdeki kuralla alınmaz ("tam" sette 15, `v1_boyu` setinde 13; doğrulamada 0).
+- **Süre:** Denemede adım başına yaklaşık 15 sn. 11 eğitimin toplamı iki kartta yaklaşık 10–11 saat; oturum sınırında kalırsa kontrol noktasından sürer.
+- **Başlama zamanı:** Ölçüm koşusu sürerken başlatıldı; Kaggle iki oturuma izin veriyor ve ikisi ayrı kartlar kullanıyor. Eğitim ayarı ölçüm sonucuna bağlı değil.
+
+**K-46, K-47 ve K-50 uygulama notu (18.12.2026; analiz bu kararlara göre yapıldı, yeni yöntem eklenmedi):**
+- Kaynak: Kaggle ölçüm koşusu (`notebook4c426e6959` sürüm 2, 21.099 sn). İndirilen çıktı `veriler/kaggle_indirilen/kaggle_olcum_notebook4c426e6959_v2.zip`
+  (sha256 `8d4418b48cbb…`), açılmış hâli `sonuclar_loglar/kaggle_olcum_20261218/`. Denetim D-16.
+- Analiz betiği `kodlar/analiz/istatistik_grup2_3b.py`, çıktı `sonuclar_loglar/istatistik_grup2_3b.txt`. Birincil sonuç K-44'teki A varsayımı; B ve G ek.
+- Ana Holm ailesi K-46 madde 6'daki gibi 2. grubun LoRA − taban testleri (4 test). K-44'ün a, b ve d aileleri 2. grup için **ek** olarak, kendi içlerinde
+  Holm ile verildi; ana iddia bunlara dayanmaz.
+- Tür tablosunda "ölçülebilir" görev, K-46 ekindeki gibi test F1'i bozmayla **düşen** görevdir (80/82). Betiğin ilk sürümü "değişen" görevi saymıştı
+  (81); sonuçlar yorumlanmadan önceden yazılan tanıma döndürüldü.
+- Onarım kazancı için ayrıca test yapılmadı; kural düzeyinde %95 bootstrap GA betimsel verildi. 3b'nin bütün karşılaştırmaları betimseldir (K-50 eki).
+
+**K-53 uygulama notu (18.12.2026; eğitilen modellerin hiçbiri ölçülmeden yazıldı):** 11 eğitimin hepsi Kaggle'da hatasız bitti (gizli defter
+`notebook13bc8a432c` sürüm 1, T4 x2, 39.938 sn; paket özeti `d12c62a98243`; Unsloth 2026.12.10). Kaynak: Kaggle kütüğü (doğrulama sayıları `setler.json`); adaptörler Kaggle çıktısında.
+
+| Set | Eğitim örneği (atılan, >4.096 token) | Doğrulama örneği | Süre | En iyi eval_loss |
+|---|---|---|---|---|
+| gercek_yok | 1.863 (15) | 94 | 118 dk | 0,3456 |
+| v1_boyu | 1.862 (13) | 119 | 133 dk | 0,3318 |
+| tam | 2.531 (15) | 119 | 156 dk | 0,3108 |
+| geri_bildirimsiz | 2.251 (11) | 105 | 142 dk | 0,3569 |
+| bozmasiz | 1.607 (7) | 71 | 85 dk | 0,4287 |
+| yalniz_duzeltme | 1.599 (4) | 72 | 115 dk | 0,1124 |
+| yalniz_uretim | 871 (7) | 43 | 41 dk | 0,5394 |
+| veri_50 | 1.265 (10) | 119 | 90 dk | 0,3354 |
+| veri_25 | 632 (5) | 119 | 40 dk | 0,3758 |
+| tam_r8 | 2.531 (15) | 119 | 154 dk | 0,3137 |
+| tam_r32 | 2.531 (15) | 119 | 182 dk | 0,3062 |
+
+- eval_loss değerleri setler arasında karşılaştırılmaz: her setin doğrulama kümesi kendi görev karışımından gelir (ör. `yalniz_duzeltme` yalnız düzeltme
+  örnekleriyle doğrulanır). Modellerin karşılaştırması K-53'teki test ölçümüyle yapılır.
+- `gercek_yok` 1.863 örnekle eğitildi; `v1_boyu` 1.862. Aradaki 1 örneklik fark ve 94/119 doğrulama farkı setlerin K-53'teki tanımından gelir.
+- **Henüz yapılmadı (D-17'ye kadar açık):** adaptörlerin indirilip özetlerinin kaydı, kontrol noktası seçiminin ve maske kontrolünün bağımsız denetimi,
+  ölçüm defterinin yazılması ve "tam" için çok turlu onarım döngüsü eki.
+
+**K-53 üçüncü eki: eğitilen modellerin ölçümü (18.12.2026; hiçbir model ölçülmeden yazıldı):**
+1. **Modeller:** 11 adaptör, K-40'taki yolla (Unsloth `save_pretrained_gguf`, q4_k_m) birleştirilip GGUF yapılır; Ollama'ya `llama3.1-sigma` ile aynı
+   şablon dosyasıyla `llama3.1-k53-<set>` adıyla eklenir. Dönüşüm eğitimdeki Unsloth sürümleriyle yapılır (eğitim çıktısındaki `paketler.txt`).
+   GGUF özeti `olcum/donusum/<set>.json` dosyasına yazılır.
+2. **Kod ve veri:** 2. grup ve 3b koşusundaki paket aynen (`sigma_kosu_kaggle_paketi.bin`, sha256 `1a01765aa06e…`); Ollama 0.40.22, Tesla T4, aynı tohumlar.
+3. **Ölçüm:** her model üç grupta: 1. grup (459 deneme: 45 bozma ve 6 gerçek hata görevi × 2 koşul, 17 kural × 3 üretim koşulu, 3 tekrar), 2. grup (492), 3b (108).
+4. **Analiz:** K-53 ekindeki aileler ve sıra; ana aile `gercek_yok` (aynı ortamda yeniden eğitilen eski veri) karşısında. Ölçütler K-44 (A birincil, B ve G ek).
+   Kasım'daki LoRA ile yeni modeller arasındaki karşılaştırma betimseldir (farklı eğitim ortamı ve 1. grupta farklı koşu ortamı).
+5. **Kısa deneme:** önce `gercek_yok` ile görev türü başına 1 iş (`--sinir 1`); dönüşüm ve hat doğrulanır, sonuçları kullanılmaz.
+6. "Tam" için çok turlu onarım döngüsü bu ölçüme dahil değildir; ayrı ekle tanımlanacak.
+**Reddedilen:** Ollama'da `ADAPTER` satırıyla taban üzerine uygulamak (K-40'taki gerekçe); 1. grubu yerelde koşmak (kullanıcı yerelde koşu istemiyor; ortam farkı karışırdı).
+
+**K-53 dördüncü eki (18.12.2026; hoca denetimi 6. tur; hiçbir K-53 modeli ölçülmeden yazıldı):**
+- **Birincil test:** `v1_boyu` − `gercek_yok` (gerçek örneklerin etkisi, boyut sabit). Ana Holm ailesi değişmez: {v1_boyu, tam} − gercek_yok × {1., 2. grup} × {amaç, geri bildirim} = 8 test.
+  `tam` − `v1_boyu` (boyut etkisi) betimseldir, Holm ailesine girmez.
+- **1. grubun kapsamı:** `istatistik_K44.txt` ile aynı görev kümesi ve aynı betik mantığı (459 deneme kaydından); 3a ayrıca betimsel raporlanır.
+- **Kötüleştirilen kural oranı:** kural düzeyinde (tekrar ve görev ortalaması, ölçüt A) düzeltilmiş F1'i başlangıç F1'inden küçük olan kural sayısı / kural sayısı; her grup ve koşul için ayrı, betimsel.
+- **Taban ve Kasım LoRA:** K-53'teki "aynı ortamda koşulur" sözü için `llama3.1:8b` ve `llama3.1-sigma` 1. grupta (459'ar deneme) sıranın **sonunda** koşulur;
+  2. grup ve 3b'de bu ortamda zaten ölçüldüler (D-16). Ollama özetleri 2. grup kaydıyla aynı olmalı (`olcum_k53_kaggle.py` denetler). Süre yetmezse önce bunlar kısılır.
+- **Gerçek hata sorusu (öncelik 5):** onaylayıcı testler sentetik gruplardadır; gerçek hataya aktarım (3a + 3b, 8 kural) betimsel kalır ve raporda böyle yazılır.
+- **Dönüşüm kaydı:** `donusum/<set>_<zaman>.json` her oturumda ayrı tutulur (adaptör dosya özetleri ve llama.cpp sürümü dahil); ölçüm denetimi bir modelin bütün kayıtlarında GGUF özetinin aynı kaldığını sayar.
+- **Süre (kaba):** model başına ~2,5 saat kart süresi, iki kartla 15–20 oturum saati, 2–3 oturum. Deneme `gercek_yok` ve `v1_boyu` ile (iki kart birlikte), görev başına 1 iş.
+
+## K-55 — Kapanış kapsamı (19.12.2026)
+
+Dayanak: kullanıcının isteği ("eldeki sonuçlarla sonuçlandır"). K-53 sonuçları henüz indirilmeden ve görülmeden yazıldı.
+- **Bırakılan koşular:** K-54 (Gemma 1B/12B boyut deneyi) ve K-51 yeni kategorilerde model koşusu yapılmaz; tezde gelecek çalışma ve sınırlılık olarak yazılır.
+  Gerekçe: süre; ikisi de hocanın öncelik listesinde değil (boyut ayrıştırması teknik tabloda madde 9, model ailesi karşılaştırması `Model_Secimi.md` ile yanıtlandı).
+- **K-53 ablasyonu:** 2. Kaggle oturumunun (11,3 saat) sonunda tamamlanan setler raporlanır; tamamlanmayanlar için sonuç verilmez. Ana Holm ailesi (K-53 dördüncü eki) değişmez.
+- **Reddedilen:** Ablasyonu birkaç sete indirip sırayı değiştirmek (sıra K-53 ekinde sonuçtan önce sabitlendi).
+
+**K-55 düzeltmesi (19.12.2026, aynı gün; kullanıcı: "gelecek çalışma olarak çok şey bırakamayız"). K-53 ve K-54 sonuçları görülmeden yazıldı:**
+- K-55'teki "bırakılan koşular" maddesi geri alındı. **K-54 koşulur:** Gemma 3 1B ve 12B üç test grubunda, 4B yalnız 1. grupta (4B'nin 2. grup ve 3b ölçümü Kaggle'da var, D-16).
+  Analiz K-54'teki gibi (4B − 1B, 12B − 4B; 8 testlik Holm ailesi; 3b betimsel). Üretim ayrıca koşulmaz; 1. grup kayıtları üretim görevlerini de içerir.
+- Uygulama: `olcum_k53_kaggle.py --takim k54` (aynı paket, aynı deney.py ve Ollama 0.40.22); defter `colab/sigma_olcum_k54_gemma_kaggle.ipynb`.
+  Çekilen modelin Ollama özeti K-54'teki özetle başlamıyorsa model koşulmaz.
+- K-51 yeni kategoriler ve OTRF model koşuları için hazırlık durumu ayrıca incelenir; koşulamayanlar gerekçesiyle yazılır.
+
+## K-56 — Yeni kategorilerde model koşusu (19.12.2026; görevler kurulmadan ve hiçbir model çıktısı görülmeden yazıldı)
+
+Dayanak: danışman değerlendirmesi madde 2 ve K-51. Kullanıcı (19.12): "gelecek çalışması olarak çok fazla şey bırakamayız". K-51'de olaylar
+etiketlendi ama `deney.py` yalnız süreç oluşturma olaylarını okuyordu; model koşusu yapılmamıştı.
+
+**Karar:**
+1. **Kurallar:** K-51 ek 4 kabul ölçütünü sağlayan beş kural: R1 `registry_set_asep_reg_keys_modification_currentversion`, N1
+   `net_connection_win_susp_initiated_uncommon_or_suspicious_locations`, F1 `file_event_win_startup_folder_file_write`, F3
+   `file_event_win_creation_system_file`, S1 `win_system_susp_service_installation_folder`.
+2. **Kod:** `kodlar/yeni_kategori/deney_kategori.py`, `deney.py`'den betikle türetildi (`deney.py` değişmedi). Görevler, koşullar (düzeltme: amaç,
+   geri bildirim; üretim: açıklama, örnekli, döngü), en fazla 3 tur, tohum formülü, aday seçimi (doğrulama F1'i) ve ölçütler aynı.
+   Değişenler yalnız veri ve istem: olaylar `veriler/yeni_kategori/olaylar.json.gz`; istemde kategori adı, logsource ve alan listesi kurala göre;
+   örnek olaylarda gösterilen alanlar kategoriye göre sabit (kurala göre seçilmez). Amaçlar `amaclar_kategori.yml`: `hedef_tanimlari.yml`'nin
+   İngilizce özeti (K-05). Üretimdeki "benzer kapsam dışı" örnekler, süreç deneyindeki "aynı program adı" yerine etiketlemenin yakın kapsam dışı
+   olaylarıdır; yetmezse kuralın logsource'una giren rastgele kapsam dışı olaylar.
+3. **Ölçüm evreni:** 80.703 tekil olayın tamamı. Hedef: olayın hedef listesi; ölçüm dışı (K-51 ek 4) sayılmaz; kalan her olay kapsam dışı.
+   **logsource eşlemesi:** Bir kuralın eşleşmesi, logsource'unun baktığı olay kimlikleriyle sınırlanır (registry_set → 13, registry_add → 12
+   CreateKey, registry_delete → 12 Delete*, registry_event → 12/13/14, network_connection → 3, file_event → 11, service: system → 7045; diğerleri
+   hiçbir olaya bakmaz). Hazır, bozuk ve model kurallarına aynı uygulanır; SIEM'deki davranış budur ve `kural_tara.py` ile aynıdır. Service
+   olaylarına `Provider_Name: Service Control Manager` eklenir (`kural_tara.py` ile aynı).
+4. **Görevler:** gerçek hata (hazır kural geliştirmede hata yapıyorsa), kontrollü bozma ve üretim. Kontrollü bozma `gorev_kur_kategori.py` ile:
+   eğitimde görülen bozma türleri (`bozma.mutantlar`), geçerli olan ve geliştirme ile test eşleşmesini değiştirenlerden kural ve tür başına tohumla
+   (20261219) bir görev; seçim K-46 ile aynı.
+5. **Modeller:** D-16'daki beş model (llama3.1:8b, llama3.1-sigma, gemma3:4b, phi4-mini, phi4-mini-sigma), aynı özetler, 3 tekrar, Kaggle T4 x2.
+6. **Analiz (betimsel):** Kategori başına 1–2 kural ve az test hedefi olduğu için anlamlılık testi yapılmaz, Holm ailesine girmez. Koşul başına
+   geçerlilik, P/R/F1, onarım kazancı; kural düzeyinde LoRA − taban farkı ve %95 bootstrap GA (tohum 20261114, kural yeniden örneklenir) yalnız
+   betimsel. LoRA'lar yalnız process_creation ile eğitildi; sonuçları "eğitimde görülmemiş kategori" diye raporlanır.
+7. **Test sızıntısı:** FP/FN ve örnekler yalnız geliştirme bölümünden (aynı `hatalar()` ve `ornek_sec()` ilkesi).
+
+**Sınır:** S1'in doğrulama bölümünde hedef yok; doğrulama F1'i tanımsız olduğundan aday seçimi kuraldaki ilk geçerli tura düşer (`sec()`'in eşitlik
+kuralı). Bu, S1 sonuçlarında belirtilir.
+**Reddedilen:** OTRF olaylarını eklemek (K-51 madde 2: OTRF ayrı dış test); kategori için yeni LoRA eğitmek (süre ve kota); K-53 adaptörlerini de
+koşmak (her biri ~15 dk dönüşüm; ana model karşılaştırması D-16 modelleriyle); logsource'u yok sayıp tüm olaylarda ölçmek (kayıt defteri silme
+olayları registry_set kuralına yanlış alarm yazılırdı; SIEM böyle çalışmaz).
+
+**K-56 eki (19.12.2026; hoca denetimi 9, koşudan ve hiçbir model çıktısından önce):**
+- **S1 aday seçimi düzeltildi.** S1'in doğrulama bölümünde tek bir 7045 olayı var ve hedef değil; onu yakalayan adayın F1'i 0, yakalamayanınki tanımsız (−1)
+  olduğundan `sec()` yanlış alarm veren adayı seçiyordu. K-56'daki "ilk geçerli tura düşer" cümlesi yanlıştı. Artık doğrulamada hedefi olmayan kuralda seçim
+  geliştirme F1'i ile yapılır (K-51 dördüncü ek ile aynı; eşitlikte erken tur). Diğer dört kuralda değişiklik yok.
+- **Amaçlara etiketin istisnaları eklendi:** N1 ve S1'de ProgramData altındaki Windows Defender, chocolatey ve Package Cache; F3'te etiketin kapalı 27 adlık
+  listesi (örnek adlar yerine). Model, etiketin ayırdığı şeyi amaçtan bilebilmeli.
+- **Analiz:** Geçersiz çıktı K-44 gibi sayılır: A (geçersiz = başlangıç kuralı; üretimde F1 = 0) birincil, B (geçersiz = 0) ek; "yalnız geçerli çıktılar"
+  ortalaması tek başına verilmez. Sonuçlar kural düzeyinde tabloyla, test hedef sayısıyla (R1 6, N1 23, F1 8, F3 6, S1 4) verilir; bozma görevleri kurallara
+  dengesiz dağıldığı için (R1 3, N1 3, F1 1, F3 1, S1 3) önce kural içinde, sonra kurallar arası ortalanır. Beş kuralda bootstrap GA kararsız olduğundan yalnız aralık olarak,
+  yorumlanmadan verilir. Hiçbir kategori için "kapsandı" denmez; "deneme" denir (K-51 ikinci ek).
+- **logsource uyumsuz çıktı:** Logsource'u kuralın kategorisine bakmayan geçerli çıktı sayısı ayrıca raporlanır (hiçbir olayla eşleşmez, F1'i düşük çıkar).
+- **Dış doğrulama:** OTRF'de bu kategorilerin olayları için ek ölçüm (hazır ve seçilen kurallar, model koşusu gerekmez) koşu sürerken ayrı bir ekle değerlendirilir;
+  yapılamazsa tezde sınırlılık olarak yazılır.
+
+**K-53 analiz uygulama notu (19.12.2026; yeni yöntem eklenmedi):** Kaynak `notebook67e64e1bb9` çıktısı (`sonuclar_loglar/kaggle_k53_20261219/`, zip sha256
+`4b9e280cfcb4…`). Betik `kodlar/analiz/istatistik_k53.py`, çıktı `sonuclar_loglar/istatistik_k53.txt`; dördüncü ekteki 8 testlik ana aile, A birincil, B ve G ek.
+Bağımsız denetim D-17 (467 kontrol, hata yok); ana ailenin 8 değeri denetçinin ayrı betiğiyle birebir aynı. Ablasyon ailesi (16 test/grup) 2. oturum bitince hesaplanır.
+1. grupta "kontrollü bozma" görevleri ana aileye, "gerçek hata" görevleri 3a olarak betimsel bölüme alındı (istatistik_K44 ile aynı ayrım).
+
+**K-56 uygulama notu: Colab (19.12.2026; yöntem değişmedi, sonuç görülmeden):** Kaggle'da iki oturum yeri dolu olduğu için K-56 koşusu Colab'da (tek T4)
+başlatıldı. Kod ve veri Kaggle'a giden paketlerin aynısıdır (özetler `1a01765aa06e…` ve `4d6597fcc0f1…` defter içinde denetlenir); kurulum, model özetleri ve
+koşu betiği (`kosu_kategori_kaggle.py --kart 1`) aynıdır. Defter `colab/sigma_kategori_colab.ipynb`, üretici `kodlar/yeni_kategori/colab_defteri_kategori.py`.
+Kayıtlar dakikada bir Drive'a (`MyDrive/sigma_kategori/yedek`) yedeklenir; oturum koparsa yedekten sürer. Kaggle'daki K-56 taslağı (`notebooke8f46f69e8`)
+**çalıştırılmayacak**; aynı iş iki yerde koşulmaz. Raporda donanım "Colab T4 (tek kart)" diye yazılır. Defterin başına Drive'a kopyalama için tek satırlık
+bir hücre elle eklendi (paketler oturum alanına yüklendiği için); ölçümü etkilemez.
+Ek (aynı gün): Phi-LoRA GGUF'u Drive'da bulunmadığı için model hücresi Phi-LoRA'da durdu; taban modeller aynı denetimle (özetler eşleşti) ayrı bir hücrede
+indirildi ve koşu 4 modelle başladı. Koşu betiği kurulu olmayan modeli atlar; Phi-LoRA GGUF Drive'a yüklenince defter yeniden çalıştırılır ve yalnız eksik model koşar.
+
+**K-52 eki (19.12.2026; referans modelden hiçbir çıktı alınmadan):** Referans model `claude-opus-5-5` yerine **`claude-sonnet-5-5`**.
+- **Gerekçe:** Koşu kullanıcının abonelik kotasından yürür ve projeyi yürüten oturumla aynı kotayı paylaşır; Opus kotayı en hızlı tüketen modeldir. Sonnet 5.5
+  güncel, güçlü bir kapalı modeldir ve hocanın "en az bir güçlü referans model" koşulunu karşılar. Seçim kota gerekçesiyle, hiçbir sonuç görülmeden yapıldı.
+- **Maliyet denemesi:** Tam koşudan önce `--sinir 1 --tekrar 1` ile kısa bir koşu yapılır; yalnız token ve süre okunur, başarı sayılarına bakılmaz ve bu koşu
+  hiçbir tabloya girmez (`sonuclar_loglar/referans_maliyet_denemesi_*`). Tekrar sayısı bu ölçüme ve kotaya göre belirlenir (K-52'deki sıra: önce tekrar 1 bütünüyle).
+- Diğer her şey K-52'deki gibidir (istemler, gruplar, belleksiz çağrı, sınırlılıklar). Raporda model adı ve tarih yazılır.
+- **Reddedilen:** Opus (kota); Haiku (daha zayıf, "güçlü referans" iddiasını taşımaz).
+- **Maliyet denemesi sonucu (19.12.2026):** 5 deneme, 7 çağrı; çağrı başına ~2.230 girdi / ~760 çıktı tokenı, ~8 sn; liste fiyatı karşılığı 0,096 USD.
+  Tahmin, 1 tekrar (353 deneme, çağrı/deneme 1,4–2,5): ~500–900 çağrı, ~1–2 saat, liste fiyatı karşılığı ~7–15 USD. Klasör `referans_maliyet_denemesi_20261219_143744`;
+  hiçbir tabloya girmez. Not: koşu günlüğü ekrana yazdırılırken bu 5 denemenin test F1 satırları görüldü; tam koşu ayrı, yeni bir koşudur ve karar bu bilgiden önce verildi.
+
+**Tez Bölüm 7 sunum notu (19.12.2026; sonuçlar görüldükten sonra, yalnız sunum ve betimsel tablolar; hiçbir test eklenmedi ya da değişmedi):**
+- Tablo 7.3 (hata türü, danışman s. 7): geri bildirim koşulu, birim çıktı, "iyileştirilen" = çıktının A-F1'i > başlangıç F1'i; betimsel.
+  2. grupta K-46 ekindeki 80 ölçülebilir görev, kategori eşlemesi K-46 madde 2 (değer kısaltma → aşırı genişletme, yazım hatası → aşırı daraltma).
+  3b satırları el ile verilmiş hata kategorisiyle (13 görev). Ortalama kazançlar `istatistik_grup2_3b.json` grup2_tur ile birebir eşleşti.
+- **Plandan sapma (sunum):** ilk taslakta bozma yönüne göre iki toplam satırı ve 82 görev kullanılmıştı; hoca denetimi 10 K-46 ile çeliştiğini
+  gösterdi, K-46 tanımına dönüldü. Şekil 7.2'nin dikey ekseni A yerine G yapıldı: A, geçersiz çıktıya başlangıç F1'ini verdiği için
+  "geçerlilik ≠ doğruluk" grafiğinde düşük geçerlilikli noktaları yanıltıcı biçimde yükseltiyordu.
+- Tablo 7.5: B, G ve kötüleştirilen kural sayısı (K-53 ekinde önceden yazılmış ölçüt). Tablo 7.4: K-44 LoRA − taban ailesinin 14 testinin hepsi,
+  sıfır olmayan fark sayısı ve r eklendi. Bütün hücreler `kodlar/analiz/tez_tablolari.py` ile denetlenmiş özetlerle karşılaştırıldı (202 hücre, fark 0).
+- Reddedilen: hata türü tablosunu Wilcoxon ile test etmek (görev sayıları 5–16, önceden tanımlanmadı).
+
+**K-56 eki 2 (20.12.2026; Colab koşusunun F1 sonuçları analiz edilmeden yazıldı):** Colab'ın ücretsiz GPU hakkı bitti; Llama ve Llama-LoRA'nın
+141'er koşusu tamamlanmıştı, Phi 9/141'de kesildi. **Karar:** Kalan üç model (Phi, Phi-LoRA, Gemma 3 4B) Kaggle'da (T4 x2, aynı Ollama 0.40.22,
+aynı özetler, aynı paket ve kod) `colab/sigma_kategori_kaggle_devam.ipynb` ile koşulur. Defter Llama modellerini kurmaz; koşu betiği kurulu
+olmayan modeli atladığı için yalnız bu üçü koşar. Phi'nin Colab'daki 9 kaydı kullanılmaz (saklanır); Phi baştan koşar. Oturum 4,3 saatte durur
+(haftalık Kaggle kotası 7,4 saat; K-54 devamı aynı anda koşuyor). **Sınır:** Llama ile Llama-LoRA (ana karşılaştırma) aynı ortamda (Colab T4) kaldı;
+diğer üç model Kaggle T4'te. Model ailesi karşılaştırmalarında ortam farkı not edilir (K-47 ile aynı ekran kartı türü).
+**Reddedilen:** Llama modellerini de Kaggle'da yeniden koşmak (kotaya sığmaz); ikinci bir Google hesabıyla Colab (kota kuralını aşmak olur).
+*K-56 eki 2 durumu (20.12.2026, aynı saat):* Henüz uygulanmadı. Kullanıcı Colab'ın yeniden açık olduğunu bildirdi; açık oturum kullanıcının
+diğer Google hesabında. K-47 ikinci ekinde "ikinci Google hesabıyla Colab" reddedilmişti; karar kullanıcıya soruldu. Kaggle defteri hazır bekliyor.
+*K-56 eki 2 uygulandı (20.12.2026):* Kullanıcı "nerede çalıştığı önemli değil" dedi; ikinci hesap kullanılmadı. Kaggle `notebooke8f46f69e8` sürüm 1
+(`sigma_kategori_kaggle_devam.ipynb` içe aktarıldı; girdiler sigma-kosu-paketi, sigma-lora, sigma-kategori-paketi; T4 x2) 20.12 sabah başladı.
+
+**K-53 beşinci eki: ablasyon ailesinin hesabı (20.12.2026; ablasyon setlerinin hiçbir F1 değeri görülmeden yazıldı; D-18 denetimi yalnız kayıt sayısı ve tutarlılık bastı):**
+- Tamamlanan setler: yalnız üretim, yalnız düzeltme, geri bildirimsiz, bozmasız, %50, %25. `tam_r8` (1. grupta yarım) ve `tam_r32` (başlamadı) K-55'e göre raporlanmaz.
+- K-53 ekinde aile büyüklüğü 16 test (8 set × 2 koşul, grup başına) olarak sabitlenmişti. **Birincil Holm:** aile büyüklüğü 16 korunur; koşulamayan 4 testin p değeri 1
+  sayılır (en tutucu seçim: yapılan 12 testin çarpanları 16…5 olur). **Ek:** yalnız yapılan 12 test üzerinden Holm. İddia birincil Holm'a dayanır.
+- Karşılaştırma her set − tam; birim kural, ölçüt A birincil, B ve G ek (K-44); 1. ve 2. grup ayrı aileler; üretim, 3a ve 3b betimsel. Kaynak: `kaggle_k53_ablasyon_20261220` (D-18).
+- Betik: `kodlar/analiz/istatistik_k53_ablasyon.py` (`istatistik_k53.py` tanımlarının aynısı).
+**Reddedilen:** aileyi 12 teste küçültüp yalnız onu raporlamak (önceden sabit aile büyüklüğünü sonuçtan sonra değiştirmek olurdu); yarım `tam_r8` ile hesap.
+
+**K-30/K-46 sınırlılık notu: doğrulamada hedefi olmayan kurallarda aday seçimi (20.12.2026; hoca denetimi 11 bulgu 1; koşu ve analiz değişmedi):**
+- `deney.py` `sec()`: doğrulamada hedef yoksa yanlış alarm veren adayın F1'i 0, hiçbir olay yakalamayanınki tanımsız (−1) olduğundan, yanlış alarm veren aday kayırılır.
+  Metinlerdeki (K-30, tez 4 ve 5) "en erken tura düşer" cümlesi yanlıştır. Etkilenen kurallar: `certutil_download`, `bitsadmin_download`, `reg_dumping_sensitive_hives`.
+- **Etki (kayıtlardan sayıldı, model koşusu yok):** D-16, K-53 (1. ve 2. oturum) ve K-54 sürüm 1'in tüm kayıtlarında bu üç kuralın 2.065 geçerli denemesinin
+  **5'inde** seçilen tur en erken geçerli turdan farklı ve doğrulamada yanlış alarm veriyor (4'ü K-53 ablasyon oturumunda geri bildirim/düzeltme, 1'i K-54 sürüm 1'de).
+  D-16 ve K-53 ana oturumunda 0. Betik: scratchpad `secim.py` → yeniden üretilebilir hali `kodlar/denetim/denetim_secim_sifir_dogrulama.py`.
+- **Karar:** Kod tüm modellere aynı uygulandı ve önceden yazılmış koddur; birincil sonuçlar değiştirilmez (sonuç görüldükten sonra seçim kuralını değiştirmek sapma olurdu).
+  Tezde gerçek davranış yazılır ve 5/2.065 sınırlılık olarak verilir. **Reddedilen:** bu kayıtları yeniden seçip yeniden hesaplamak (en erken turun test ölçümü kayıtta yok; yeniden koşu gerekir, etki %0,24).
+
+**K-56 eki 3: Gemma kayıt yazım hatası (20.12.2026; Gemma'nın F1 sonuçları analiz edilmeden yazıldı):**
+- `notebooke8f46f69e8` sürüm 1 bitti (7.620 sn): Phi 141/141, Phi-LoRA 141/141 tamam. Gemma 3 4B 18. kayıttan sonra durdu: modelin çıktısında tek başına
+  bir UTF-16 vekil karakteri (`\ud843`) vardı; `json.dumps(..., ensure_ascii=False)` bunu UTF-8 dosyaya yazamadı (UnicodeEncodeError). Tohum sabit olduğundan
+  yeniden deneme aynı yerde düştü. Hata yalnız kayıt yazımında; geçerlilik ve F1 hesabı yazımdan önce yapılır.
+- **Karar:** `deney_kategori.py`'deki üç JSON yazımı `ensure_ascii=True` olur (ASCII kaçışlı JSON; `json.loads` aynı metni verir, yöntem değişmez).
+  Kaggle'da paket özeti değişmesin diye düzeltme defterde paket açıldıktan sonra uygulanır (`colab/sigma_kategori_kaggle_gemma.ipynb`, yalnız Gemma koşar).
+  Yerel kod da düzeltildi (yedek `.yedek_deney_kategori_20261220.py`).
+- *Durum:* Sürüm 2 içe aktarılınca Kaggle ortamı ve girdileri sıfırladı, kurulum hücresi Python 3.10'da pySigma 2.0.1 bulamadı ve koşu başlamadan durdu.
+  Haftalık Kaggle GPU kotasının kalanı (~1,9 saat) K-54'ün doğrulayıcı testleri için 12B'ye verildi (K-54 eki). **Gemma 3 4B K-56'da 18/141 kayıtla eksik kaldı.**
+  Gemma yalnız betimseldir, LoRA çifti yoktur; K-56'nın ana karşılaştırmaları (Llama/Llama-LoRA, Phi/Phi-LoRA) etkilenmez. Kota yenilenince
+  `sigma_kategori_kaggle_gemma.ipynb` (girdiler: sigma-kosu-paketi, sigma-lora, sigma-kategori-paketi; "Always use latest environment") ile tamamlanabilir;
+  tamamlanmazsa Gemma tez metninde "eksik (18/141), raporlanmadı" diye geçer.
+- **Reddedilen:** vekil karakteri silmek ya da değiştirmek (ham çıktıyı değiştirir); Gemma'yı K-54 doğrulayıcı testlerinden önce koşmak (kota ikisine yetmez).
+
+**K-54 eki: devam hatası ve 12B'nin tamamlanması (20.12.2026; 12B'nin F1 sonuçları analiz edilmeden yazıldı):**
+- `notebookc056f4d494` sürüm 1 (11 sa 18 dk) 1B'yi (459/492/108) ve 4B g1'i (459) bitirdi; 12B g1 459, g2 488/492, g3 0'da süre doldu.
+- Sürüm 2 önceki çıktıyı girdi alıp devam edecekti, ama `olcum_k53_kaggle.py` `kayit.jsonl`'yi `'w'` ile açıp aynı satırda okuduğu için önceki 488 kaydı
+  sildi ve 12B g2'yi baştan koşmaya başladı (3 saatte 222/492). Bu kayıtlar sürüm 1'dekilerin tekrarıdır; sürüm 2 durduruldu, kayıtları kullanılmaz.
+- **Karar:** Önce okuyup sonra yazan düzeltme defterde uygulanır (`colab/sigma_olcum_k54_gemma_kaggle_devam.ipynb`; yerel kod da düzeltildi, yedek
+  `.yedek_olcum_k53_kaggle_20261220.py`). Sürüm 3, kalan kota yüzünden 1,45 saatte durur: önce 12B g2'nin eksik 4 koşusu (Holm ailesindeki 12B−4B
+  testleri için gerekli), kalan sürede 12B g3. **12B g3 108'e ulaşmazsa** g3 (betimsel, Holm dışı) 12B için "eksik, raporlanmadı" olur; `istatistik_k54.py`
+  bu durumda g3'ü 12B için atlayacak biçimde değiştirilir (plandan sapma olarak burada not edilir). Doğrulayıcı aile (2 × {g1, g2} × {amaç, gb}) değişmez.
+- **Reddedilen:** sürüm 2'nin tekrar kayıtlarını sürüm 1'inkilerle karıştırmak; 12B g2'yi 488 kayıtla eksik bırakıp testleri 488 üzerinden yapmak.
+
+**K-54 eki ve K-56 eki 3 için tamamlayıcı not (20.12.2026; hoca denetimi 12'ye yanıt; sürüm 3 çıktısı indirilmeden ve hiçbir 12B/Gemma ortalaması hesaplanmadan yazıldı):**
+- *Plandan sapma:* K-56 eki 3 ve K-54 eki birer plandan sapmadır (eksik veri nedeniyle; sonuç nedeniyle değil).
+- *12B g2 yine eksik kalırsa:* Etkilenen iki test (12B − 4B, 2. grup, amaç ve geri bildirim) p = 1 sayılır, Holm ailesi 8 test kalır (K-53 beşinci eki emsali);
+  4B − 1B testleri ve 1. grup testleri olduğu gibi raporlanır. Betik bu durumda durur; o zaman bu kurala göre eklenecek satır yine burada kayıtlıdır.
+- *Gemma tamamlanırsa:* Baştan koşar (141); sürüm 1'deki 18 kayıt kullanılmaz (saklanır). Tamamlanmazsa tezde "ölçülemedi (18/141)" yazılır, 18 kayıttan sayı verilmez,
+  "üç aile yeni kategorilerde denendi" denmez. İki eksik de Bölüm 9'a (geçerliliğe tehditler) yazılır.
+- *Betikler:* `istatistik_k56.py` (yedek `.yedek_istatistik_k56_20261220.py`) Gemma eksikse onu çıkarır; `istatistik_k54.py` (yedek `.yedek_istatistik_k54_20261220.py`)
+  12B g3 108'den azsa 12B 3b'yi atlar, ayrıca deneme tekilliğini ve fazla kayıt olmadığını denetler.
+- *Görülenler (dürüstlük notu):* Yürütücü Kaggle günlüklerinde tek tek koşu satırlarını gördü (ör. 12B g2 sürüm 2 ve Gemma'nın 18 satırında koşu başına test F1);
+  `ozet.json` dosyaları açılmadı, hiçbir ortalama ya da karşılaştırma hesaplanmadı. Karar içeriği (eksik birimin raporlanmaması) bu satırlardan bağımsızdır.
+*K-54 eki durumu (20.12.2026, 09:15):* Sürüm 3 bitti (5.242 sn). 12B g1 459, g2 492, g3 107/108 (süre doldu). Kurala göre 12B 3b raporlanmaz; doğrulayıcı aile tam.
+
+**K-54 eki 2 (20.12.2026; D-22 bağımsız denetim notu üzerine):** D-22, 3b geri bildirim satırında geliştirmede hatası olmayan 2 görevin de (13 ölçülebilir görevin hepsi) kullanıldığını not etti. K-50 eki ("geliştirmede FP/FN'si olmayan görevler geri bildirim karşılaştırmasına girmez") Bölüm 7'de (`istatistik_grup2_3b.py`) yalnız **geri bildirim − amaç** karşılaştırmasına (11 görev) uygulanmıştır; 3b tablo satırları 13 görevle verilir. K-53, K-53 ablasyon ve K-54 betikleri bununla zaten tutarlı olduğundan **değiştirilmedi** (denenen filtre geri alındı; `.vazgecildi_*_3bfiltre*` dosyaları). Tezde 3b tablo dipnotu: "geri bildirim satırı 13 görevle; geri bildirim − amaç farkı geliştirmede hatası olan 11 görevle." 3b betimseldir; Holm testleri etkilenmez. D-22 sonucu: 31 hücre + 24 test, fark 0 (GEÇTİ).
+
+**K-56 analiz uygulama notu (20.12.2026; yeni yöntem eklenmedi):** Kaynaklar: Llama, Llama-LoRA → Colab Drive yedeği (`sonuclar_loglar/colab_k56_20261220_drive/`, kullanıcı indirdi); Phi, Phi-LoRA → Kaggle `notebooke8f46f69e8` sürüm 1 (`sonuclar_loglar/kaggle_k56_20261220_phi/`). Drive yedeğindeki yarım Colab Phi koşusu (30 kayıt) kullanılmaz (K-56 eki 2). Betik `istatistik_k56.py`, çıktı `istatistik_k56.txt`; Gemma K-56 eki 3'e göre çıkarıldı. Bağımsız denetim **D-23: GEÇTİ** (743 kontrol, fark 0; `hazir_kurallar.json` iki ortamda bayt düzeyinde aynı; 9.275 istem olay bloğunun hepsi geliştirme bölümünden). Bootstrap uygulaması: numpy `default_rng(20261114)`, B = 10.000, yüzdelik, kurallar ada göre sıralı (bütün güncel analiz betikleri aynı); tez Bölüm 6.5'e yazıldı.
+**Tez yazımı (20.12.2026):** Bölüm 6, 8, 9, 10, 11 yazıldı, Giriş 1.4–1.7 güncellendi (AS1–AS3, Bölüm 3.7 ile hizalandı; yedek `.yedek_01_Giris_20261220_tam.md`). Denetim 13 (hoca) ve D-24 (sayılar) başlatıldı.
+
+**K-53 geliştirme kapısı uygulama notu (20.12.2026; Denetim 13 bulgu 8 üzerine; kapılı hiçbir sonuç hesaplanmadan yazıldı):** K-53'te önceden yazılan ek ölçüm ("geliştirme kapısı", KARARLAR K-53, "Geri bildirim mekanizması") yapılmamıştı. Mevcut kayıtlardan, model koşusu olmadan hesaplanır.
+- **Tanım:** Düzeltme denemesinde çıktı geçerliyse ve seçilen çıktının geliştirme bölümündeki FP+FN toplamı başlangıç kuralınınkinden **kesin olarak küçükse** çıktı kabul edilir ve test F1'i çıktınınkidir; değilse (geçersiz, eşit ya da büyük) başlangıç kuralı kalır ve test F1'i başlangıç kuralınınkidir. Test bölümü kararı etkilemez. Alanlar: `gelistirme.FP/FN`, `baslangic.duzeltme.FP/FN`, `test.F1`, `baslangic.test.F1`.
+- **Kapsam:** Onarım görevleri; 1. grup (kontrollü bozma), 3a, 2. grup, 3b; Bölüm 7'deki beş ana model (1. grup ve 3a yerel kayıtlar, 2. grup ve 3b D-16 kayıtları), K-53'ün üç modeli, Gemma 1B/12B (K-54). Amaç ve geri bildirim koşulları ayrı.
+- **Raporlama:** Kural düzeyi makro-F1 (K-44 toplama; test desteği 0 olan kural çıkar), kabul oranı, kötüleştirilen kural sayısı; kapısız A ile yan yana. **Keşifsel ve betimsel**: önceki sonuçlar biliniyordu; test yok, Holm ailesine girmez, ana sonucun yerine geçmez. Tezde Bölüm 8'de ayrı bir alt bölüm.
+- **Çok turlu onarım döngüsü** (K-53 eki) koşulmadı: ayrı ek hiç yazılmadı ve model koşusu gerektirir; tezde Bölüm 9.3 ve 11.4'te "yapılmadı" diye yazılır.
+- **Reddedilen:** Kapıda doğrulama bölümünü kullanmak (aday seçiminde zaten kullanılıyor; K-53 geliştirme dedi); eşitlikte çıktıyı kabul etmek (K-53 "azaltıyorsa" dedi).
+
+**D-22/D-23/D-24 rapor kaydı (20.12.2026):** Denetim raporları kalıcı olarak `sonuclar_loglar/denetim_raporlari/` altına kopyalandı. D-22 sızıntı ek çözümlemesi: yalnız test bölümünde geçen 607 komut satırı istemlerde arandı; 140 kayıttaki eşleşmenin hepsi düzeltme bölümündeki daha uzun bir komut satırının parçası olan tek bir satırdan geliyor (yanlış alarm), ayıklanınca 0 (`D22_rapor.md`). D-24 (tez sayıları, ~650 sayı): 3 hata ve 1 kaynaksız sayı bulundu, düzeltildi. Denetim 13 (hoca) bulguları düzeltildi; ayrıntı HOCA_DENETIMI.md.
+**Geliştirme kapısı sonucu (20.12.2026):** `kodlar/analiz/gelistirme_kapisi.py` → `sonuclar_loglar/gelistirme_kapisi.txt/.json` (78 hücre; kapısız makro-A 78/78 mevcut çıktılarla aynı). Bağımsız denetim **D-26: GEÇTİ** (858 kontrol, fark 0; test bölümü kararı etkilemiyor, eşitlikte ve geçersizde başlangıç kalıyor; `D26_rapor.md`). Tezde Bölüm 8.4, keşifsel ve betimsel. Not: kapı için doğru alan üst düzey `gelistirme`; `turlar[i].gelistirme_fp/fn` tura giren kuralın hatasıdır.
+**D-25 (20.12.2026):** `varyasyon_alt_grup` (396 + 396 kontrol) ve `sizinti_benzerlik` (436 kontrol) bağımsız eşleştiriciyle (pySigma/SQLite kullanmadan) yeniden hesaplandı: **GEÇTİ**, fark 0 (`D25_rapor.md`). DENETIM.md:184'teki açık madde kapandı. Tezde Bölüm 8.5 (varyasyon) ve 9.2 (yakın kopya, kural benzerliği). Not: varyasyon analizinde geçersiz çıktı sayılmaz (G), yakın kopya analizinde üretimde geçersiz = 0; tezde belirtildi.

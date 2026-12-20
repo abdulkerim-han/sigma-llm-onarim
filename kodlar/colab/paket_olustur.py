@@ -31,7 +31,7 @@ os.chdir('/content/proje'); print('PAKET HAZIR')
 # sigma-cli 3.1.0 resmi olarak pySigma<2 ister; bilgisayardaki bilesim pySigma 2.0.1 oldugu icin --no-deps ile kurulur
 !pip -q install pySigma==2.0.1 pySigma-backend-sqlite==2.1.1 PyYAML==6.0.3 click==8.5.0 colorama==0.4.6 prettytable==3.18.0
 !pip -q install --no-deps sigma-cli==3.1.0
-!apt-get -qq install -y zstd pciutils > /dev/null
+!apt-get -qq update; apt-get -qq install -y zstd pciutils > /dev/null
 !curl -fsSL https://ollama.com/install.sh | OLLAMA_VERSION=0.40.22 sh
 import subprocess, time, urllib.request, json
 import sys

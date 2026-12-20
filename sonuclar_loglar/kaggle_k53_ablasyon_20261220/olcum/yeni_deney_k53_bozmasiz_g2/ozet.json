@@ -1,0 +1,360 @@
+{
+ "hazir_kurallar_test": {
+  "net_user_add": {
+   "TP": 2,
+   "FP": 2,
+   "FN": 0,
+   "precision": 0.5,
+   "recall": 1.0,
+   "F1": 0.6666666666666666
+  },
+  "regedit_import_keys": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "schtasks_creation": {
+   "TP": 5,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "sc_stop_service": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "powershell_encode": {
+   "TP": 16,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "powershell_base64_invoke": {
+   "TP": 13,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "powershell_set_policies_to_unsecure_level": {
+   "TP": 10,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "sysinternals_sysmon_config_update": {
+   "TP": 0,
+   "FP": 1,
+   "FN": 0,
+   "precision": 0.0,
+   "recall": null,
+   "F1": 0.0
+  },
+  "susp_local_system_owner_account_discovery": {
+   "TP": 3,
+   "FP": 2,
+   "FN": 0,
+   "precision": 0.6,
+   "recall": 1.0,
+   "F1": 0.75
+  },
+  "powershell_download_iex": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "cmd_del_execution": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 1,
+   "precision": 1.0,
+   "recall": 0.75,
+   "F1": 0.8571428571428571
+  },
+  "sc_create_service": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "certutil_download": {
+   "TP": 11,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "bitsadmin_download": {
+   "TP": 3,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "csc_susp_dynamic_compilation": {
+   "TP": 63,
+   "FP": 0,
+   "FN": 26,
+   "precision": 1.0,
+   "recall": 0.7078651685393258,
+   "F1": 0.8289473684210527
+  },
+  "hostname_execution": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "reg_dumping_sensitive_hives": {
+   "TP": 1,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  }
+ },
+ "gruplar": {
+  "gorulmeyen_bozma|amac": {
+   "deneme": 246,
+   "gecerli": 237,
+   "precision": 0.617,
+   "recall": 0.438,
+   "F1": 0.302,
+   "kopya": 0,
+   "ortalama_tur": 1,
+   "baslangic_F1": 0.21,
+   "onarim_kazanci": 0.087,
+   "is_sayisi": 82
+  },
+  "gorulmeyen_bozma|geri_bildirim": {
+   "deneme": 246,
+   "gecerli": 237,
+   "precision": 0.68,
+   "recall": 0.522,
+   "F1": 0.397,
+   "kopya": 2,
+   "ortalama_tur": 2.447,
+   "baslangic_F1": 0.21,
+   "onarim_kazanci": 0.181,
+   "is_sayisi": 82
+  },
+  "duzeltme_kural_bazinda": {
+   "bitsadmin_download|amac": {
+    "deneme": 12,
+    "gecerli": 12,
+    "F1": 0.563,
+    "kazanc": 0.188
+   },
+   "bitsadmin_download|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 12,
+    "F1": 0.583,
+    "kazanc": 0.208
+   },
+   "certutil_download|amac": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.348,
+    "kazanc": -0.01
+   },
+   "certutil_download|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.173,
+    "kazanc": -0.185
+   },
+   "cmd_del_execution|amac": {
+    "deneme": 12,
+    "gecerli": 12,
+    "F1": 0.233,
+    "kazanc": 0.058
+   },
+   "cmd_del_execution|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 12,
+    "F1": 0.471,
+    "kazanc": 0.296
+   },
+   "csc_susp_dynamic_compilation|amac": {
+    "deneme": 18,
+    "gecerli": 18,
+    "F1": 0.285,
+    "kazanc": -0.002
+   },
+   "csc_susp_dynamic_compilation|geri_bildirim": {
+    "deneme": 18,
+    "gecerli": 18,
+    "F1": 0.43,
+    "kazanc": 0.143
+   },
+   "hostname_execution|amac": {
+    "deneme": 15,
+    "gecerli": 14,
+    "F1": 0.294,
+    "kazanc": 0.293
+   },
+   "hostname_execution|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 14,
+    "F1": 0.479,
+    "kazanc": 0.479
+   },
+   "net_user_add|amac": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.363,
+    "kazanc": 0.186
+   },
+   "net_user_add|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.586,
+    "kazanc": 0.409
+   },
+   "powershell_base64_invoke|amac": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.512,
+    "kazanc": 0.14
+   },
+   "powershell_base64_invoke|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.576,
+    "kazanc": 0.204
+   },
+   "powershell_download_iex|amac": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.107,
+    "kazanc": -0.064
+   },
+   "powershell_download_iex|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.507,
+    "kazanc": 0.336
+   },
+   "powershell_encode|amac": {
+    "deneme": 18,
+    "gecerli": 16,
+    "F1": 0.546,
+    "kazanc": 0.002
+   },
+   "powershell_encode|geri_bildirim": {
+    "deneme": 18,
+    "gecerli": 18,
+    "F1": 0.361,
+    "kazanc": -0.122
+   },
+   "powershell_set_policies_to_unsecure_level|amac": {
+    "deneme": 15,
+    "gecerli": 14,
+    "F1": 0.225,
+    "kazanc": 0.028
+   },
+   "powershell_set_policies_to_unsecure_level|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.191,
+    "kazanc": 0.007
+   },
+   "reg_dumping_sensitive_hives|amac": {
+    "deneme": 12,
+    "gecerli": 12,
+    "F1": 0.083,
+    "kazanc": -0.042
+   },
+   "reg_dumping_sensitive_hives|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 12,
+    "F1": 0.093,
+    "kazanc": -0.032
+   },
+   "regedit_import_keys|amac": {
+    "deneme": 18,
+    "gecerli": 17,
+    "F1": 0.132,
+    "kazanc": 0.118
+   },
+   "regedit_import_keys|geri_bildirim": {
+    "deneme": 18,
+    "gecerli": 18,
+    "F1": 0.126,
+    "kazanc": 0.112
+   },
+   "sc_create_service|amac": {
+    "deneme": 15,
+    "gecerli": 14,
+    "F1": 0.215,
+    "kazanc": 0.214
+   },
+   "sc_create_service|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 12,
+    "F1": 0.334,
+    "kazanc": 0.333
+   },
+   "sc_stop_service|amac": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.075,
+    "kazanc": 0.069
+   },
+   "sc_stop_service|geri_bildirim": {
+    "deneme": 15,
+    "gecerli": 15,
+    "F1": 0.48,
+    "kazanc": 0.474
+   },
+   "schtasks_creation|amac": {
+    "deneme": 18,
+    "gecerli": 15,
+    "F1": 0.534,
+    "kazanc": 0.266
+   },
+   "schtasks_creation|geri_bildirim": {
+    "deneme": 18,
+    "gecerli": 15,
+    "F1": 0.651,
+    "kazanc": 0.338
+   },
+   "susp_local_system_owner_account_discovery|amac": {
+    "deneme": 18,
+    "gecerli": 18,
+    "F1": 0.307,
+    "kazanc": -0.015
+   },
+   "susp_local_system_owner_account_discovery|geri_bildirim": {
+    "deneme": 18,
+    "gecerli": 16,
+    "F1": 0.346,
+    "kazanc": 0.027
+   }
+  }
+ }
+}

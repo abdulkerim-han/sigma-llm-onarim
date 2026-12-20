@@ -1,0 +1,17 @@
+test kurallarina metin benzerligi >= 0.8 olan zincirler: ['net_use_mount_internet_share']
+aday 1477 | cikarilan {'bos deger ekliyor': 29, 'liste secimi ifade edilemiyor': 200, 'yalniz ad/harf/yazim degisikligi': 309, 'hedefe ulasmadi': 57, '10 duzenlemeden uzun': 7, 'uygulanamadi': 3, 'null deger ifade edilemiyor': 10, 'bugunku akraba listesinde': 4, 'fark yok': 1, 'sonradan geri alinmis': 95, 'test kuraliyla metin benzerligi yuksek': 1} | uygun cift 761 | zincir 400
+secim sonrasi: {'cok uzun istem': 0, 'ayni istem (baska dal)': 1} | secilen cift 580 | zincir 400 | tarih 2019-04-15 - 2026-12-15
+tam                                  egitim  2531 dogrulama  119 {'duzeltme_amac': 703, 'duzeltme_dogru': 68, 'duzeltme_gb': 160, 'gercek_amac': 560, 'gercek_dogru': 49, 'gercek_gb': 59, 'uretim_aciklama': 754, 'uretim_dongu': 61, 'uretim_ornekli': 117}
+gercek_yok                           egitim  1863 dogrulama   94 {'duzeltme_amac': 703, 'duzeltme_dogru': 68, 'duzeltme_gb': 160, 'uretim_aciklama': 754, 'uretim_dongu': 61, 'uretim_ornekli': 117}
+yalniz_uretim                        egitim   871 dogrulama   43 {'uretim_aciklama': 754, 'uretim_ornekli': 117}
+yalniz_duzeltme                      egitim  1599 dogrulama   72 {'duzeltme_amac': 703, 'duzeltme_dogru': 68, 'duzeltme_gb': 160, 'gercek_amac': 560, 'gercek_dogru': 49, 'gercek_gb': 59}
+geri_bildirimsiz                     egitim  2251 dogrulama  105 {'duzeltme_amac': 703, 'duzeltme_dogru': 68, 'gercek_amac': 560, 'gercek_dogru': 49, 'uretim_aciklama': 754, 'uretim_ornekli': 117}
+bozmasiz                             egitim  1607 dogrulama   71 {'duzeltme_dogru': 68, 'gercek_amac': 560, 'gercek_dogru': 49, 'gercek_gb': 59, 'uretim_aciklama': 754, 'uretim_ornekli': 117}
+v1_boyu                              egitim  1862 dogrulama  119 {'duzeltme_amac': 517, 'duzeltme_dogru': 50, 'duzeltme_gb': 118, 'gercek_amac': 412, 'gercek_dogru': 36, 'gercek_gb': 43, 'uretim_aciklama': 555, 'uretim_dongu': 45, 'uretim_ornekli': 86}
+veri_50                              egitim  1265 dogrulama  119 {'duzeltme_amac': 352, 'duzeltme_dogru': 34, 'duzeltme_gb': 80, 'gercek_amac': 280, 'gercek_dogru': 24, 'gercek_gb': 30, 'uretim_aciklama': 377, 'uretim_dongu': 30, 'uretim_ornekli': 58}
+veri_25                              egitim   632 dogrulama  119 {'duzeltme_amac': 176, 'duzeltme_dogru': 17, 'duzeltme_gb': 40, 'gercek_amac': 140, 'gercek_dogru': 12, 'gercek_gb': 15, 'uretim_aciklama': 188, 'uretim_dongu': 15, 'uretim_ornekli': 29}
+gercek orneklerde islem geciyor (cift sayisi): {'set_field': 231, 'add_value': 170, 'set_condition': 111, 'add_selection': 104, 'remove_value': 99, 'rename_field': 95, 'remove_selection': 80, 'remove_field': 69} | operator degisimi 91 | alan degisimi 5 | ad korunan 52
+eklenen en az bir degeri istemde gecmeyen egitim ornegi (gercek): 357/619
+eklenen en az bir degeri istemde gecmeyen egitim ornegi (duzeltme): 332/863
+iki surumu gelistirme olaylarinda ayni eslesen cift: 518 / 580
+test kurallarina en yuksek benzerlik (secilen): ortanca 0.12, en buyuk 0.71

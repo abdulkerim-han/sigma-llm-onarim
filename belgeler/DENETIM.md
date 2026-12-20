@@ -234,3 +234,100 @@ Paket temiz bir Ubuntu 24.04'te (WSL, Python 3.12) sahte modelle denendi; Colab'
 - 35 büyük dosyanın tamamı sha256 ile doğrulandı, hata yok.
 - **Koşu olayı:** 21:12'de Ollama model sunucusu bellek darlığında kapandı (500), yeniden başladı; istek K-34'e göre aynı tohumla tekrarlandı.
   Ekran kartındaki katman sayısı aynı (23/33). Model koşarken bellek isteyen analiz çalıştırılmayacak.
+
+## D-15 (17.12.2026): Gerçek hatalı eğitim verisi (K-53)
+
+`denetim_ince_ayar_v2.py` üretim betiğinden kod almadan 642 yeni örneği denetledi (`sonuclar_loglar/denetim_ince_ayar_v2.txt`): **hata yok.**
+- Her cevap, istemdeki kurala uygulanınca geliştiricinin yeni sürümüyle aynı olaylarla eşleşiyor. Eski 1.957 örnek yeni sette aynen duruyor.
+- Yeni örneklerde test kuralı, akrabası, test kurallarının tarihî sürümleriyle ortak tespit değeri ya da ölçüm olayı metni (Splunk doğrulama/test, OTRF, varyasyon, yeni kategori) yok.
+- Eğitim ve doğrulamada ortak kural zinciri yok. Betik iki kez çalıştırıldı, çıktılar aynı.
+- Denetimin bulduğu ve düzeltilen: aynı bozuk kurala iki farklı cevap (1 örnek). Elle okumada bulunan ve düzeltilen: yazım değişiklikleri, `null` değer, sonradan geri alınan değişiklikler.
+- **Eski sette bulunan:** 26 kural test kurallarının tarihî sürümleriyle değer paylaşıyor; 2 OTRF metni istemlerde geçiyor. K-53'te sınırlılık olarak yazıldı.
+- **Güncelleme (aynı gün, K-53 eki):** Hoca denetiminden sonra 51 "değişiklik gerekmez" örneği ve `v1_boyu` seti eklendi (yeni örnek toplamı 693). Set yeniden üretildi ve
+  denetlendi: hata yok (31 kontrol). Değişiklik gerekmez denen kuralların hiçbiri başka örnekte bozuk olarak gösterilmiyor.
+
+## D-16 (18.12.2026): Kaggle ölçüm koşusu (2. grup ve 3b, beş model)
+
+`kodlar/denetim/denetim_kaggle_olcum.py` ham kayıtlardan bağımsız saydı ve koşunun kendi özetiyle karşılaştırdı (`sonuclar_loglar/denetim_kaggle_olcum.txt`):
+**213 kontrol, hata yok** (sızıntı kontrolleri sonradan eklendi).
+- 10 işin hepsi tam: 2. grupta model başına 492, 3b'de 108 deneme. Görev kümesi görev dosyalarıyla aynı, tekrar eden kayıt yok, model adları doğru.
+- Aynı (görev, koşul, tekrar) beş modelde aynı tohumu aldı (600 anahtar). Ollama 0.40.22, Tesla T4; model özetleri bütün işlerde aynı.
+- Geçerli çıktı sayıları, geçerli çıktıların ortalama F1'i ve başlangıç F1'i koşunun `ozet.json` değerleriyle birebir tuttu.
+- Llama'nın Colab'dan taşınan 418 kaydı Kaggle kaydında aynen duruyor; 74 deneme Kaggle'da koşuldu.
+- **Ortam eşitliği (K-47 eki):** Llama-LoRA'da yerel ve Kaggle makro-F1 farkı −0,001 ve −0,004 (GA sıfırı içeriyor). Phi-LoRA'da +0,015 [−0,004; +0,040]
+  ve +0,022 [+0,000; +0,043]; geri bildirimde GA'nın alt ucu sıfıra değiyor. Phi-LoRA'da ortam farkı küçük ama dışlanamıyor. 2. grubun bütün koşuları
+  Tesla T4'te ve aynı yazılımla yapıldı (Llama'nın 418 denemesi Colab T4, 74'ü Kaggle T4; ötekiler Kaggle); ana karşılaştırmanın etkilenmesi beklenmez. Raporda yazılacak.
+- **Sızıntı (hoca denetimi 5. tur üzerine eklendi):** Kayıtlar gösterilen olayların kendisini değil sayısını tutar. Geri bildirimin 1. turundaki FP/FN sayıları
+  her denemede başlangıç kuralının **geliştirme** sayımıyla aynı; gösterilen örnek hiçbir turda geliştirmedeki sayıyı aşmıyor; amaç koşulunda örnek gösterilmiyor.
+  Geliştirme ve test sayımları 2. grupta 246 denemenin 231'inde, 3b'de hepsinde farklı olduğu için kontrol bu denemelerde test sayımını ayırt edebiliyor.
+  Olayların bölümden seçimi `deney.py` kodunda (yalnız `duzeltme` bölümü); kod paketin özetiyle denetlendi. Toplam kontrol 213, hata yok.
+- İstatistik betiğinin bulunan hatası: tür tablosunda "ölçülebilir" tanımı K-46 ekinden farklıydı; düzeltildi (K-46/47/50 uygulama notu).
+- Ezber ölçüsünün doğruluğu elle kontrol edildi: modele verilen eski sürüm her görevde `bozuk_yaml` ile aynı; eski ve bugünkü sürümün değer kümeleri
+  gerçekten çok farklı (Jaccard 0,00–0,88).
+
+## D-17 (19.12.2026): K-53 ölçüm kayıtları
+
+Kaynak: Kaggle `notebook67e64e1bb9` çıktısı (`sonuclar_loglar/kaggle_k53_20261219/olcum/`). `kodlar/denetim/denetim_k53.py` ham kayıtlardan bağımsız saydı
+(`sonuclar_loglar/denetim_k53.txt`; ana aile tablosu `sonuclar_loglar/denetim_k53_ana_aile.json`): **467 kontrol, hata yok.**
+- 16 set/grup klasörü: tam olanlar g1 459, g2 492, g3 108; yarım `bozmasiz_g2` 176 ve `yalniz_duzeltme_g2` 214 (deney.py sırasının ilk N denemesi, atlanan yok;
+  `ozet.json` yok). Tekrar eden, eksik ya da fazla deneme yok; kayıt sırası deney.py sırasıyla aynı. g1 görev listesi: `gorevler.json` (45 bozma) + 6 gerçek hata
+  (referans: yerel K-44 Llama-LoRA 1. grup kaydı) + 17 üretim.
+- Model adı her sette tek; Ollama adı `olcum_k53_kaggle.py`'deki gibi alt çizgi yerine tireli (`llama3.1-k53-gercek-yok` vb.). Denetim betiğinin ilk sürümü
+  alt çizgili adı beklediği için 33 yanlış HATA verdi; beklenti koda göre düzeltildi. Ollama 0.40.22, Tesla T4; her setin Ollama özeti g1/g2/g3'te aynı ve setler
+  arasında farklı. Her set için tek dönüşüm kaydı (r=alpha=16, Unsloth 2026.12.10), GGUF ve adaptör özetleri setler arasında farklı. llama.cpp sürümü kayıtta boş.
+- Tohum formülü, test/başlangıç/hazır kural P-R-F1 değerleri, `onarim_kazanci` ve geçerlilik–test sayımı ilişkisi bütün kayıtlarda tutarlı.
+- Başlangıç kuralı sayımları ve `hazir_test` aynı iş için 6 sette ve D-16 Llama kayıtlarında (1.200 kayıt) aynı; yerel K-44 1. grup kaydıyla da aynı (306/306).
+- **Sızıntı:** K-53 kayıtları istem metnini tuttuğu için bu kez gösterilen olaylar doğrudan eşlendi: istemlerdeki her olay bloğu `degerlendirme_olaylari.json`
+  ile eşleşti; hiçbiri yalnız doğrulama/test bölümüne ait değil, eşleşmeyen yok. Blokların ~%11'i birden çok bölümde aynı görünen olaylar (biri `duzeltme`).
+  Düzeltme istemlerindeki FP/FN blok sayısı kayıttaki gösterilen sayıyla her istemde aynı.
+- `ozet.json` değerleri (deneme, geçerli, P, R, F1, başlangıç F1, kazanç) bağımsız sayımla aynı.
+- **Ana aile (K-53 dördüncü eki), bağımsız hesap** (kural düzeyi makro-F1, ölçüt A, test desteği 0 olan kural hariç, kesin Wilcoxon, 8 testte Holm):
+  g2'de v1_boyu ve tam, gercek_yok'tan yüksek (Holm p 0,013–0,070; amaç/tam 0,070 hariç anlamlı); g1 bozmada iki fark negatif, Holm sonrası anlamlı değil.
+  Tablo `denetim_k53.txt` sonunda. Ana yazarın `istatistik_k53.py` çıktısıyla ayrıca karşılaştırılmalı.
+
+## D-19 (19.12.2026): Claude Sonnet 5.5 referans kayıtları
+
+Kaynak: `sonuclar_loglar/referans_sonnet_g1` (153), `_g2` (164), `_g3` (36); K-52 ve K-52 eki, tekrar 1. `kodlar/denetim/denetim_referans.py` ham kayıtlardan
+bağımsız saydı, istatistik betiklerini kullanmadı (`sonuclar_loglar/denetim_referans.txt`; tablo `sonuclar_loglar/denetim_referans_tablo.json`): **98 kontrol, hata yok.**
+- Sayı, teklik ve sıra: üç klasör tam; tekrar eden, eksik ya da fazla deneme yok; kayıt sırası deney.py iş sırasıyla aynı (g1: 6 gerçek hata, 45 bozma, 17 üretim).
+- **Kota durması (15:00, `--devam`):** her `kayit.jsonl` satırı tam JSON, boş ya da yarım satır yok, dosyalar satır sonuyla bitiyor; her kayıtta her çağrının yanıtı
+  ve fiyat alanı dolu. Başarısız çağrı kayda girmemiş (model_claude.py hata/kotada kayıt yazmadan durduruyor). `ayarlar.json` `--devam` ile yeniden yazılmış; ayarlar doğru.
+- Model: kayıt alanı her yerde `claude-sonnet-5-5`; 709 çağrının `modelUsage` listesinde başka model yok.
+- P-R-F1, `onarim_kazanci`, "geçerli ⇔ test sayımı var", tohum formülü ve `hazir_test = hazir_kurallar.json` bütün kayıtlarda tutarlı.
+- Başlangıç kuralı (3 bölüm) ve `hazir_test` sayımları aynı iş için yerel Llama kayıtlarıyla aynı: K-44 yerel 1. grup 153/153, D-16 Llama g2 164/164, g3 36/36.
+- **Sızıntı (D-17 yöntemi):** istemlerdeki olay blokları `degerlendirme_olaylari.json` ile eşlendi: yalnız geliştirme 1.609, birden çok bölümde aynı görünen (biri
+  `duzeltme`) 157, yalnız doğrulama/test 0, eşleşmeyen 0. FP/FN blok sayısı kayıttaki gösterilen sayıyla her düzeltme isteminde aynı.
+- `ozet.json` değerleri bağımsız sayımla aynı. **Yanlış alarm:** betiğin ilk sürümü `ozet.json`'daki `*_kural_bazinda` dökümlerini fazla grup sayıp 3 HATA verdi;
+  karşılaştırma `grup|koşul` anahtarlarıyla sınırlandı (kodda not var).
+- Maliyet denemesi (`referans_maliyet_denemesi_20261219_143744`) hiçbir hesaba girmedi; yanıtlarının hiçbiri referans klasörlerinde yok.
+- **Betimsel tablo (test yok, tekrar 1; kural düzeyi makro-F1, test desteği 0 olan kural hariç):** g1 bozma amaç/GB: geçerlilik 0,889/0,956, başlangıç 0,241,
+  A 0,861/0,968; 3a: A 0,906/1,000 (başlangıç 0,906; 6 kural); üretim açıklama/örnekli/döngü A 0,981/0,981/0,969; g2 A 0,931/0,930 (başlangıç 0,207);
+  3b (OLC3, 6 kural) A 0,932/0,961 (başlangıç 0,467). B ve G `denetim_referans.txt` sonunda. 709 çağrı, liste fiyatı karşılığı 10,14 USD.
+
+## D-18 (20.12.2026): K-53 ablasyon oturumu (Kaggle `notebook083974b84e`)
+Kaynak: `sonuclar_loglar/kaggle_k53_ablasyon_20261220/olcum/` (zip aynı klasörde). `kodlar/denetim/denetim_k53_ablasyon.py` (D-17 betiğinin kopyası; yalnız klasör ve
+set listesi değişti) → `sonuclar_loglar/denetim_k53_ablasyon.txt`: **775 kontrol, 6 "HATA"; altısı da betiğin eski beklentisinden, veri hatası yok.**
+- 9 set tam (g1 459, g2 492, g3 108): gercek_yok, v1_boyu, tam, geri_bildirimsiz, bozmasiz, yalniz_duzeltme, yalniz_uretim, veri_50, veri_25. `tam_r8` g1 358'de yarım,
+  `tam_r32`, taban ve Kasım LoRA başlamadı (süre); K-55'e göre bunlar raporlanmaz.
+- 2 HATA: D-17'de yarım olan `bozmasiz_g2` (176) ve `yalniz_duzeltme_g2` (214) beklentisi; bu oturumda 492'ye tamamlandı. İki setin bu oturumdaki dönüşüm
+  GGUF özeti ilk oturumdakiyle aynı (369f6e05a656, 24a48da7c447); yani sürdürülen kayıtlar aynı modelle üretildi.
+- 3 HATA: gercek_yok, v1_boyu, geri_bildirimsiz dönüşüm kayıtları ilk oturumun klasöründe (`kaggle_k53_20261219/olcum/donusum/`); bu oturumda yeniden dönüştürülmediler.
+- 1 HATA: betik `tam_*` deseniyle `tam_r8` dosyasını da `tam` sanıyor; dosyada r = alpha = 8, rank 8 seti için doğru.
+- Açık: K-53 ablasyon ailesi (setler − tam, grup başına Holm) henüz `istatistik_k53.py`'ye eklenmedi; Bölüm 8'den önce eklenip bu betikle karşılaştırılacak.
+
+## D-21 (20.12.2026; ilk yazımda yanlışlıkla D-19 numarası verilmişti): K-53 ablasyon istatistiği, bağımsız yeniden hesap
+- Betik `kodlar/analiz/istatistik_k53_ablasyon.py` (K-53 beşinci eki), çıktı `sonuclar_loglar/istatistik_k53_ablasyon.txt/.json`.
+- Denetçi ajan yazarın betiğini kullanmadan yeniden hesapladı: `kodlar/denetim/denetim_k53_ablasyon_istatistik.py` → `sonuclar_loglar/denetim_k53_ablasyon_istatistik.txt`.
+  **1.844 hücre karşılaştırıldı, 1e-9 üstü fark 0.** Kayıt sayıları (459/492/108), 17 kuralın destek tablosu, 3b'nin 13 ölçülebilir görevi tutarlı.
+- `tam` setinin 32 makro değeri, D-17'de denetlenen `istatistik_k53.json` ile birebir aynı (iki oturumda aynı adaptör).
+- Not: kayan noktada eşit mutlak farklar (1/18, 2/15) 1e-16 farkla sıralanırsa veri_50/veri_25 − tam (geri bildirim) testlerinde p küçük oynar; yazarın değerleri
+  bağların ortalandığı doğru değerlerdir; Holm her iki durumda 1.
+- Sonuç onaylandı; sayılar rapora girebilir.
+
+## D-20 (20.12.2026): Tez Bölüm 7'nin denetlenmemiş hücreleri ve Bölüm 5'in iki sayısı (hoca denetimi 11 bulgu 2, 17, 18)
+- Bağımsız betik `kodlar/denetim/denetim_d20_bolum7.py` (yazarın `tez_tablolari.py`'si kullanılmadı) → `sonuclar_loglar/denetim_d20_bolum7.txt`. **175 hücre, uyuşmazlık 0.**
+- Tablo 7.1 3b geçerlilik: 18/18 hücre 39 paydasıyla (13 ölçülebilir görev × 3; referans 13) tutar; payda tablo notuna yazıldı. Tablo 7.5 "kötüleşen": 36/36. Tablo 7.3: 100 hücre
+  (20 görev sayısı + 80 oran/kazanç) ve 07'deki 17 yüzde cümlesi tutar. 2. grup ölçülebilir görev 80, 3b 13 bağımsız yeniden kuruldu.
+- 05: 155 makine (`_host`), 10.852 = 10.848 + 4 tutar (davranış anahtarında Image küçük harf; harfi harfine 10.847/4/1). Tanım 5.2'ye yazıldı.
+- 1. grup: 45 görev 13 kurala dağılır; destek-0 kuralın 2 görevi çıkınca 43/12. Tablo 5.3 "13 (12 ölçülür)", Tablo 7.3 notu eklendi.
+- Metin: 07'deki "%36'ya %19" karşılaştırması belirsizdi, düzeltildi. Bölüm 7 sayıları artık tamamen denetimden geçmiştir.

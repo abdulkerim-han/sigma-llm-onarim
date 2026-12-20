@@ -129,7 +129,9 @@ class Sahte:
         m = json.dumps({'reason': 'sahte', 'edits': []}) if bicim else f"```yaml\n{self.yanit_yaml}\n```"
         return dict(metin=m, sure_sn=0, girdi_token=None, cikti_token=None)
 
-model = Sahte() if a.sahte else Ollama(a.model, 'http://localhost:11434', 0.7, 8192, 1500)
+if a.model.startswith('claude-') and not a.sahte:   # K-52: kapali kaynakli referans model
+    from model_claude import Claude
+model = Sahte() if a.sahte else Claude(a.model) if a.model.startswith('claude-') else Ollama(a.model, os.environ.get('OLLAMA_URL', 'http://localhost:11434'), 0.7, 8192, 1500)
 deg = None
 
 def anahtarlar(metin):

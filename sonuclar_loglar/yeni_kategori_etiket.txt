@@ -1,0 +1,25 @@
+tekil davranis 80703 | ayni sade davranista celisen etiket 0
+R1 duzeltme   hedef   12 davranis /  14 klasor | yakin kapsam disi    15 {'deger yazma degil (EID 12)': 10, 'bos ya da sayisal deger': 4, 'benzer adli baska yol': 1}
+R1 dogrulama  hedef    7 davranis /   2 klasor | yakin kapsam disi     0 {}
+R1 test       hedef    6 davranis /   5 klasor | yakin kapsam disi     2 {'deger yazma degil (EID 12)': 1, 'benzer adli baska yol': 1}
+  R1 kabul olcutu (test >=3 davranis, >=2 klasor; gelistirme >=2): SAGLANDI
+N1 duzeltme   hedef   36 davranis /  50 klasor | yakin kapsam disi    13 {'yazilabilir listede olmayan klasor': 4, 'gelen baglanti': 4, 'makinenin kendisine': 4, 'OLCUM DISI: makinenin kendi IP adresi': 1}
+N1 dogrulama  hedef   31 davranis /   7 klasor | yakin kapsam disi     7 {'gelen baglanti': 1, 'makinenin kendisine': 2, 'OLCUM DISI: makinenin kendi IP adresi': 4}
+N1 test       hedef   23 davranis /   8 klasor | yakin kapsam disi    21 {'OLCUM DISI: makinenin kendi IP adresi': 8, 'makinenin kendisine': 3, 'yazilabilir listede olmayan klasor': 7, 'gelen baglanti': 3}
+  N1 kabul olcutu (test >=3 davranis, >=2 klasor; gelistirme >=2): SAGLANDI
+F1 duzeltme   hedef   13 davranis /  18 klasor | yakin kapsam disi    29 {'benzer adli baska yol': 29}
+F1 dogrulama  hedef    8 davranis /   4 klasor | yakin kapsam disi     7 {'benzer adli baska yol': 7}
+F1 test       hedef    8 davranis /   4 klasor | yakin kapsam disi    36 {'benzer adli baska yol': 33, 'desktop.ini': 3}
+  F1 kabul olcutu (test >=3 davranis, >=2 klasor; gelistirme >=2): SAGLANDI
+F3 duzeltme   hedef   11 davranis /   3 klasor | yakin kapsam disi    26 {'adi benzer ya da .exe degil': 25, 'sistem klasoru': 1}
+F3 dogrulama  hedef    6 davranis /   2 klasor | yakin kapsam disi    21 {'adi benzer ya da .exe degil': 21}
+F3 test       hedef    6 davranis /   2 klasor | yakin kapsam disi    30 {'adi benzer ya da .exe degil': 30}
+  F3 kabul olcutu (test >=3 davranis, >=2 klasor; gelistirme >=2): SAGLANDI
+S1 duzeltme   hedef   21 davranis /   5 klasor | yakin kapsam disi    40 {'baska klasor': 31, 'yol parametrede geciyor': 4, 'OLCUM DISI: yol eksik, klasor belirsiz': 5}
+S1 dogrulama  hedef    0 davranis /   0 klasor | yakin kapsam disi     1 {'baska klasor': 1}
+S1 test       hedef    4 davranis /   3 klasor | yakin kapsam disi    13 {'baska klasor': 10, 'yol parametrede geciyor': 3}
+  S1 kabul olcutu (test >=3 davranis, >=2 klasor; gelistirme >=2): SAGLANDI
+Registry {'duzeltme': 19696, 'dogrulama': 8362, 'test': 12099}
+Network {'duzeltme': 379, 'dogrulama': 70, 'test': 97}
+File {'duzeltme': 16617, 'dogrulama': 8884, 'test': 14420}
+Service {'duzeltme': 61, 'dogrulama': 1, 'test': 17}

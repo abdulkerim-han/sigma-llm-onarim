@@ -37,3 +37,13 @@ belgeler/Is_Listesi_Degerlendirme.md
 belgeler/Sonuc_Raporu_20261114.md
 belgeler/arsiv/
 belgeler/arka_plan/
+colab/*.bin
+veriler/yeni_kategori/bagimsiz/
+veriler/yeni_kategori/kor_liste_anahtari.csv
+
+# Yedek ve vazgecilen calisma kopyalari; ic durum notlari (20.12.2026)
+.yedek_*
+.eski_*
+.vazgecildi_*
+DURUM.md
+belgeler/SABAH_RAPORU_*.md

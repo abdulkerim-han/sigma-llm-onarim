@@ -1,0 +1,33 @@
+# BENIOKU: K-51 ek 4. Yeni kategorilerin etiket tanimlari. Etiket yalniz olayin alanlarina ve bu metne gore verilir; hazir kuralin
+# eslesmesine ve olayin kotu niyetli olup olmadigina bakilmaz (surec deneyindeki tanimlarla ayni ilke).
+yazilabilir_klasor: >-
+  Yonetici olmayan kullanicinin yazabildigi klasorler: kullanici profili (AppData, Downloads, Desktop, Documents, Music, Pictures, Videos
+  ve profil koku), Users\Public, herhangi bir Temp klasoru, ProgramData, PerfLogs, $Recycle.Bin, Windows\Tasks, Windows\Tracing.
+  Haric (yalniz yonetici yazar): ProgramData altindaki Microsoft\Windows Defender, chocolatey ve Package Cache.
+registry_set_asep_reg_keys_modification_currentversion:
+  kod: R1
+  hedef: >-
+    Otomatik baslatma anahtarina (CurrentVersion altindaki Run, RunOnce, RunOnceEx, RunServices, RunServicesOnce, Policies\Explorer\Run;
+    HKLM veya HKU, WOW6432Node dahil) oturum acilisinda calisacak bir program, betik, belge ya da komut yazilmasi.
+  kapsam_disi: Deger silme, bos ya da yalniz sayisal/ikili deger yazma, anahtar olusturma, diger tum kayit defteri yollari.
+net_connection_win_susp_initiated_uncommon_or_suspicious_locations:
+  kod: N1
+  hedef: Yazilabilir klasorde duran bir programin baska bir makineye ag baglantisi baslatmasi (Initiated = true).
+  kapsam_disi: Gelen baglantilar, makinenin kendisine (127.0.0.0/8, ::1) baglantilar, diger klasorlerdeki programlar.
+file_event_win_startup_folder_file_write:
+  kod: F1
+  hedef: Baslangic (Start Menu\Programs\Startup) klasorunde herhangi bir dosya olusturulmasi; kullaniciya ozel, ortak ya da Default profil.
+  kapsam_disi: desktop.ini ve baska klasorlere yazilan dosyalar.
+file_event_win_creation_system_file:
+  kod: F3
+  hedef: >-
+    Windows sistem programinin adini tasiyan bir .exe dosyasinin (svchost, lsass, csrss, winlogon, services, smss, wininit, explorer,
+    taskhost(w), spoolsv, conhost, dllhost, rundll32, regsvr32, RuntimeBroker, lsm, lsaiso, userinit, dwm, ctfmon, sihost, SearchIndexer,
+    WerFault, cmd, powershell, wuauclt) Windows'un bu dosyalari tuttugu klasorler disinda olusturulmasi.
+  kapsam_disi: >-
+    System32, SysWOW64, WinSxS, SoftwareDistribution, servicing, Installer, Prefetch, C:\Windows\explorer.exe, Windows kurulum klasorleri
+    ($WINDOWS.~BT vb.) ve Program Files; adi yalniz benzeyen dosyalar (or. svchosts.exe); .exe olmayan dosyalar.
+win_system_susp_service_installation_folder:
+  kod: S1
+  hedef: Programi ya da surucusu yazilabilir klasorde duran bir Windows hizmetinin kurulmasi.
+  kapsam_disi: Programi baska klasorde olan hizmetler; yolu yalniz komutun ciktisinda ya da parametresinde gecen hizmetler.

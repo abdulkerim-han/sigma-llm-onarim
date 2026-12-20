@@ -14,7 +14,8 @@ Her koşu klasöründe `kayit.jsonl` (her satır bir deneme: istem, model cevab�
 ## Analizler
 | Dosya | İçerik |
 |---|---|
-| `istatistik_K44.txt` | **Güncel istatistikler.** `istatistik_K36.txt` ve `istatistik_ince_ayar_*.txt` eski yöntemle hesaplandı |
+| `istatistik_grup2_3b.txt` | 2. test grubu (görülmeyen bozmalar) ve 3b (SigmaHQ geçmişinden doğal hatalar); kaynak `kaggle_olcum_20261218/`, denetim `denetim_kaggle_olcum.txt` |
+| `istatistik_K44.txt` | **Güncel istatistikler (1. grup ve 3a).** `istatistik_K36.txt` ve `istatistik_ince_ayar_*.txt` eski yöntemle hesaplandı |
 | `hata_turu_onarim.txt` | Hata türüne göre onarım başarısı |
 | `sizinti_benzerlik.txt` | Eğitim ve test arasındaki benzerlik |
 | `varyasyon_alt_grup.txt` | Komut yazımı değişince başarı |
@@ -22,4 +23,4 @@ Her koşu klasöründe `kayit.jsonl` (her satır bir deneme: istem, model cevab�
 
 ## Kullanılmaması gerekenler
 - Adında `BOS`, `DURDURULDU`, `kisa_deneme`, `sahte`, `kesildi` veya `v1` geçenler deneme, yarım koşu ya da eski sürümdür. Kayıt için saklanır.
-- `yeni_deney_gorulmeyen_phi` yarım kaldı (290/492). Bu test grubunun ana koşuları Colab'da sürüyor.
+- `yeni_deney_gorulmeyen_phi` yarım kaldı (290/492). Bu test grubunun ana sonucu Kaggle koşusudur (`kaggle_olcum_20261218/`); yerel `yeni_deney_gorulmeyen_llama-lora` ve `_phi-lora` yalnız ortam eşitliği kontrolüdür.

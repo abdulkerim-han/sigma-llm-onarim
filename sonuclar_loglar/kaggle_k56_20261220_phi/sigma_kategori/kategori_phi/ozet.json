@@ -1,0 +1,275 @@
+{
+ "hazir_kurallar_test": {
+  "registry_set_asep_reg_keys_modification_currentversion": {
+   "TP": 3,
+   "FP": 1,
+   "FN": 3,
+   "precision": 0.75,
+   "recall": 0.5,
+   "F1": 0.6
+  },
+  "net_connection_win_susp_initiated_uncommon_or_suspicious_locations": {
+   "TP": 4,
+   "FP": 1,
+   "FN": 19,
+   "precision": 0.8,
+   "recall": 0.17391304347826086,
+   "F1": 0.2857142857142857
+  },
+  "file_event_win_startup_folder_file_write": {
+   "TP": 8,
+   "FP": 3,
+   "FN": 0,
+   "precision": 0.7272727272727273,
+   "recall": 1.0,
+   "F1": 0.8421052631578947
+  },
+  "file_event_win_creation_system_file": {
+   "TP": 6,
+   "FP": 0,
+   "FN": 0,
+   "precision": 1.0,
+   "recall": 1.0,
+   "F1": 1.0
+  },
+  "win_system_susp_service_installation_folder": {
+   "TP": 1,
+   "FP": 3,
+   "FN": 3,
+   "precision": 0.25,
+   "recall": 0.25,
+   "F1": 0.25
+  }
+ },
+ "gruplar": {
+  "gercek_hata|amac": {
+   "deneme": 15,
+   "gecerli": 5,
+   "precision": 0.819,
+   "recall": 0.535,
+   "F1": 0.546,
+   "kopya": 0,
+   "ortalama_tur": 1,
+   "baslangic_F1": 0.596,
+   "onarim_kazanci": -0.12,
+   "is_sayisi": 5
+  },
+  "gercek_hata|geri_bildirim": {
+   "deneme": 15,
+   "gecerli": 4,
+   "precision": 0.417,
+   "recall": 0.25,
+   "F1": 0.275,
+   "kopya": 3,
+   "ortalama_tur": 1.333,
+   "baslangic_F1": 0.596,
+   "onarim_kazanci": -0.15,
+   "is_sayisi": 5
+  },
+  "kontrollu_bozma|amac": {
+   "deneme": 33,
+   "gecerli": 12,
+   "precision": 0.219,
+   "recall": 0.455,
+   "F1": 0.167,
+   "kopya": 0,
+   "ortalama_tur": 1,
+   "baslangic_F1": 0.147,
+   "onarim_kazanci": 0.0,
+   "is_sayisi": 11
+  },
+  "kontrollu_bozma|geri_bildirim": {
+   "deneme": 33,
+   "gecerli": 10,
+   "precision": 0.045,
+   "recall": 0.133,
+   "F1": 0.021,
+   "kopya": 6,
+   "ortalama_tur": 1.364,
+   "baslangic_F1": 0.147,
+   "onarim_kazanci": -0.017,
+   "is_sayisi": 11
+  },
+  "duzeltme_kural_bazinda": {
+   "file_event_win_creation_system_file|amac": {
+    "deneme": 6,
+    "gecerli": 2,
+    "F1": 0.9,
+    "kazanc": 0.0
+   },
+   "file_event_win_creation_system_file|geri_bildirim": {
+    "deneme": 6,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "file_event_win_startup_folder_file_write|amac": {
+    "deneme": 6,
+    "gecerli": 1,
+    "F1": 0.842,
+    "kazanc": 0.0
+   },
+   "file_event_win_startup_folder_file_write|geri_bildirim": {
+    "deneme": 6,
+    "gecerli": 2,
+    "F1": 0.0,
+    "kazanc": 0.0
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|amac": {
+    "deneme": 12,
+    "gecerli": 4,
+    "F1": 0.179,
+    "kazanc": 0.0
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 2,
+    "F1": 0.0,
+    "kazanc": 0.0
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|amac": {
+    "deneme": 12,
+    "gecerli": 6,
+    "F1": 0.101,
+    "kazanc": -0.1
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 5,
+    "F1": 0.121,
+    "kazanc": -0.12
+   },
+   "win_system_susp_service_installation_folder|amac": {
+    "deneme": 12,
+    "gecerli": 4,
+    "F1": 0.19,
+    "kazanc": 0.0
+   },
+   "win_system_susp_service_installation_folder|geri_bildirim": {
+    "deneme": 12,
+    "gecerli": 5,
+    "F1": 0.142,
+    "kazanc": -0.034
+   }
+  },
+  "uretim|aciklama": {
+   "deneme": 15,
+   "gecerli": 0,
+   "precision": null,
+   "recall": null,
+   "F1": null,
+   "kopya": 0,
+   "ortalama_tur": 1
+  },
+  "uretim|dongu": {
+   "deneme": 15,
+   "gecerli": 0,
+   "precision": null,
+   "recall": null,
+   "F1": null,
+   "kopya": 0,
+   "ortalama_tur": 3
+  },
+  "uretim|ornekli": {
+   "deneme": 15,
+   "gecerli": 0,
+   "precision": null,
+   "recall": null,
+   "F1": null,
+   "kopya": 0,
+   "ortalama_tur": 1
+  },
+  "uretim_kural_bazinda": {
+   "file_event_win_creation_system_file|aciklama": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "file_event_win_creation_system_file|dongu": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "file_event_win_creation_system_file|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "file_event_win_startup_folder_file_write|aciklama": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "file_event_win_startup_folder_file_write|dongu": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "file_event_win_startup_folder_file_write|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|aciklama": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|dongu": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "net_connection_win_susp_initiated_uncommon_or_suspicious_locations|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|aciklama": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|dongu": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "registry_set_asep_reg_keys_modification_currentversion|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "win_system_susp_service_installation_folder|aciklama": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "win_system_susp_service_installation_folder|dongu": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   },
+   "win_system_susp_service_installation_folder|ornekli": {
+    "deneme": 3,
+    "gecerli": 0,
+    "F1": null,
+    "kazanc": null
+   }
+  }
+ }
+}

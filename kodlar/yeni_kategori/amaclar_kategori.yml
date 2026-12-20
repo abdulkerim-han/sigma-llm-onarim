@@ -1,0 +1,26 @@
+# BENIOKU: K-56. Yeni kategorilerde modele verilen tespit amaclari (Ingilizce, K-05). hedef_tanimlari.yml'deki hedef ve kapsam disi
+# tanimlarinin ozeti; hazir kuralin deger listelerini aktarmaz. K-56 eki: etiketteki istisnalar ve F3'un kapali ad listesi eklendi.
+registry_set_asep_reg_keys_modification_currentversion: >-
+  Detect a program, script, document or command being written as a registry value under an autostart key below
+  Software\Microsoft\Windows\CurrentVersion (Run, RunOnce, RunOnceEx, RunServices, RunServicesOnce, Policies\Explorer\Run;
+  machine or user hives, including WOW6432Node), so that it runs at logon. Deleting values, writing empty or purely
+  numeric/binary values, creating keys, and all other registry paths are out of scope.
+net_connection_win_susp_initiated_uncommon_or_suspicious_locations: >-
+  Detect a program located in a folder that a non-administrator user can write to (the user profile such as AppData,
+  Downloads, Desktop or Documents; Users\Public; any Temp folder; ProgramData except its Microsoft\Windows Defender,
+  chocolatey and Package Cache subfolders; PerfLogs; $Recycle.Bin; Windows\Tasks; Windows\Tracing) initiating a network connection to another machine. Incoming connections, connections to the
+  machine itself (loopback), and programs in other folders are out of scope.
+file_event_win_startup_folder_file_write: >-
+  Detect any file being created in a Windows Startup folder (Start Menu\Programs\Startup) of a user, of all users or of
+  the Default profile. desktop.ini and files written to other folders are out of scope.
+file_event_win_creation_system_file: >-
+  Detect creation of an .exe file that carries the exact name of one of these Windows system programs: svchost, lsass,
+  csrss, winlogon, services, smss, wininit, explorer, taskhost, taskhostw, spoolsv, conhost, dllhost, rundll32, regsvr32,
+  RuntimeBroker, lsm, lsaiso, userinit, dwm, ctfmon, sihost, SearchIndexer, WerFault, cmd, powershell, wuauclt (.exe), outside the folders where Windows keeps these programs. Files created in System32,
+  SysWOW64, WinSxS, SoftwareDistribution, servicing, Installer, Prefetch, Windows setup folders or Program Files,
+  files whose names only resemble a system program, and files that are not .exe are out of scope.
+win_system_susp_service_installation_folder: >-
+  Detect installation of a Windows service whose program or driver file is located in a folder that a non-administrator
+  user can write to (the user profile, Users\Public, any Temp folder, ProgramData except its Microsoft\Windows Defender,
+  chocolatey and Package Cache subfolders, PerfLogs, $Recycle.Bin, Windows\Tasks, Windows\Tracing). Services whose program is in another folder, and services where such a path only
+  appears as an argument or parameter of the program, are out of scope.

@@ -1,0 +1,17 @@
+{
+ "kok": ".",
+ "model": "phi4-mini",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "gorevler": "veriler/yeni_kategori/gorevler.json",
+ "devam": "/content/sigma_kategori/kategori_phi",
+ "ozet": null
+}

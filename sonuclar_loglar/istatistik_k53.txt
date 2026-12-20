@@ -1,0 +1,131 @@
+####################################################################################################
+# K-53: gercek hata orneklerinin etkisi (Llama 3.1 8B LoRA, Kaggle T4; 3 tekrar)
+####################################################################################################
+
+set         grup                                        kosul           gecerlilik  basl.  makroA  kazancA  makroB  makroG(n) kotulesen kopya
+gercek_yok  1. grup (kontrollu bozma)                   amac             135/135    0.241   0.659   +0.418   0.659  0.659(12)      0/12     0
+gercek_yok  1. grup (kontrollu bozma)                   geri_bildirim    135/135    0.241   0.625   +0.384   0.625  0.625(12)      2/12     0
+v1_boyu     1. grup (kontrollu bozma)                   amac             135/135    0.241   0.529   +0.288   0.529  0.529(12)      0/12     0
+v1_boyu     1. grup (kontrollu bozma)                   geri_bildirim    135/135    0.241   0.610   +0.369   0.610  0.610(12)      0/12     3
+tam         1. grup (kontrollu bozma)                   amac             132/135    0.241   0.578   +0.337   0.560  0.573(12)      2/12     0
+tam         1. grup (kontrollu bozma)                   geri_bildirim    135/135    0.241   0.610   +0.369   0.610  0.610(12)      0/12     0
+gercek_yok  2. grup (gorulmeyen bozma)                  amac             246/246    0.207   0.218   +0.011   0.218  0.218(16)      6/16     0
+gercek_yok  2. grup (gorulmeyen bozma)                  geri_bildirim    246/246    0.207   0.236   +0.029   0.236  0.236(16)      6/16     0
+v1_boyu     2. grup (gorulmeyen bozma)                  amac             245/246    0.207   0.309   +0.102   0.305  0.307(16)      4/16     0
+v1_boyu     2. grup (gorulmeyen bozma)                  geri_bildirim    239/246    0.207   0.333   +0.126   0.327  0.334(16)      2/16     0
+tam         2. grup (gorulmeyen bozma)                  amac             244/246    0.207   0.280   +0.073   0.280  0.280(16)      2/16     0
+tam         2. grup (gorulmeyen bozma)                  geri_bildirim    240/246    0.207   0.350   +0.143   0.341  0.354(16)      4/16     2
+gercek_yok  3a (1. grubun gercek hata gorevleri)        amac              18/18     0.906   0.830   -0.076   0.830   0.830(6)       2/6     0
+gercek_yok  3a (1. grubun gercek hata gorevleri)        geri_bildirim     18/18     0.906   0.858   -0.048   0.858   0.858(6)       1/6     0
+v1_boyu     3a (1. grubun gercek hata gorevleri)        amac              18/18     0.906   0.798   -0.108   0.798   0.798(6)       3/6     0
+v1_boyu     3a (1. grubun gercek hata gorevleri)        geri_bildirim     18/18     0.906   0.726   -0.180   0.726   0.726(6)       4/6     2
+tam         3a (1. grubun gercek hata gorevleri)        amac              18/18     0.906   0.906   +0.000   0.906   0.906(6)       0/6     0
+tam         3a (1. grubun gercek hata gorevleri)        geri_bildirim     17/18     0.906   0.844   -0.062   0.798   0.844(6)       2/6     0
+gercek_yok  3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.319   -0.148   0.319   0.319(6)       4/6     0
+gercek_yok  3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     39/39     0.467   0.422   -0.045   0.422   0.422(6)       3/6     0
+v1_boyu     3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              38/39     0.467   0.470   +0.003   0.470   0.470(6)       1/6     0
+v1_boyu     3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     39/39     0.467   0.522   +0.055   0.522   0.522(6)       0/6     0
+tam         3b (SigmaHQ gecmisi, olculebilen gorevler)  amac              39/39     0.467   0.442   -0.025   0.442   0.442(6)       2/6     0
+tam         3b (SigmaHQ gecmisi, olculebilen gorevler)  geri_bildirim     39/39     0.467   0.469   +0.002   0.469   0.469(6)       2/6     1
+basl. = baslangic (bozuk/eski) kuralin makro-F1; kazancA = makroA - basl.; kotulesen = kural duzeyinde A < basl. olan kural / kural sayisi
+(K-53 eki "kotulestirilen kural orani"). Test destegi 0 olan kural F1 ortalamalarina girmez (K-44).
+
+=== URETIM (1. grup; betimsel; A: gecersiz = 0) ===
+  gercek_yok  aciklama   gecerli 51/51  makroA=0.391 (n kural 16)
+  gercek_yok  ornekli    gecerli 51/51  makroA=0.506 (n kural 16)
+  gercek_yok  dongu      gecerli 51/51  makroA=0.483 (n kural 16)
+  v1_boyu     aciklama   gecerli 49/51  makroA=0.343 (n kural 16)
+  v1_boyu     ornekli    gecerli 51/51  makroA=0.533 (n kural 16)
+  v1_boyu     dongu      gecerli 51/51  makroA=0.628 (n kural 16)
+  tam         aciklama   gecerli 50/51  makroA=0.374 (n kural 16)
+  tam         ornekli    gecerli 51/51  makroA=0.430 (n kural 16)
+  tam         dongu      gecerli 51/51  makroA=0.445 (n kural 16)
+
+=== ANA HOLM AILESI, BIRINCIL (A: gecersiz duzeltme = baslangic kurali); 8 test, kural duzeyinde kesin Wilcoxon, Holm aile icinde ===
+    birincil test: v1_boyu - gercek_yok (gercek orneklerin etkisi, egitim seti boyutu sabit)
+  v1_boyu - gercek_yok | 1. grup  | amac             n=12 0.659->0.529 fark=-0.130 [-0.226; -0.045] iyi/kotu=2/8 r=-0.85 pW=0.0137 pIsaret=0.0117 Holm=0.0684
+  v1_boyu - gercek_yok | 1. grup  | geri_bildirim    n=12 0.625->0.610 fark=-0.015 [-0.132; +0.107] iyi/kotu=4/7 r=-0.18 pW=0.6377 pIsaret=0.8096 Holm=1.0000
+  v1_boyu - gercek_yok | 2. grup  | amac             n=16 0.218->0.309 fark=+0.091 [+0.041; +0.141] iyi/kotu=12/2 r=+0.87 pW=0.0023 pIsaret=0.0031 Holm=0.0162
+  v1_boyu - gercek_yok | 2. grup  | geri_bildirim    n=16 0.236->0.333 fark=+0.097 [+0.038; +0.153] iyi/kotu=12/3 r=+0.80 pW=0.0043 pIsaret=0.0060 Holm=0.0256
+  tam - gercek_yok | 1. grup  | amac                 n=12 0.659->0.578 fark=-0.081 [-0.150; -0.020] iyi/kotu=1/8 r=-0.78 pW=0.0391 pIsaret=0.0273 Holm=0.1172
+  tam - gercek_yok | 1. grup  | geri_bildirim        n=12 0.625->0.610 fark=-0.015 [-0.107; +0.078] iyi/kotu=5/5 r=-0.09 pW=0.8457 pIsaret=0.7539 Holm=1.0000
+  tam - gercek_yok | 2. grup  | amac                 n=16 0.218->0.280 fark=+0.062 [+0.018; +0.103] iyi/kotu=14/2 r=+0.66 pW=0.0176 pIsaret=0.0138 Holm=0.0704
+  tam - gercek_yok | 2. grup  | geri_bildirim        n=16 0.236->0.350 fark=+0.114 [+0.063; +0.164] iyi/kotu=13/3 r=+0.84 pW=0.0017 pIsaret=0.0010 Holm=0.0134
+
+=== ANA HOLM AILESI, EK (B: gecersiz = 0); 8 test, kural duzeyinde kesin Wilcoxon, Holm aile icinde ===
+    birincil test: v1_boyu - gercek_yok (gercek orneklerin etkisi, egitim seti boyutu sabit)
+  v1_boyu - gercek_yok | 1. grup  | amac             n=12 0.659->0.529 fark=-0.130 [-0.226; -0.045] iyi/kotu=2/8 r=-0.85 pW=0.0137 pIsaret=0.0117 Holm=0.0684
+  v1_boyu - gercek_yok | 1. grup  | geri_bildirim    n=12 0.625->0.610 fark=-0.015 [-0.132; +0.107] iyi/kotu=4/7 r=-0.18 pW=0.6377 pIsaret=0.8096 Holm=1.0000
+  v1_boyu - gercek_yok | 2. grup  | amac             n=16 0.218->0.305 fark=+0.087 [+0.040; +0.134] iyi/kotu=12/2 r=+0.87 pW=0.0023 pIsaret=0.0031 Holm=0.0186
+  v1_boyu - gercek_yok | 2. grup  | geri_bildirim    n=16 0.236->0.327 fark=+0.091 [+0.031; +0.148] iyi/kotu=11/3 r=+0.77 pW=0.0085 pIsaret=0.0101 Holm=0.0513
+  tam - gercek_yok | 1. grup  | amac                 n=12 0.659->0.560 fark=-0.099 [-0.167; -0.037] iyi/kotu=1/9 r=-0.85 pW=0.0137 pIsaret=0.0117 Holm=0.0684
+  tam - gercek_yok | 1. grup  | geri_bildirim        n=12 0.625->0.610 fark=-0.015 [-0.107; +0.078] iyi/kotu=5/5 r=-0.09 pW=0.8457 pIsaret=0.7539 Holm=1.0000
+  tam - gercek_yok | 2. grup  | amac                 n=16 0.218->0.280 fark=+0.062 [+0.018; +0.103] iyi/kotu=14/2 r=+0.66 pW=0.0176 pIsaret=0.0138 Holm=0.0684
+  tam - gercek_yok | 2. grup  | geri_bildirim        n=16 0.236->0.341 fark=+0.105 [+0.049; +0.158] iyi/kotu=13/3 r=+0.76 pW=0.0052 pIsaret=0.0036 Holm=0.0361
+
+=== ANA HOLM AILESI, EK (G: yalniz gecerli ciktilar); 8 test, kural duzeyinde kesin Wilcoxon, Holm aile icinde ===
+    birincil test: v1_boyu - gercek_yok (gercek orneklerin etkisi, egitim seti boyutu sabit)
+  v1_boyu - gercek_yok | 1. grup  | amac             n=12 0.659->0.529 fark=-0.130 [-0.226; -0.045] iyi/kotu=2/8 r=-0.85 pW=0.0137 pIsaret=0.0117 Holm=0.0684
+  v1_boyu - gercek_yok | 1. grup  | geri_bildirim    n=12 0.625->0.610 fark=-0.015 [-0.132; +0.107] iyi/kotu=4/7 r=-0.18 pW=0.6377 pIsaret=0.8096 Holm=1.0000
+  v1_boyu - gercek_yok | 2. grup  | amac             n=16 0.218->0.307 fark=+0.089 [+0.041; +0.137] iyi/kotu=12/2 r=+0.87 pW=0.0023 pIsaret=0.0031 Holm=0.0162
+  v1_boyu - gercek_yok | 2. grup  | geri_bildirim    n=16 0.236->0.334 fark=+0.098 [+0.040; +0.153] iyi/kotu=12/3 r=+0.80 pW=0.0043 pIsaret=0.0054 Holm=0.0256
+  tam - gercek_yok | 1. grup  | amac                 n=12 0.659->0.573 fark=-0.085 [-0.155; -0.024] iyi/kotu=1/8 r=-0.82 pW=0.0273 pIsaret=0.0234 Holm=0.0820
+  tam - gercek_yok | 1. grup  | geri_bildirim        n=12 0.625->0.610 fark=-0.015 [-0.107; +0.078] iyi/kotu=5/5 r=-0.09 pW=0.8457 pIsaret=0.7539 Holm=1.0000
+  tam - gercek_yok | 2. grup  | amac                 n=16 0.218->0.280 fark=+0.062 [+0.018; +0.103] iyi/kotu=14/2 r=+0.66 pW=0.0176 pIsaret=0.0138 Holm=0.0704
+  tam - gercek_yok | 2. grup  | geri_bildirim        n=16 0.236->0.354 fark=+0.118 [+0.065; +0.169] iyi/kotu=13/3 r=+0.84 pW=0.0017 pIsaret=0.0010 Holm=0.0134
+
+=== BETIMSEL: boyut etkisi (tam - v1_boyu; Holm ailesine girmez, test verilmez; %95 bootstrap GA) ===
+  tam - v1_boyu | 1. grup  | amac                    n=12 0.529->0.578 fark=+0.049 [-0.023; +0.136] iyi/kotu=6/3
+  tam - v1_boyu | 1. grup  | geri_bildirim           n=12 0.610->0.610 fark=-0.000 [-0.072; +0.073] iyi/kotu=6/5
+  tam - v1_boyu | 2. grup  | amac                    n=16 0.309->0.280 fark=-0.029 [-0.073; +0.011] iyi/kotu=7/9
+  tam - v1_boyu | 2. grup  | geri_bildirim           n=16 0.333->0.350 fark=+0.017 [-0.047; +0.084] iyi/kotu=10/6
+  tam - v1_boyu | 3a (1. g | amac                    n= 6 0.798->0.906 fark=+0.108 [-0.011; +0.227] iyi/kotu=3/1
+  tam - v1_boyu | 3a (1. g | geri_bildirim           n= 6 0.726->0.844 fark=+0.118 [+0.004; +0.239] iyi/kotu=3/1
+  tam - v1_boyu | 3b (Sigm | amac                    n= 6 0.470->0.442 fark=-0.029 [-0.138; +0.066] iyi/kotu=2/3
+  tam - v1_boyu | 3b (Sigm | geri_bildirim           n= 6 0.522->0.469 fark=-0.054 [-0.123; +0.004] iyi/kotu=1/4
+
+=== BETIMSEL: gercek hataya aktarim (3a + 3b; K-53 dorduncu eki, onaylayici test yok) ===
+  v1_boyu - gercek_yok | 3a  | amac                  n= 6 0.830->0.798 fark=-0.031 [-0.159; +0.049] iyi/kotu=2/1
+  v1_boyu - gercek_yok | 3a  | geri_bildirim         n= 6 0.858->0.726 fark=-0.132 [-0.250; -0.028] iyi/kotu=0/3
+  v1_boyu - gercek_yok | 3b  | amac                  n= 6 0.319->0.470 fark=+0.151 [-0.147; +0.504] iyi/kotu=4/1
+  v1_boyu - gercek_yok | 3b  | geri_bildirim         n= 6 0.422->0.522 fark=+0.101 [+0.010; +0.259] iyi/kotu=4/0
+  tam - gercek_yok | 3a  | amac                      n= 6 0.830->0.906 fark=+0.076 [+0.000; +0.188] iyi/kotu=2/0
+  tam - gercek_yok | 3a  | geri_bildirim             n= 6 0.858->0.844 fark=-0.014 [-0.199; +0.162] iyi/kotu=1/2
+  tam - gercek_yok | 3b  | amac                      n= 6 0.319->0.442 fark=+0.123 [-0.087; +0.356] iyi/kotu=4/1
+  tam - gercek_yok | 3b  | geri_bildirim             n= 6 0.422->0.469 fark=+0.047 [-0.083; +0.213] iyi/kotu=2/2
+
+=== BETIMSEL: uretim (A) ===
+  v1_boyu - gercek_yok | uretim | aciklama           n=16 0.391->0.343 fark=-0.048 [-0.220; +0.113] iyi/kotu=5/5
+  v1_boyu - gercek_yok | uretim | ornekli            n=16 0.506->0.533 fark=+0.027 [-0.154; +0.217] iyi/kotu=8/6
+  v1_boyu - gercek_yok | uretim | dongu              n=16 0.483->0.628 fark=+0.145 [-0.024; +0.315] iyi/kotu=10/4
+  tam - gercek_yok | uretim | aciklama               n=16 0.391->0.374 fark=-0.017 [-0.147; +0.110] iyi/kotu=5/5
+  tam - gercek_yok | uretim | ornekli                n=16 0.506->0.430 fark=-0.076 [-0.266; +0.106] iyi/kotu=4/10
+  tam - gercek_yok | uretim | dongu                  n=16 0.483->0.445 fark=-0.038 [-0.225; +0.119] iyi/kotu=6/6
+
+=== BETIMSEL: D-16 ile (ayni Kaggle ortami; 2. grup ve 3b; taban Llama ve Kasim LoRA) ===
+  gercek_yok - Llama | 2. grup  | amac               n=16 0.239->0.218 fark=-0.021 [-0.065; +0.023] iyi/kotu=6/10
+  v1_boyu - Llama | 2. grup  | amac                  n=16 0.239->0.309 fark=+0.069 [+0.024; +0.119] iyi/kotu=13/3
+  tam - Llama | 2. grup  | amac                      n=16 0.239->0.280 fark=+0.040 [-0.008; +0.093] iyi/kotu=10/5
+  gercek_yok - Llama | 2. grup  | geri_bildirim      n=16 0.228->0.236 fark=+0.008 [-0.043; +0.067] iyi/kotu=8/8
+  v1_boyu - Llama | 2. grup  | geri_bildirim         n=16 0.228->0.333 fark=+0.105 [+0.055; +0.159] iyi/kotu=14/2
+  tam - Llama | 2. grup  | geri_bildirim             n=16 0.228->0.350 fark=+0.123 [+0.055; +0.186] iyi/kotu=13/3
+  gercek_yok - Llama-LoRA (Kasim) | 2. grup  | amac  n=16 0.232->0.218 fark=-0.014 [-0.057; +0.031] iyi/kotu=6/8
+  v1_boyu - Llama-LoRA (Kasim) | 2. grup  | amac     n=16 0.232->0.309 fark=+0.077 [+0.035; +0.122] iyi/kotu=13/3
+  tam - Llama-LoRA (Kasim) | 2. grup  | amac         n=16 0.232->0.280 fark=+0.048 [-0.005; +0.101] iyi/kotu=10/6
+  gercek_yok - Llama-LoRA (Kasim) | 2. grup  | geri_bildirim n=16 0.259->0.236 fark=-0.023 [-0.056; +0.009] iyi/kotu=5/10
+  v1_boyu - Llama-LoRA (Kasim) | 2. grup  | geri_bildirim n=16 0.259->0.333 fark=+0.074 [+0.026; +0.122] iyi/kotu=12/4
+  tam - Llama-LoRA (Kasim) | 2. grup  | geri_bildirim n=16 0.259->0.350 fark=+0.091 [+0.045; +0.136] iyi/kotu=13/3
+  gercek_yok - Llama | 3b (Sigm | amac               n= 6 0.466->0.319 fark=-0.146 [-0.500; +0.151] iyi/kotu=1/4
+  v1_boyu - Llama | 3b (Sigm | amac                  n= 6 0.466->0.470 fark=+0.005 [+0.000; +0.012] iyi/kotu=2/0
+  tam - Llama | 3b (Sigm | amac                      n= 6 0.466->0.442 fark=-0.024 [-0.133; +0.068] iyi/kotu=2/3
+  gercek_yok - Llama | 3b (Sigm | geri_bildirim      n= 6 0.489->0.422 fark=-0.067 [-0.248; +0.058] iyi/kotu=2/3
+  v1_boyu - Llama | 3b (Sigm | geri_bildirim         n= 6 0.489->0.522 fark=+0.034 [+0.006; +0.076] iyi/kotu=4/0
+  tam - Llama | 3b (Sigm | geri_bildirim             n= 6 0.489->0.469 fark=-0.020 [-0.092; +0.039] iyi/kotu=3/2
+  gercek_yok - Llama-LoRA (Kasim) | 3b (Sigm | amac  n= 6 0.361->0.319 fark=-0.041 [-0.079; -0.006] iyi/kotu=0/3
+  v1_boyu - Llama-LoRA (Kasim) | 3b (Sigm | amac     n= 6 0.361->0.470 fark=+0.110 [-0.159; +0.424] iyi/kotu=4/1
+  tam - Llama-LoRA (Kasim) | 3b (Sigm | amac         n= 6 0.361->0.442 fark=+0.081 [-0.117; +0.288] iyi/kotu=3/2
+  gercek_yok - Llama-LoRA (Kasim) | 3b (Sigm | geri_bildirim n= 6 0.453->0.422 fark=-0.031 [-0.106; +0.051] iyi/kotu=2/3
+  v1_boyu - Llama-LoRA (Kasim) | 3b (Sigm | geri_bildirim n= 6 0.453->0.522 fark=+0.070 [-0.039; +0.199] iyi/kotu=4/1
+  tam - Llama-LoRA (Kasim) | 3b (Sigm | geri_bildirim n= 6 0.453->0.469 fark=+0.016 [-0.100; +0.136] iyi/kotu=3/2
+
+-> sonuclar_loglar/istatistik_k53.json

@@ -1,0 +1,17 @@
+{
+ "kok": ".",
+ "model": "llama3.1-k53-tam-r8",
+ "tekrar": 3,
+ "tur": 3,
+ "ornek": 5,
+ "sozdizimi": 2,
+ "gorev": "hepsi",
+ "sinir": 0,
+ "motor": "pysigma",
+ "sigma": "modul",
+ "sahte": false,
+ "kurallar": "",
+ "gorevler": "",
+ "devam": "/kaggle/working/olcum/yeni_deney_k53_tam_r8_g1",
+ "ozet": null
+}

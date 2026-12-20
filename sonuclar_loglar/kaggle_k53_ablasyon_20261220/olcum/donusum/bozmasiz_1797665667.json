@@ -1,0 +1,21 @@
+{
+ "adaptor": "/kaggle/input/notebooks/kerimhan/notebook13bc8a432c/lora/bozmasiz/adaptor",
+ "adaptor_ozet": {
+  "adapter_config.json": "df6c2d8bd7dc2e771e9372370ce3ac713bfe0e97a800780d05142e073399ed5e",
+  "adapter_model.safetensors": "349637f13d650d1e06e219d77852bacc7a56c3627c6be2ee686127c50a67b424"
+ },
+ "llama_cpp": {
+  "/root/.unsloth/llama.cpp": ""
+ },
+ "r": 16,
+ "alpha": 16,
+ "taban": "unsloth/Meta-Llama-3.1-8B-Instruct-bnb-4bit",
+ "boyut": 4920739008,
+ "sha256": "369f6e05a65696c5e209e87f3dc7680db429706a1a93e8e01219f47619fee88f",
+ "sure_sn": 954,
+ "surum": {
+  "unsloth": "2026.12.10",
+  "transformers": "5.17.0",
+  "peft": "0.21.2"
+ }
+}

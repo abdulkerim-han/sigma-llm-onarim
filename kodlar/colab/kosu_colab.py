@@ -47,7 +47,7 @@ def ortam():
         try: o[ad] = subprocess.run(k, capture_output=True, text=True).stdout.strip()
         except OSError: o[ad] = None
     if not a.sahte:
-        al = lambda y: json.loads(urllib.request.urlopen('http://localhost:11434/api/' + y, timeout=30).read())
+        al = lambda y: json.loads(urllib.request.urlopen(os.environ.get('OLLAMA_URL', 'http://localhost:11434') + '/api/' + y, timeout=30).read())
         o['ollama'] = al('version')['version']; o['modeller'] = {m['name']: m['digest'] for m in al('tags')['models']}
     return o
 

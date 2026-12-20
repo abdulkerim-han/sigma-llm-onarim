@@ -6,6 +6,7 @@
 | `kahin/` | Veri bölmesi, ölçüm olayları ve onarım görevleri |
 | `yeniden_olcum/` | Program etiketleri |
 | `ince_ayar/` | LoRA eğitim ve doğrulama örnekleri |
+| `ince_ayar_v2/` | Aynı örnekler + gerçek hata onarımı örnekleri; `setler.json` ablasyon setlerini tanımlar |
 | `varyasyon/` | Komut yazımı değiştirilmiş sentetik olaylar |
 | `gercek_hata/` | SigmaHQ geçmişinden çıkarılan eski ve düzeltilmiş kural sürümleri |
 | `otrf/` | Dış doğrulama olayları |

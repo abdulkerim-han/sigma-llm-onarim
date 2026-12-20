@@ -1,0 +1,112 @@
+kaynaklar: {'llama': ('sonuclar_loglar\\colab_k56_20261220_drive\\sigma_kategori\\yedek\\kategori_llama\\kayit.jsonl', 141), 'llama-lora': ('sonuclar_loglar\\colab_k56_20261220_drive\\sigma_kategori\\yedek\\kategori_llama-lora\\kayit.jsonl', 141), 'phi': ('sonuclar_loglar\\kaggle_k56_20261220_phi\\sigma_kategori\\kategori_phi\\kayit.jsonl', 141), 'phi-lora': ('sonuclar_loglar\\kaggle_k56_20261220_phi\\sigma_kategori\\kategori_phi-lora\\kayit.jsonl', 141), 'gemma': ('sonuclar_loglar\\kaggle_k56_20261220_phi\\sigma_kategori\\kategori_gemma\\kayit.jsonl', 18)}
+NOT: Gemma 3 4B eksik (18/141); K-56 eki 3'e gore raporlanmaz.
+test destegi: {'R1': 6, 'N1': 23, 'F1': 8, 'F3': 6, 'S1': 4}
+
+####################################################################################################
+# K-56: yeni olay kategorileri (betimsel; 3 tekrar). LoRA modelleri yalniz process_creation ile egitildi.
+####################################################################################################
+
+model       grup/kosul                      gecerli ls uyumsuz  basl.  makroA  kazancA  makroB kotulesen
+Llama 3.1 8Bgercek_hata/amac                12/15            0  0.596   0.548   -0.047   0.459       2/5
+Llama-LoRA  gercek_hata/amac                15/15            0  0.596   0.539   -0.056   0.539       2/5
+Phi-4-mini  gercek_hata/amac                 5/15            0  0.596   0.556   -0.040   0.182       1/5
+Phi-LoRA    gercek_hata/amac                15/15            0  0.596   0.623   +0.028   0.623       1/5
+
+Llama 3.1 8Bgercek_hata/geri_bildirim       11/15            0  0.596   0.522   -0.073   0.380       2/5
+Llama-LoRA  gercek_hata/geri_bildirim       13/15            0  0.596   0.404   -0.192   0.291       4/5
+Phi-4-mini  gercek_hata/geri_bildirim        4/15            0  0.596   0.556   -0.040   0.073       1/5
+Phi-LoRA    gercek_hata/geri_bildirim       15/15            0  0.596   0.594   -0.001   0.594       1/5
+
+Llama 3.1 8Bkontrollu_bozma/amac            10/33            0  0.214   0.144   -0.070   0.053       2/5
+Llama-LoRA  kontrollu_bozma/amac            32/33            0  0.214   0.241   +0.027   0.241       0/5
+Phi-4-mini  kontrollu_bozma/amac            12/33            0  0.214   0.214   +0.000   0.080       0/5
+Phi-LoRA    kontrollu_bozma/amac            32/33            0  0.214   0.261   +0.046   0.261       0/5
+
+Llama 3.1 8Bkontrollu_bozma/geri_bildirim   11/33            0  0.214   0.190   -0.025   0.046       1/5
+Llama-LoRA  kontrollu_bozma/geri_bildirim   33/33            0  0.214   0.308   +0.093   0.308       1/5
+Phi-4-mini  kontrollu_bozma/geri_bildirim   10/33            0  0.214   0.211   -0.004   0.005       2/5
+Phi-LoRA    kontrollu_bozma/geri_bildirim   31/33            0  0.214   0.264   +0.050   0.254       0/5
+
+Llama 3.1 8Buretim/aciklama                  5/15            0    -     0.013            0.013          
+Llama-LoRA  uretim/aciklama                 15/15            0    -     0.229            0.229          
+Phi-4-mini  uretim/aciklama                  0/15            0    -     0.000            0.000          
+Phi-LoRA    uretim/aciklama                  4/15            0    -     0.000            0.000          
+
+Llama 3.1 8Buretim/ornekli                   4/15            0    -     0.000            0.000          
+Llama-LoRA  uretim/ornekli                  15/15            0    -     0.384            0.384          
+Phi-4-mini  uretim/ornekli                   0/15            0    -     0.000            0.000          
+Phi-LoRA    uretim/ornekli                   7/15            0    -     0.000            0.000          
+
+Llama 3.1 8Buretim/dongu                     7/15            0    -     0.138            0.138          
+Llama-LoRA  uretim/dongu                    15/15            0    -     0.300            0.300          
+Phi-4-mini  uretim/dongu                     0/15            0    -     0.000            0.000          
+Phi-LoRA    uretim/dongu                    12/15            0    -     0.102            0.102          
+
+=== KURAL DUZEYINDE A-F1 (betimsel; destek = test hedef sayisi) ===
+  gercek_hata/amac
+    kural    destek   basl. Llama 3.1 8B   Llama-LoRA   Phi-4-mini     Phi-LoRA
+    F1            8   0.842        0.842        0.842        0.842        0.842
+    F3            6   1.000        1.000        0.667        1.000        1.000
+    N1           23   0.286        0.095        0.190        0.286        0.190
+    R1            6   0.600        0.554        0.703        0.400        0.600
+    S1            4   0.250        0.250        0.294        0.250        0.483
+  gercek_hata/geri_bildirim
+    kural    destek   basl. Llama 3.1 8B   Llama-LoRA   Phi-4-mini     Phi-LoRA
+    F1            8   0.842        0.842        0.561        0.842        0.836
+    F3            6   1.000        1.000        0.667        1.000        1.000
+    N1           23   0.286        0.286        0.190        0.286        0.286
+    R1            6   0.600        0.400        0.200        0.400        0.600
+    S1            4   0.250        0.083        0.400        0.250        0.250
+  kontrollu_bozma/amac
+    kural    destek   basl. Llama 3.1 8B   Llama-LoRA   Phi-4-mini     Phi-LoRA
+    F1            8   0.000        0.000        0.000        0.000        0.000
+    F3            6   0.800        0.533        0.800        0.800        0.800
+    N1           23   0.144        0.144        0.236        0.144        0.144
+    R1            6   0.001        0.002        0.001        0.001        0.134
+    S1            4   0.127        0.042        0.168        0.127        0.226
+  kontrollu_bozma/geri_bildirim
+    kural    destek   basl. Llama 3.1 8B   Llama-LoRA   Phi-4-mini     Phi-LoRA
+    F1            8   0.000        0.000        0.281        0.000        0.000
+    F3            6   0.800        0.533        0.533        0.800        0.800
+    N1           23   0.144        0.144        0.179        0.144        0.144
+    R1            6   0.001        0.144        0.171        0.001        0.200
+    S1            4   0.127        0.127        0.375        0.108        0.176
+  uretim/aciklama
+    kural    destek Llama 3.1 8B   Llama-LoRA   Phi-4-mini     Phi-LoRA
+    F1            8        0.067        0.561        0.000        0.000
+    F3            6        0.000        0.009        0.000        0.001
+    N1           23        0.000        0.095        0.000        0.000
+    R1            6        0.000        0.255        0.000        0.000
+    S1            4        0.000        0.222        0.000        0.000
+  uretim/ornekli
+    kural    destek Llama 3.1 8B   Llama-LoRA   Phi-4-mini     Phi-LoRA
+    F1            8        0.000        0.347        0.000        0.000
+    F3            6        0.000        0.424        0.000        0.000
+    N1           23        0.000        0.176        0.000        0.000
+    R1            6        0.000        0.750        0.000        0.000
+    S1            4        0.000        0.222        0.000        0.000
+  uretim/dongu
+    kural    destek Llama 3.1 8B   Llama-LoRA   Phi-4-mini     Phi-LoRA
+    F1            8        0.347        0.281        0.000        0.000
+    F3            6        0.211        0.345        0.000        0.000
+    N1           23        0.000        0.171        0.000        0.000
+    R1            6        0.000        0.195        0.000        0.000
+    S1            4        0.133        0.508        0.000        0.508
+
+=== LoRA - TABAN (kural duzeyinde, A; %95 bootstrap GA yalniz aralik olarak, yorumlanmaz; test yok) ===
+  Llama-LoRA - Llama 3.1 8B gercek_hata/amac               n=5 0.548->0.539 fark=-0.009 [-0.181; +0.107] iyi/kotu=3/1
+  Phi-LoRA - Phi-4-mini     gercek_hata/amac               n=5 0.556->0.623 fark=+0.068 [-0.038; +0.180] iyi/kotu=2/1
+  Llama-LoRA - Llama 3.1 8B gercek_hata/geri_bildirim      n=5 0.522->0.404 fark=-0.119 [-0.286; +0.110] iyi/kotu=1/4
+  Phi-LoRA - Phi-4-mini     gercek_hata/geri_bildirim      n=5 0.556->0.594 fark=+0.039 [-0.004; +0.120] iyi/kotu=1/1
+  Llama-LoRA - Llama 3.1 8B kontrollu_bozma/amac           n=5 0.144->0.241 fark=+0.097 [+0.018; +0.185] iyi/kotu=3/1
+  Phi-LoRA - Phi-4-mini     kontrollu_bozma/amac           n=5 0.214->0.261 fark=+0.046 [+0.000; +0.099] iyi/kotu=2/0
+  Llama-LoRA - Llama 3.1 8B kontrollu_bozma/geri_bildirim  n=5 0.190->0.308 fark=+0.118 [+0.018; +0.223] iyi/kotu=4/0
+  Phi-LoRA - Phi-4-mini     kontrollu_bozma/geri_bildirim  n=5 0.211->0.264 fark=+0.053 [+0.000; +0.133] iyi/kotu=2/0
+  Llama-LoRA - Llama 3.1 8B uretim/aciklama                n=5 0.013->0.229 fark=+0.215 [+0.078; +0.367] iyi/kotu=5/0
+  Phi-LoRA - Phi-4-mini     uretim/aciklama                n=5 0.000->0.000 fark=+0.000 [+0.000; +0.001] iyi/kotu=1/0
+  Llama-LoRA - Llama 3.1 8B uretim/ornekli                 n=5 0.000->0.384 fark=+0.384 [+0.229; +0.570] iyi/kotu=5/0
+  Phi-LoRA - Phi-4-mini     uretim/ornekli                 n=5 0.000->0.000 fark=+0.000 [+0.000; +0.000] iyi/kotu=0/0
+  Llama-LoRA - Llama 3.1 8B uretim/dongu                   n=5 0.138->0.300 fark=+0.162 [+0.033; +0.286] iyi/kotu=4/1
+  Phi-LoRA - Phi-4-mini     uretim/dongu                   n=5 0.000->0.102 fark=+0.102 [+0.000; +0.305] iyi/kotu=1/0
+
+-> sonuclar_loglar/istatistik_k56.json

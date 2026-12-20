@@ -1,0 +1,41 @@
+K-53 ablasyon istatistikleri, bağımsız denetim ( tohum 20261114 , tolerans 1e-09 )
+Kayıt sayıları: True
+Destek tutarsız kural sayısı: 0 ; destek bilinen kural: 17 ; destek 0 olan: 1
+Yazarın destek sözlüğü ile ortak kural: 17 / 17 ; farklı değer: 0
+3b ölçülen görev kimliği: 13 ; g3 kayıtlarında eşleşen is_id: 13
+
+Karşılaştırılan hücre: 1844
+Uyuşmayan hücre (|fark| > 1e-09 ): 0
+
+Ablasyon özeti (A; fark, n, p_wilcoxon, holm16, holm12, %95 GA):
+  1. grup | yalniz_uretim - tam | amac: fark=-0.3325 n=12 p=0.00391 holm=0.05469 holm12=0.03906 GA=[-0.4965, -0.1824]
+  1. grup | yalniz_uretim - tam | geri_bildirim: fark=-0.3680 n=12 p=0.00049 holm=0.00781 holm12=0.00586 GA=[-0.5444, -0.2192]
+  1. grup | yalniz_duzeltme - tam | amac: fark=+0.0212 n=12 p=0.46094 holm=1.00000 holm12=1.00000 GA=[-0.0305, +0.0746]
+  1. grup | yalniz_duzeltme - tam | geri_bildirim: fark=+0.0073 n=12 p=0.73438 holm=1.00000 holm12=1.00000 GA=[-0.0641, +0.0642]
+  1. grup | geri_bildirimsiz - tam | amac: fark=-0.0446 n=12 p=0.57031 holm=1.00000 holm12=1.00000 GA=[-0.1293, +0.0197]
+  1. grup | geri_bildirimsiz - tam | geri_bildirim: fark=-0.2187 n=12 p=0.00488 holm=0.06348 holm12=0.04395 GA=[-0.3603, -0.0952]
+  1. grup | bozmasiz - tam | amac: fark=-0.2748 n=12 p=0.00488 holm=0.06348 holm12=0.04395 GA=[-0.4262, -0.1336]
+  1. grup | bozmasiz - tam | geri_bildirim: fark=-0.2133 n=12 p=0.04248 holm=0.42480 holm12=0.25488 GA=[-0.3745, -0.0485]
+  1. grup | veri_50 - tam | amac: fark=-0.0949 n=12 p=0.32227 holm=1.00000 holm12=1.00000 GA=[-0.2240, +0.0074]
+  1. grup | veri_50 - tam | geri_bildirim: fark=-0.0173 n=12 p=0.75000 holm=1.00000 holm12=1.00000 GA=[-0.1230, +0.0611]
+  1. grup | veri_25 - tam | amac: fark=-0.2086 n=12 p=0.00195 holm=0.02930 holm12=0.02148 GA=[-0.3224, -0.1094]
+  1. grup | veri_25 - tam | geri_bildirim: fark=-0.1493 n=12 p=0.00684 holm=0.07520 holm12=0.04785 GA=[-0.2289, -0.0732]
+  2. grup | yalniz_uretim - tam | amac: fark=-0.0501 n=16 p=0.08325 holm=1.00000 holm12=0.91577 GA=[-0.1048, +0.0056]
+  2. grup | yalniz_uretim - tam | geri_bildirim: fark=-0.0846 n=16 p=0.10458 holm=1.00000 holm12=0.94125 GA=[-0.1717, +0.0054]
+  2. grup | yalniz_duzeltme - tam | amac: fark=-0.0304 n=16 p=0.15143 holm=1.00000 holm12=1.00000 GA=[-0.0788, +0.0190]
+  2. grup | yalniz_duzeltme - tam | geri_bildirim: fark=-0.0426 n=16 p=0.15906 holm=1.00000 holm12=1.00000 GA=[-0.0918, +0.0062]
+  2. grup | geri_bildirimsiz - tam | amac: fark=-0.0120 n=16 p=0.89993 holm=1.00000 holm12=1.00000 GA=[-0.0631, +0.0393]
+  2. grup | geri_bildirimsiz - tam | geri_bildirim: fark=-0.0546 n=16 p=0.08325 holm=1.00000 holm12=0.91577 GA=[-0.1044, -0.0033]
+  2. grup | bozmasiz - tam | amac: fark=+0.0114 n=16 p=0.74356 holm=1.00000 holm12=1.00000 GA=[-0.0405, +0.0617]
+  2. grup | bozmasiz - tam | geri_bildirim: fark=+0.0360 n=16 p=0.46375 holm=1.00000 holm12=1.00000 GA=[-0.0459, +0.1210]
+  2. grup | veri_50 - tam | amac: fark=-0.0492 n=16 p=0.05768 holm=0.92285 holm12=0.69214 GA=[-0.1080, +0.0174]
+  2. grup | veri_50 - tam | geri_bildirim: fark=-0.0486 n=16 p=0.19720 holm=1.00000 holm12=1.00000 GA=[-0.1033, +0.0082]
+  2. grup | veri_25 - tam | amac: fark=-0.0070 n=16 p=0.93988 holm=1.00000 holm12=1.00000 GA=[-0.0567, +0.0404]
+  2. grup | veri_25 - tam | geri_bildirim: fark=-0.0495 n=16 p=0.15906 holm=1.00000 holm12=1.00000 GA=[-0.1059, +0.0030]
+
+Birincil Holm (16) ile anlamlı (<0.05) test sayısı, kip A: {'1. grup': 2, '2. grup': 0}
+
+Not (denetçi): F1 ve kural ortalamaları kesin rasyonel (Fraction) hesaplandı. Aynı hesap kayan noktayla ve
+tam eşitlik sınamasıyla yapılınca 10 hücre (veri_50/veri_25 - tam | geri_bildirim; p_wilcoxon ve r) farklı çıkıyordu:
+1/18, 1/15, 2/15 gibi eşit mutlak farklar 1e-16 düzeyinde farklı göründüğü için bağlı sıra sayılmıyordu.
+Yazarın değerleri kesin (bağlı) hesapla uyuşuyor; holm/holm12 her iki yolda da aynı (ilgili testlerde 1).

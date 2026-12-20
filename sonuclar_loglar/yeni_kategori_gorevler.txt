@@ -1,0 +1,19 @@
+registry_set_asep_reg_keys_modification_currentversion               {'deger_sil': 1, 'modifier_sil': 2, 'alan_sil': 0, 'filtre_sil': 0, 'hepsi_birine': 1} {'fark yok': 128}
+net_connection_win_susp_initiated_uncommon_or_suspicious_locations   {'deger_sil': 1, 'modifier_sil': 1, 'alan_sil': 1, 'filtre_sil': 0, 'hepsi_birine': 0} {'fark yok': 55}
+file_event_win_startup_folder_file_write                             {'deger_sil': 0, 'modifier_sil': 1, 'alan_sil': 0, 'filtre_sil': 0, 'hepsi_birine': 0} {'fark yok': 7}
+file_event_win_creation_system_file                                  {'deger_sil': 2, 'modifier_sil': 0, 'alan_sil': 0, 'filtre_sil': 0, 'hepsi_birine': 0} {'fark yok': 111}
+win_system_susp_service_installation_folder                          {'deger_sil': 1, 'modifier_sil': 1, 'alan_sil': 1, 'filtre_sil': 0, 'hepsi_birine': 0} {'fark yok': 8}
+11 gorev, 5 kural -> veriler/yeni_kategori/gorevler.json
+tur: {'deger_sil': 4, 'modifier_sil': 4, 'hepsi_birine': 1, 'alan_sil': 2}
+yon: {'daraltir': 8, 'genisletir': 3}
+   registry_set_asep_reg_keys_modification_ | {'op': 'deger_sil', 'secim': 'selection_current_version_keys', 'alan': 'TargetObject|contains', 'deger': '\\Run\\', 'yon': 'daraltir'}
+   registry_set_asep_reg_keys_modification_ | {'op': 'modifier_sil', 'secim': 'selection_current_version_base', 'alan': 'TargetObject|contains', 'yon': 'daraltir'}
+   registry_set_asep_reg_keys_modification_ | {'op': 'hepsi_birine', 'parca': 'selection_*', 'yon': 'genisletir'}
+   net_connection_win_susp_initiated_uncomm | {'op': 'deger_sil', 'secim': 'selection', 'alan': 'Image|contains', 'deger': ':\\Temp\\', 'yon': 'daraltir'}
+   net_connection_win_susp_initiated_uncomm | {'op': 'modifier_sil', 'secim': 'selection', 'alan': 'Image|contains', 'yon': 'daraltir'}
+   net_connection_win_susp_initiated_uncomm | {'op': 'alan_sil', 'secim': 'selection', 'alan': 'Image|contains', 'yon': 'genisletir'}
+   file_event_win_startup_folder_file_write | {'op': 'modifier_sil', 'secim': 'selection', 'alan': 'TargetFilename|contains', 'yon': 'daraltir'}
+   file_event_win_creation_system_file | {'op': 'deger_sil', 'secim': 'selection', 'alan': 'TargetFilename|endswith', 'deger': '\\svchost.exe', 'yon': 'daraltir'}
+   win_system_susp_service_installation_fol | {'op': 'deger_sil', 'secim': 'selection', 'alan': 'ImagePath|contains', 'deger': '\\AppData\\', 'yon': 'daraltir'}
+   win_system_susp_service_installation_fol | {'op': 'modifier_sil', 'secim': 'selection', 'alan': 'ImagePath|contains', 'yon': 'daraltir'}
+   win_system_susp_service_installation_fol | {'op': 'alan_sil', 'secim': 'selection', 'alan': 'ImagePath|contains', 'yon': 'genisletir'}

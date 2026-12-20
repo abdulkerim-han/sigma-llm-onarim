@@ -1,0 +1,540 @@
+Beklenen deneme: g1 459 (gercek hata 6, bozma 45, uretim 17 kural), g2 492, g3 108
+
+=== gercek_yok / g1 ===
+  TAMAM  kayit sayisi 459 (beklenen 459)
+  TAMAM  tekil (is_id, kosul, tekrar) 459
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 459)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-gercek-yok (ozet 70d1e08a23fc)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_hata': 36, 'kontrollu_bozma': 270, 'uretim': 153}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (153 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 147/153
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 3113, belirsiz 329, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (531/531 istem)
+  TAMAM  ozet.json gercek_hata|amac: gecerli 18/18 (ozet 18/18), F1 0.83 (ozet 0.83)
+  TAMAM  ozet.json gercek_hata|geri_bildirim: gecerli 18/18 (ozet 18/18), F1 0.858 (ozet 0.858)
+  TAMAM  ozet.json kontrollu_bozma|amac: gecerli 135/135 (ozet 135/135), F1 0.612 (ozet 0.612)
+  TAMAM  ozet.json kontrollu_bozma|geri_bildirim: gecerli 135/135 (ozet 135/135), F1 0.578 (ozet 0.578)
+  TAMAM  ozet.json uretim|aciklama: gecerli 51/51 (ozet 51/51), F1 0.391 (ozet 0.391)
+  TAMAM  ozet.json uretim|dongu: gecerli 51/51 (ozet 51/51), F1 0.483 (ozet 0.483)
+  TAMAM  ozet.json uretim|ornekli: gecerli 51/51 (ozet 51/51), F1 0.506 (ozet 0.506)
+
+=== gercek_yok / g2 ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  tekil (is_id, kosul, tekrar) 492
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 492)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-gercek-yok (ozet 70d1e08a23fc)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gorulmeyen_bozma': 492}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (246 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 231/246
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 2580, belirsiz 314, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (950/950 istem)
+  TAMAM  ozet.json gorulmeyen_bozma|amac: gecerli 246/246 (ozet 246/246), F1 0.221 (ozet 0.221)
+  TAMAM  ozet.json gorulmeyen_bozma|geri_bildirim: gecerli 246/246 (ozet 246/246), F1 0.242 (ozet 0.242)
+
+=== gercek_yok / g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  tekil (is_id, kosul, tekrar) 108
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 108)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-gercek-yok (ozet 70d1e08a23fc)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_gecmis': 108}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (54 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 54/54
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 630, belirsiz 76, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (204/204 istem)
+  TAMAM  ozet.json gercek_gecmis|amac: gecerli 54/54 (ozet 54/54), F1 0.461 (ozet 0.461)
+  TAMAM  ozet.json gercek_gecmis|geri_bildirim: gecerli 53/54 (ozet 53/54), F1 0.393 (ozet 0.393)
+
+=== v1_boyu / g1 ===
+  TAMAM  kayit sayisi 459 (beklenen 459)
+  TAMAM  tekil (is_id, kosul, tekrar) 459
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 459)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-v1-boyu (ozet 510c4a0072a6)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_hata': 36, 'kontrollu_bozma': 270, 'uretim': 153}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (153 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 147/153
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 3640, belirsiz 461, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (626/626 istem)
+  TAMAM  ozet.json gercek_hata|amac: gecerli 18/18 (ozet 18/18), F1 0.798 (ozet 0.798)
+  TAMAM  ozet.json gercek_hata|geri_bildirim: gecerli 18/18 (ozet 18/18), F1 0.726 (ozet 0.726)
+  TAMAM  ozet.json kontrollu_bozma|amac: gecerli 135/135 (ozet 135/135), F1 0.514 (ozet 0.514)
+  TAMAM  ozet.json kontrollu_bozma|geri_bildirim: gecerli 135/135 (ozet 135/135), F1 0.546 (ozet 0.546)
+  TAMAM  ozet.json uretim|aciklama: gecerli 49/51 (ozet 49/51), F1 0.358 (ozet 0.358)
+  TAMAM  ozet.json uretim|dongu: gecerli 51/51 (ozet 51/51), F1 0.615 (ozet 0.615)
+  TAMAM  ozet.json uretim|ornekli: gecerli 51/51 (ozet 51/51), F1 0.533 (ozet 0.533)
+
+=== v1_boyu / g2 ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  tekil (is_id, kosul, tekrar) 492
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 492)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-v1-boyu (ozet 510c4a0072a6)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gorulmeyen_bozma': 492}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (246 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 231/246
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 2919, belirsiz 389, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (1056/1056 istem)
+  TAMAM  ozet.json gorulmeyen_bozma|amac: gecerli 245/246 (ozet 245/246), F1 0.31 (ozet 0.31)
+  TAMAM  ozet.json gorulmeyen_bozma|geri_bildirim: gecerli 239/246 (ozet 239/246), F1 0.34 (ozet 0.34)
+
+=== v1_boyu / g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  tekil (is_id, kosul, tekrar) 108
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 108)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-v1-boyu (ozet 510c4a0072a6)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_gecmis': 108}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (54 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 54/54
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 725, belirsiz 90, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (234/234 istem)
+  TAMAM  ozet.json gercek_gecmis|amac: gecerli 53/54 (ozet 53/54), F1 0.559 (ozet 0.559)
+  TAMAM  ozet.json gercek_gecmis|geri_bildirim: gecerli 54/54 (ozet 54/54), F1 0.539 (ozet 0.539)
+
+=== tam / g1 ===
+  TAMAM  kayit sayisi 459 (beklenen 459)
+  TAMAM  tekil (is_id, kosul, tekrar) 459
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 459)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-tam (ozet 1488631e6f80)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_hata': 36, 'kontrollu_bozma': 270, 'uretim': 153}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (153 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 147/153
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 3810, belirsiz 458, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (647/647 istem)
+  TAMAM  ozet.json gercek_hata|amac: gecerli 18/18 (ozet 18/18), F1 0.906 (ozet 0.906)
+  TAMAM  ozet.json gercek_hata|geri_bildirim: gecerli 17/18 (ozet 17/18), F1 0.845 (ozet 0.845)
+  TAMAM  ozet.json kontrollu_bozma|amac: gecerli 132/135 (ozet 132/135), F1 0.553 (ozet 0.553)
+  TAMAM  ozet.json kontrollu_bozma|geri_bildirim: gecerli 135/135 (ozet 135/135), F1 0.558 (ozet 0.558)
+  TAMAM  ozet.json uretim|aciklama: gecerli 50/51 (ozet 50/51), F1 0.382 (ozet 0.382)
+  TAMAM  ozet.json uretim|dongu: gecerli 51/51 (ozet 51/51), F1 0.427 (ozet 0.427)
+  TAMAM  ozet.json uretim|ornekli: gecerli 51/51 (ozet 51/51), F1 0.413 (ozet 0.413)
+
+=== tam / g2 ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  tekil (is_id, kosul, tekrar) 492
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 492)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-tam (ozet 1488631e6f80)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gorulmeyen_bozma': 492}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (246 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 231/246
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 2941, belirsiz 373, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (1079/1079 istem)
+  TAMAM  ozet.json gorulmeyen_bozma|amac: gecerli 244/246 (ozet 244/246), F1 0.281 (ozet 0.281)
+  TAMAM  ozet.json gorulmeyen_bozma|geri_bildirim: gecerli 240/246 (ozet 240/246), F1 0.353 (ozet 0.353)
+
+=== tam / g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  tekil (is_id, kosul, tekrar) 108
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 108)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-tam (ozet 1488631e6f80)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_gecmis': 108}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (54 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 54/54
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 738, belirsiz 110, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (244/244 istem)
+  TAMAM  ozet.json gercek_gecmis|amac: gecerli 54/54 (ozet 54/54), F1 0.532 (ozet 0.532)
+  TAMAM  ozet.json gercek_gecmis|geri_bildirim: gecerli 54/54 (ozet 54/54), F1 0.504 (ozet 0.504)
+
+=== geri_bildirimsiz / g1 ===
+  TAMAM  kayit sayisi 459 (beklenen 459)
+  TAMAM  tekil (is_id, kosul, tekrar) 459
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 459)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-geri-bildirimsiz (ozet ff508682d1b0)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_hata': 36, 'kontrollu_bozma': 270, 'uretim': 153}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (153 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 147/153
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 3650, belirsiz 449, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (649/649 istem)
+  TAMAM  ozet.json gercek_hata|amac: gecerli 17/18 (ozet 17/18), F1 0.794 (ozet 0.794)
+  TAMAM  ozet.json gercek_hata|geri_bildirim: gecerli 18/18 (ozet 18/18), F1 0.858 (ozet 0.858)
+  TAMAM  ozet.json kontrollu_bozma|amac: gecerli 135/135 (ozet 135/135), F1 0.506 (ozet 0.506)
+  TAMAM  ozet.json kontrollu_bozma|geri_bildirim: gecerli 135/135 (ozet 135/135), F1 0.403 (ozet 0.403)
+  TAMAM  ozet.json uretim|aciklama: gecerli 51/51 (ozet 51/51), F1 0.376 (ozet 0.376)
+  TAMAM  ozet.json uretim|dongu: gecerli 51/51 (ozet 51/51), F1 0.517 (ozet 0.517)
+  TAMAM  ozet.json uretim|ornekli: gecerli 50/51 (ozet 50/51), F1 0.477 (ozet 0.477)
+
+=== geri_bildirimsiz / g2 ===
+  TAMAM  kayit sayisi 492 (beklenen 492)
+  TAMAM  tekil (is_id, kosul, tekrar) 492
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 492)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-geri-bildirimsiz (ozet ff508682d1b0)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gorulmeyen_bozma': 492}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (246 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 231/246
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 2812, belirsiz 294, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (1018/1018 istem)
+  TAMAM  ozet.json gorulmeyen_bozma|amac: gecerli 242/246 (ozet 242/246), F1 0.275 (ozet 0.275)
+  TAMAM  ozet.json gorulmeyen_bozma|geri_bildirim: gecerli 246/246 (ozet 246/246), F1 0.301 (ozet 0.301)
+
+=== geri_bildirimsiz / g3 ===
+  TAMAM  kayit sayisi 108 (beklenen 108)
+  TAMAM  tekil (is_id, kosul, tekrar) 108
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 108)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-geri-bildirimsiz (ozet ff508682d1b0)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_gecmis': 108}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (54 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 54/54
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 720, belirsiz 89, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (231/231 istem)
+  TAMAM  ozet.json gercek_gecmis|amac: gecerli 53/54 (ozet 53/54), F1 0.439 (ozet 0.439)
+  TAMAM  ozet.json gercek_gecmis|geri_bildirim: gecerli 54/54 (ozet 54/54), F1 0.485 (ozet 0.485)
+
+=== bozmasiz / g1 ===
+  TAMAM  kayit sayisi 459 (beklenen 459)
+  TAMAM  tekil (is_id, kosul, tekrar) 459
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 459)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-bozmasiz (ozet 2947bd844442)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_hata': 36, 'kontrollu_bozma': 270, 'uretim': 153}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (153 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 147/153
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 4042, belirsiz 559, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (724/724 istem)
+  TAMAM  ozet.json gercek_hata|amac: gecerli 18/18 (ozet 18/18), F1 0.898 (ozet 0.898)
+  TAMAM  ozet.json gercek_hata|geri_bildirim: gecerli 18/18 (ozet 18/18), F1 0.837 (ozet 0.837)
+  TAMAM  ozet.json kontrollu_bozma|amac: gecerli 130/135 (ozet 130/135), F1 0.332 (ozet 0.332)
+  TAMAM  ozet.json kontrollu_bozma|geri_bildirim: gecerli 127/135 (ozet 127/135), F1 0.374 (ozet 0.374)
+  TAMAM  ozet.json uretim|aciklama: gecerli 50/51 (ozet 50/51), F1 0.406 (ozet 0.406)
+  TAMAM  ozet.json uretim|dongu: gecerli 51/51 (ozet 51/51), F1 0.523 (ozet 0.523)
+  TAMAM  ozet.json uretim|ornekli: gecerli 51/51 (ozet 51/51), F1 0.535 (ozet 0.535)
+
+=== bozmasiz / g2 ===
+  TAMAM  kayit sayisi 176 (beklenen 176, yarim set)
+  TAMAM  tekil (is_id, kosul, tekrar) 176
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  yarim set deney.py sirasinin ilk 176 denemesi (atlanan yok)
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-bozmasiz (ozet 2947bd844442)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gorulmeyen_bozma': 176}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (87 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 87/87
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 896, belirsiz 202, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (393/393 istem)
+  BILGI  ozet.json yok (yarim set); bagimsiz ozet asagida
+  BILGI  gorulmeyen_bozma|amac: gecerli 82/89, F1 0.307
+  BILGI  gorulmeyen_bozma|geri_bildirim: gecerli 84/87, F1 0.401
+
+=== yalniz_duzeltme / g1 ===
+  TAMAM  kayit sayisi 459 (beklenen 459)
+  TAMAM  tekil (is_id, kosul, tekrar) 459
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  eksik deneme 0 (beklenen 459)
+  TAMAM  kayit sirasi deney.py sirasiyla ayni
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-yalniz-duzeltme (ozet a255472e7f27)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gercek_hata': 36, 'kontrollu_bozma': 270, 'uretim': 153}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (153 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 147/153
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 4717, belirsiz 527, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (584/584 istem)
+  TAMAM  ozet.json gercek_hata|amac: gecerli 18/18 (ozet 18/18), F1 0.846 (ozet 0.846)
+  TAMAM  ozet.json gercek_hata|geri_bildirim: gecerli 17/18 (ozet 17/18), F1 0.772 (ozet 0.772)
+  TAMAM  ozet.json kontrollu_bozma|amac: gecerli 135/135 (ozet 135/135), F1 0.553 (ozet 0.553)
+  TAMAM  ozet.json kontrollu_bozma|geri_bildirim: gecerli 135/135 (ozet 135/135), F1 0.57 (ozet 0.57)
+  TAMAM  ozet.json uretim|aciklama: gecerli 30/51 (ozet 30/51), F1 0.305 (ozet 0.305)
+  TAMAM  ozet.json uretim|dongu: gecerli 46/51 (ozet 46/51), F1 0.328 (ozet 0.328)
+  TAMAM  ozet.json uretim|ornekli: gecerli 27/51 (ozet 27/51), F1 0.296 (ozet 0.296)
+
+=== yalniz_duzeltme / g2 ===
+  TAMAM  kayit sayisi 214 (beklenen 214, yarim set)
+  TAMAM  tekil (is_id, kosul, tekrar) 214
+  TAMAM  gorev listesinde olmayan deneme 0
+  TAMAM  yarim set deney.py sirasinin ilk 214 denemesi (atlanan yok)
+  TAMAM  model alani tek ve sete uygun (1 ad)
+  TAMAM  ayarlar.json: model, tekrar 3, tur 3, ornek 5, sinir 0, sahte degil
+  TAMAM  ayarlar.json gorev dosyasi gruba uygun
+  TAMAM  ortam_0.json: Ollama 0.40.22, Tesla T4, yalniz llama3.1-k53-yalniz-duzeltme (ozet a255472e7f27)
+  TAMAM  tohum == sha1(is_id|tekrar)[:8]
+  TAMAM  tur_grubu {'gorulmeyen_bozma': 214}
+  TAMAM  gecerli=True <=> test sayimi var
+  TAMAM  test P/R/F1 TP/FP/FN ile ayni
+  TAMAM  secilen aday gelistirme/dogrulama P/R/F1 tutarli
+  TAMAM  baslangic (3 bolum) P/R/F1 tutarli, her duzeltme kaydinda var
+  TAMAM  hazir_test P/R/F1 tutarli
+  TAMAM  onarim_kazanci = test F1 - baslangic test F1 (tanimsizsa yok)
+  TAMAM  secilen_tur 1..tur sayisi
+  TAMAM  tur sayisi en fazla 3
+  TAMAM  geri bildirim 1. tur FP/FN = baslangic gelistirme sayimi (106 deneme)
+  BILGI  gelistirme ve test FP/FN sayimi farkli (ayirt edilebilir) deneme: 106/106
+  TAMAM  gosterilen FP/FN en fazla 5 ve gelistirmedeki sayiyi asmiyor
+  TAMAM  amac/aciklama/ornekli kosullarinda FP/FN gosterilmiyor, tek tur
+  TAMAM  istemlerdeki olay bloklari: duzeltme 972, belirsiz 320, dogrulama/test 0, eslesmeyen 0
+  TAMAM  duzeltme istemlerinde FP/FN blok sayisi = kayittaki gosterilen sayi (430/430 istem)
+  BILGI  ozet.json yok (yarim set); bagimsiz ozet asagida
+  BILGI  gorulmeyen_bozma|amac: gecerli 108/108, F1 0.297
+  BILGI  gorulmeyen_bozma|geri_bildirim: gecerli 106/106, F1 0.411
+
+=== CAPRAZ KONTROLLER ===
+  TAMAM  ayni is_id icin baslangic (3 bolum) ve hazir_test butun K-53 setlerinde ayni (4475 karsilastirma, 151 is)
+  TAMAM  D-16 Llama kayitlariyla baslangic ve hazir_test ayni (1200 kayit, farkli 0)
+  BILGI  yerel K-44 Llama-LoRA 1. grup kaydiyla (farkli ortam) baslangic/hazir_test farkli kayit: 0/306
+  TAMAM  uretim kayitlarinda hazir_test setler arasi ayni (17 is)
+  TAMAM  her setin Ollama ozeti g1/g2/g3 ortam kayitlarinda tek: gercek_yok 70d1e08a23fc, v1_boyu 510c4a0072a6, tam 1488631e6f80, geri_bildirimsiz ff508682d1b0, bozmasiz 2947bd844442, yalniz_duzeltme a255472e7f27
+  TAMAM  setlerin Ollama ozetleri birbirinden farkli
+  TAMAM  gercek_yok: donusum kaydi 1 (tek oturum, tek GGUF)
+  TAMAM  gercek_yok_1797606219.json: adaptor yolu sete uygun, r=alpha=16, Unsloth 2026.12.10, GGUF 9ff1cd3b3f96 (4920739008 bayt)
+  TAMAM  v1_boyu: donusum kaydi 1 (tek oturum, tek GGUF)
+  TAMAM  v1_boyu_1797607224.json: adaptor yolu sete uygun, r=alpha=16, Unsloth 2026.12.10, GGUF 88ee3763764c (4920739008 bayt)
+  TAMAM  tam: donusum kaydi 1 (tek oturum, tek GGUF)
+  TAMAM  tam_1797616004.json: adaptor yolu sete uygun, r=alpha=16, Unsloth 2026.12.10, GGUF a5a944f657a9 (4920739008 bayt)
+  TAMAM  geri_bildirimsiz: donusum kaydi 1 (tek oturum, tek GGUF)
+  TAMAM  geri_bildirimsiz_1797621892.json: adaptor yolu sete uygun, r=alpha=16, Unsloth 2026.12.10, GGUF 223329af7552 (4920739008 bayt)
+  TAMAM  bozmasiz: donusum kaydi 1 (tek oturum, tek GGUF)
+  TAMAM  bozmasiz_1797631690.json: adaptor yolu sete uygun, r=alpha=16, Unsloth 2026.12.10, GGUF 369f6e05a656 (4920739008 bayt)
+  TAMAM  yalniz_duzeltme: donusum kaydi 1 (tek oturum, tek GGUF)
+  TAMAM  yalniz_duzeltme_1797634999.json: adaptor yolu sete uygun, r=alpha=16, Unsloth 2026.12.10, GGUF 24a48da7c447 (4920739008 bayt)
+  TAMAM  GGUF ozetleri setler arasi farkli (6)
+  TAMAM  adaptor dosya ozetleri setler arasi farkli
+  BILGI  donusum kayitlarinda llama.cpp surumu bos; GGUF sha256 ile Ollama manifest ozeti dogrudan eslenemez (biri dosya, biri manifest).
+
+=== K-53 ANA AILE: makro-F1 (kural duzeyi, olcut A), kesin Wilcoxon, Holm ===
+  TAMAM  v1_boyu-gercek_yok g1 amac: ayni kural kumesi (12), her gorevde 3 tekrar (43 gorev)
+  TAMAM  tam-gercek_yok g1 amac: ayni kural kumesi (12), her gorevde 3 tekrar (43 gorev)
+  TAMAM  v1_boyu-gercek_yok g1 geri_bildirim: ayni kural kumesi (12), her gorevde 3 tekrar (43 gorev)
+  TAMAM  tam-gercek_yok g1 geri_bildirim: ayni kural kumesi (12), her gorevde 3 tekrar (43 gorev)
+  TAMAM  v1_boyu-gercek_yok g2 amac: ayni kural kumesi (16), her gorevde 3 tekrar (82 gorev)
+  TAMAM  tam-gercek_yok g2 amac: ayni kural kumesi (16), her gorevde 3 tekrar (82 gorev)
+  TAMAM  v1_boyu-gercek_yok g2 geri_bildirim: ayni kural kumesi (16), her gorevde 3 tekrar (82 gorev)
+  TAMAM  tam-gercek_yok g2 geri_bildirim: ayni kural kumesi (16), her gorevde 3 tekrar (82 gorev)
+  set      grup kosul           n n!=0 gercek_yok     set    fark       p    Holm
+  v1_boyu  g1   amac           12   10     0.6589  0.5287 -0.1302  0.0137  0.0684
+  tam      g1   amac           12    9     0.6589  0.5779 -0.0810  0.0391  0.1172
+  v1_boyu  g1   geri_bildirim  12   11     0.6251  0.6100 -0.0151  0.6377  1.0000
+  tam      g1   geri_bildirim  12   10     0.6251  0.6098 -0.0153  0.8457  1.0000
+  v1_boyu  g2   amac           16   14     0.2180  0.3086 +0.0905  0.0023  0.0162
+  tam      g2   amac           16   16     0.2180  0.2797 +0.0616  0.0176  0.0704
+  v1_boyu  g2   geri_bildirim  16   15     0.2360  0.3329 +0.0969  0.0043  0.0256
+  tam      g2   geri_bildirim  16   16     0.2360  0.3503 +0.1143  0.0017  0.0134
+
+Toplam kontrol: 467
+SONUC: HATA YOK
